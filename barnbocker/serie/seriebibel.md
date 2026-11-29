@@ -175,7 +175,7 @@ Alla nedan har använts i bok 1:s manus (ej godkänt).
 
 **Löpande skämt som är använda i manuset (ej godkänt)**
 - Vantberget (212 → 213), Huberts minne, Ibbes "Jag har aldrig tappat något", Olgas haka, Majken ritar en ruta, Nudas "Nu?", alla utom Sture vet.
-- Nya kandidater: "Enligt reglerna", "Det är trasigt", Knuts felgissningar, Fiffis prislappar, den godkända hunden, "Du som alltid är så glad", "Hans rekord" (Ibbe om Stures fyra sekunder; Ibbes eget tystnadsrekord).
+- Nya kandidater: "Enligt reglerna", "Det är trasigt", Knuts felgissningar, Fiffis prislappar, den godkända hunden, "Du som alltid är så glad", "Stures rekord" (Ibbe om Stures fyra sekunder; Ibbes eget tystnadsrekord).
 
 ## Idéer, ej beslutade
 

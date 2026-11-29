@@ -118,3 +118,10 @@ Roligt 4/5, spännande 3/5, lätt att hänga med 3/5 – samma betyg som de tre 
 3. **Behåll som det är** och lita på att högläsaren förklarar.
 
 Mindre saker som också återkommer: Fiffi Fynd är rolig för vuxna men inte för barnet (pengaskämt), Hubert försvinner efter kap 3, och "Åh, jäst!" i kap 2 förstås först i kap 4.
+
+## Småsaker som är kvar i version 4 (inte åtgärdade)
+
+- Kap 9: Fiffi kallar Bullans nya bulle "stadens enda runda bulle", men hennes egen gamla runda bulle ramlade ur Stures kavaj i kap 7 och nämns inte mer. Det går att läsa som Fiffis säljsnack, eller rättas med en rad.
+- Kap 6: glada Sture jublar över blanketter ("Så många! Så fina!"). Enligt regeln borde han vara glad på bagarvis, till exempel "Så tunna! Som smördeg!".
+- Kap 8–9: jättebullen byggs med "fyra i botten", men 299 bullar går inte jämnt upp i fyra. Det kan bli ett skämt för Majken eller lämnas.
+- Kap 6 mot kap 9: Sture är otålig som vanligt med Nuda på byxbenet i kap 6, men klarar fyra sekunder i kap 9.
