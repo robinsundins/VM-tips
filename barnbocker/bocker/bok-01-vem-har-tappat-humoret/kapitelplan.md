@@ -259,3 +259,18 @@ Valt: **vänstervanten**, inte "räkningen".
 - Lösningen kräver båda barnen: helt uppfyllt bara med [NYTT]-varianten i kap 8.
 - Majken tappar ingenting. Huberts minne kommer inte tillbaka. Nuda och Sture löses inte upp.
 - Inga nya namngivna figurer. Kunderna i kön har inga namn.
+
+---
+
+## Justeringar efter kontinuitetskontrollen (gäller före texten ovan)
+
+Dessa rättningar kommer från `seriebibel-vaktare`. Där de krockar med kapiteltexten ovan gäller det som står här. Valen är preliminära tills användaren godkänt dem (se `nattlogg.md`).
+
+1. **Nuda presenteras i kap 2.** Två–tre meningar: litet, luddigt, väldigt kort tålamod som ingen hämtat, kan bara säga "Nu?". Nuda åker med i Majkens förklädesficka resten av boken. På Nudas gamla blankett står "Ägare:" ifyllt med blyerts: "S.S.?" Ibbe: "Alla vet vems det är. Utom han." Mer än så förklaras inte.
+2. **Regel 6 används på ett sätt.** I kap 4 *fastnar* humöret på Olga Ojdå, och hon blir glad på bagarvis (luktar på bullpåsen, klappar bullarna). Det är ledtråden mot bageriet. Humöret studsar bara av Bullan själv, som inte är färdigsur.
+3. **Stora Stämpeln planteras.** Kap 2: Majken har bara lilla stämpeln; Stora Stämpeln är Stures, och hon har en bild av den på väggen. Kap 6: en rad om vad Sture är för Majken när han kliver in.
+4. **Blanketterna går ihop.** Blankett 7B ligger i kassen med humöret och undgår Stures stämplande. Alla andra blanketter stämplas GODKÄNT och är förbrukade. Majken stämplar 7B med lilla stämpeln i kap 8, i samma ögonblick som humöret hoppar hem: "Det var stämpeln."
+5. **Bullan liknar sitt humör (regel 2).** Hon har mjölvit bagarmössa och en kanelbrun hårknut som en snurra. Som sur har knuten rätats ut och hänger rakt ner. När humöret är hemma snurrar den upp sig igen.
+6. **Sista ploppet** hörs någonstans i vimlet på festen, inte inifrån bageriet (Bullan står ju på festen).
+7. **Olgas haka:** hon tappar den i kap 1 och tar den med sig; i kap 4 tappar hon den igen. Det räcker med två gånger.
+8. **Nya fakta som används preliminärt:** torget högst upp i Snubbelbacken, Olgas vita hår, Huberts mustasch.

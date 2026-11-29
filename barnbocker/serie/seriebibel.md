@@ -77,6 +77,7 @@ Två huvudpersoner. Ingen tredje – Nuda är trions tredje.
   - **Hylla 4:** burken med Huberts minne.
   - Olgas haka har en egen låda.
 - **Fiffi Fynds kiosk** – tvärs över gatan från kontoret.
+- **Snubbelbacken** – backen där festbordet står på Stora Bullfesten. Därför rullar runda bullar av bordet och nerför backen.
 
 ## Språklek och berättarröst
 
@@ -98,12 +99,19 @@ Inget har använts i en skriven bok än.
 
 ## Böcker
 
-### Bok 1: "Vem har tappat humöret?" – seriens debut. Beslutad, ej skriven
+### Bok 1: "Vem har tappat humöret?" – seriens debut. Synopsis godkänd, ej skriven
 
 - **Tema:** "Man får vara sur ibland. Det går över."
 - **Vems humör:** Bullan Bångs.
+- **Tidsram:** dagen före Stora Bullfesten och festmorgonen. Humöret tappades tre dagar tidigare.
 - **Utgångsläge:** Före Stora Bullfesten är Bullan tvärsur och bakar fyrkantiga, arga bullar. Hennes glada humör ligger på kontoret.
 - **Humöret:** mjölvitt med kanelsnurra, luktar kardemumma. Glatt: studsar, nynnar och fnissar.
+- **Varför sura bullar är fyrkantiga:**
+  - *Hörnen:* En glad Bullan rullar varje bulle mjukt. En sur Bullan slår degen. Varje BÅNG ger en platt sida; fyra BÅNG = fyra hörn. Kantigare ju surare hon är.
+  - *Snurran:* Snurren följde med humöret. Utan humöret snurrar hon ingenting, så sura bullar saknar kanelsnurra.
+  - När humöret är hemma rullar hon runda bullar med snurra igen.
+- **Stora Stämpeln:** Glada Sture erbjuder Majken Stora Stämpeln. Hon tackar nej.
+- **Sista bilden:** ett nytt plopp, och en blankett där rutan redan finns.
 
 ## Idéer, ej beslutade
 
