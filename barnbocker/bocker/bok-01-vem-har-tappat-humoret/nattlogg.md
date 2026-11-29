@@ -26,3 +26,31 @@ Du bad mig jobba vidare till kl. 06.00. Här står varje kreativt val jag tog å
 | Bullans utseende (nytt) | Mjölvit bagarmössa och kanelbrun hårknut som en snurra. Knuten hänger rak när hon är sur. |
 | Sista ploppet | Hörs i vimlet på festen, inte inifrån bageriet. |
 | Nya fakta | Torget högst upp i Snubbelbacken, Olgas vita hår, Huberts mustasch. |
+
+## Förstautkastet och granskningarna
+
+Förstautkastet (9 kapitel, ca 5 400 ord med bildbeskrivningar) finns orört i git-historiken som commit `697236e`. Allt nedan gäller version 2, som skrivs ovanpå. Vill du jämföra eller backa: `git diff 697236e -- barnbocker/bocker/bok-01-vem-har-tappat-humoret/manus`.
+
+**Testläsaren (som sjuåring):** Roligt 4/5, spännande 3/5, lätt att hänga med 3/5. Skrattade mest åt Olgas haka, Ibbes "Jag har aldrig tappat något", hunden som blev godkänd och bullen på tvären i Ibbes mun ("Du ser ut som en brevlåda"). Fattade inte: varför humöret till slut hoppar hem (skrattet eller stämpeln?), vems Nuda är ("S.S.?"), vad ett tålamod är, varför Majken tackar nej till Stora Stämpeln, och vad de 39 strecken räknar.
+
+**Humor-doktorn:** Inget kapitel är oroligt. Svagast är sista tredjedelen av kap 4. Fem skämt får inte strykas: den godkända hunden, Blankett 12, "Den är trasig", "Upp med humöret!" och Olgas haka. Elva recept.
+
+**Seriebibel-väktaren:** Röster och siffror håller. Största felet: humöret gör vissa glada (Olga, Sture) men inte andra som rör vid det (Hubert, Ibbe, Fiffi).
+
+### Val jag tog inför version 2
+
+| Fråga | Jag valde |
+|---|---|
+| Varför hoppar humöret hem? | Det ska framgå att det var skrattet. Ordningen blir: Bullan skrattar, humöret hoppar hem, och *sedan* landar Majkens stämpel. I kap 5 studsar det av för att "det fanns ingen plats". |
+| Vems är Nuda? | Barnen säger det rakt ut i kap 2: "Det är Sture Stämpels." "Alla vet det utom Sture." Tålamod förklaras som "det man har när man kan vänta". |
+| Grundidén för en ny läsare | Ibbe säger i kap 2: "Den som tappar humöret blir sur. Det vet väl alla." För en gångs skull har han rätt. |
+| Majkens nej till Stora Stämpeln | Fortfarande utan att hon förklarar sig, men med en rad från berättaren om att den riktiga Sture aldrig skulle ge bort stämpeln. |
+| När gör humöret någon glad? | Bara när det får sätta sig på huvud eller axlar. Händer och korta studsar räknas inte. Fiffi bär det i en burk. |
+| Nuda i slutet | Majken stoppar tillbaka Nuda i fickan. Sture säger "Nå? Nu då?" |
+| Vem kommer på att stapla jättebullen? | Barnen (Ibbes torn, Majken räknar), inte Bullan. |
+| "Det var min min" | Byts till "Det var min brevlåda". |
+| Ibbes första vits | Byts till "Vilken bulle är smartast? Vetebullen! Den vet!" |
+| Stämpelraden i kap 9 | Byts till: "Stora Stämpeln hade godkänt en hund. Lilla stämpeln hade lämnat tillbaka ett humör. Det tyckte i alla fall Majken." |
+| Blankett 12 | Byter namn från "Begäran om skratt" till "Beställning av skratt" (enklare ord). |
+| Svåra uttryck | Förenklas: "anmäla sig själv", "som en lånad mössa", "mungiporna hittade hem". |
+| Behålls trots tvekan | "Ppolp" med förklaringsraden, Bullans "Inte än.", det stilla humöret i kap 8, antydan om ett nytt humör i sista bilden. |
