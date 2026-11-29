@@ -152,6 +152,8 @@ Kör de två provprompterna nedan tre gånger var. Stilen duger om figurerna gå
 
 Figurblocken nedan är kopierade ordagrant ur `figurblad.md`. Ändras ett block där måste det ändras här också.
 
+> **Uppdaterat efter avstämningen mot manus version 3:** blocken för Majken (stämpeln i snöre struken), humöret (leendet flyttat till läget) och Knut (kvast och skyffel flyttade till läget) är ändrade här så att de stämmer med `figurblad.md`. Motiven är desamma. De färdiga versionerna av båda bilderna, med miljöblock och löpande bildskämt, finns i `bocker/bok-01-vem-har-tappat-humoret/bildprompter.md` (O och K1-2).
+
 ### Prov 1: Omslag, bok 1 "Vem har tappat humöret?"
 
 **Var:** omslagets framsida.
@@ -162,13 +164,13 @@ Figurblocken nedan är kopierade ordagrant ur `figurblad.md`. Ändras ett block 
 ```
 Inside a small-town lost property office. A small flour-white creature is bouncing high in the air above a wooden counter, in the very centre of the picture. Behind the counter, a girl holds a paper form in one hand and a pencil ready in the other, calmly following the creature with her eyes as if she is about to tick a box. In front of the counter, a boy stands on tiptoe and points with his whole arm in completely the wrong direction, out of the picture, absolutely sure of himself. A tiny grey fluff creature peeks out of the girl's apron pocket. Exactly two children and two small creatures; no other people.
 
-Majken, an 8-year-old girl, small and upright with very straight posture. Straw-blond hair in two short, stiff braids that stick straight out sideways from her head, level like a ruler, and a fringe cut perfectly straight. Round serious face, small snub nose, light skin with a few freckles, calm steady eyes. She wears a dark green knitted sweater with a neat white collar, a grey-blue office apron that is much too big for her and reaches her ankles, with one large front pocket, knee socks pulled up to exactly the same height, and sturdy brown shoes. A sharpened pencil is tucked behind her right ear and a small rubber stamp hangs on a string around her neck.
+Majken, an 8-year-old girl, small and upright with very straight posture. Straw-blond hair in two short, stiff braids that stick straight out sideways from her head, level like a ruler, and a fringe cut perfectly straight. Round serious face, small snub nose, light skin with a few freckles, calm steady eyes. She wears a dark green knitted sweater with a neat white collar, a grey-blue office apron that is much too big for her and reaches her ankles, with one large front pocket, knee socks pulled up to exactly the same height, and sturdy brown shoes. A sharpened pencil is tucked behind her right ear.
 
 Ibbe, a 7-year-old boy, short and wiry, always leaning forward as if he is about to run. A big mop of black curly hair that stands up tall on top of his head, warm brown skin, large dark eyes, a gap where one front tooth is missing, chin lifted in total confidence. He wears a bright yellow jacket zipped up crookedly, a striped sweater, blue trousers with a patch on one knee, one sock pulled up and one sock slumped down around the ankle, and sneakers with untied laces.
 He wears one red-and-white striped knitted mitten on his right hand; his left hand is bare.
 
-The Good Mood, a small bouncy creature no bigger than a child's fist: a soft round blob, flour-white like a ball of risen dough, with one cinnamon-brown spiral swirl on its belly like the swirl of a cinnamon bun. Two small shiny black dot eyes and a wide, happy, open-mouthed smile, no arms, no legs, no hair. It squashes and stretches like dough when it bounces and leaves little puffs of flour behind it.
-It is in mid-air, stretched tall from the bounce.
+The Good Mood, a small bouncy creature no bigger than a child's fist: a soft round blob, flour-white like a ball of risen dough, with one cinnamon-brown spiral swirl on its belly like the swirl of a cinnamon bun. Two small black dot eyes and a small simple mouth, no arms, no legs, no hair. It squashes and stretches like dough and leaves little puffs of flour behind it when it moves.
+It is in mid-air, stretched tall from the bounce, with a wide, happy, open-mouthed smile.
 
 Nuda, a tiny creature the size of a walnut: a squat, low tuft of steel-grey fluff, wider than it is tall, like a ball of lint. Two small black dot eyes under two bushy, stern little grey eyebrows, no visible mouth, no arms, and two tiny dark feet, one of them always tapping impatiently.
 Only Nuda's eyes and eyebrows show above the edge of the apron pocket.
@@ -204,8 +206,8 @@ Children's chapter book cover illustration with a hand-drawn look. Loose, lively
 ```
 Inside a small-town lost property office. A big street sweeper has just come in through the door, walking backwards. He holds a long-handled metal dustpan out in front of him with both arms stretched completely straight, as far away from his body as he can. On the dustpan stands a metal bucket turned upside down. The bucket has just hopped: it floats a little above the dustpan, tilted, with a narrow gap under its rim. Nothing of what is inside can be seen, only a faint warm cinnamon-orange glow in the gap and one small puff of white flour escaping. A small boy stands on tiptoe right beside the dustpan, leaning in much too close, trying to peek under the bucket. Exactly two people; no other people.
 
-Knut Kvast, a big, barrel-shaped street sweeper of about 60 with heavy shoulders and short legs. A stiff straw-yellow beard that points straight down and looks exactly like the bristles of a broom, small tired eyes, a round red nose, and a flat grey cap. He wears faded blue work overalls with the sleeves rolled up and large black rubber boots. He carries a wide push broom and a long-handled metal dustpan.
-The push broom is tucked under his arm, its bristles pointing down beside his beard, the two exactly the same shape.
+Knut Kvast, a big, barrel-shaped street sweeper of about 60 with heavy shoulders and short legs. A stiff straw-yellow beard that points straight down and looks exactly like the bristles of a broom, small tired eyes, a round red nose, and a flat grey cap. He wears faded blue work overalls with the sleeves rolled up and large black rubber boots.
+He carries a wide push broom and a long-handled metal dustpan. The push broom is tucked under his arm, its bristles pointing down beside his beard, the two exactly the same shape.
 
 Ibbe, a 7-year-old boy, short and wiry, always leaning forward as if he is about to run. A big mop of black curly hair that stands up tall on top of his head, warm brown skin, large dark eyes, a gap where one front tooth is missing, chin lifted in total confidence. He wears a bright yellow jacket zipped up crookedly, a striped sweater, blue trousers with a patch on one knee, one sock pulled up and one sock slumped down around the ankle, and sneakers with untied laces.
 He wears a red-and-white striped knitted mitten on each hand.
