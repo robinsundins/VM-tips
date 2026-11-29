@@ -14,7 +14,7 @@ Där satt det. Det syntes knappt.
 
 – Det sitter, sa Ibbe. Klart. Jag hade rätt.
 
-Majken vecklade ut Blankett 7B. Hon satte pennan mot raden "Ägare".
+Majken vek upp Blankett 7B. Hon satte pennan mot raden "Ägare".
 
 Då började Olga le. Hon gick raka vägen till köksbordet. Där stod en påse. Hon stack ner näsan i påsen och drog in.
 
@@ -62,7 +62,7 @@ Majken tog upp en bulle. Den hade fyra hörn.
 
 – Bullar ska vara runda, sa Ibbe. Så att de rullar. Det vet väl alla.
 
-Han ställde en bulle på högkant och gav den en knuff.
+Han ställde en bulle på kant och gav den en knuff.
 
 Dunk. Dunk. Dunk.
 
@@ -122,7 +122,7 @@ Han tittade upp på skylten. Han tittade länge.
 
 – Det är någon här i närheten, sa han.
 
-Humöret hade krupit ur kassen. Nu pressade det sig mot fönstret, platt som ett frimärke, och nynnade så att glaset immade.
+Humöret hade krupit ur kassen. Nu tryckte det sig mot fönstret, platt som ett frimärke, och nynnade så att glaset immade.
 
 Inifrån hördes något.
 

@@ -60,7 +60,7 @@ Hinken hoppade.
 
 – Tre dagar, flåsade Knut. I tre dagar har jag jagat den här över torget. Den studsar. Och den skrattar åt mig.
 
-[BILD: Knut Kvast håller sopskyffeln med raka armar, så långt ifrån sig han kan. Den upp-och-nervända hinken har lättat en bit från skyffeln. Ibbe står på tå för att se. Han har en vante på varje hand nu.]
+[BILD: Knut Kvast håller sopskyffeln med raka armar, så långt ifrån sig han kan. Den uppochnervända hinken har lättat en bit från skyffeln. Ibbe står på tå för att se. Han har en vante på varje hand nu.]
 
 – Vad är det? sa Majken.
 

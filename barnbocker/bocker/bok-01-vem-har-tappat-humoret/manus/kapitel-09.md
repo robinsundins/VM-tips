@@ -2,7 +2,7 @@
 
 Bordet lutade.
 
-Det gjorde det varje år. Det stod på torget, högst upp i Snubbelbacken, och hela Snubbelstad stod runt omkring och höll andan.
+Det gjorde det varje år. Det stod på torget, högst upp i Snubbelbacken. Runt omkring trängdes hela Snubbelstad och höll andan.
 
 Längst ner i backen stod Knut Kvast med kvasten redo.
 
