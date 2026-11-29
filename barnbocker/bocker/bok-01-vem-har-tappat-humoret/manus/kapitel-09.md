@@ -1,0 +1,111 @@
+# Kapitel 9: Bullar som inte rullar
+
+Bordet lutade.
+
+Det gjorde det varje år. Det stod på torget, högst upp i Snubbelbacken, och hela Snubbelstad stod runt omkring och höll andan.
+
+Längst ner i backen stod Knut Kvast med kvasten redo.
+
+Bullan Bång ställde fram plåtarna. Trehundra bullar med hörn.
+
+Ingenting hände.
+
+Knut väntade.
+
+Ingenting.
+
+Ibbe höll andan tills han blev röd i ansiktet och fick börja om.
+
+– De är trasiga allihop, sa han nöjt.
+
+Olga Ojdå höll i hakan med båda händerna.
+
+Sist lade Bullan dit den runda. Hon hann knappt släppa den. Den rullade av bordet, över torget och hela vägen nerför Snubbelbacken.
+
+Bullan såg efter den.
+
+Och så skrattade hon, så att hårknuten studsade.
+
+Knut sprang efter bullen med kvasten i högsta hugg. Han hade aldrig sett så lycklig ut.
+
+[BILD: Det lutande festbordet, fullt av fyrkantiga bullar som ligger blickstilla. En ensam rund bulle är på väg nerför Snubbelbacken i full fart. Efter den springer Knut Kvast, strålande glad. Bullan skrattar med händerna på magen. Hårknuten är en snurra igen.]
+
+Sedan började Bullan stapla. Fyra bullar i botten. Fyra till ovanpå. Varv efter varv, tills hon fick hämta en stege.
+
+Det blev en jättebulle med hörn. Den sjönk inte. Den vajade inte ens.
+
+Snubbelstad jublade. Fiffi Fynd sålde platser längst fram, en krona styck.
+
+– En snögubbe, sa Hubert Hittepå. Jag minns den väl.
+
+– Det där är mitt torn, sa Ibbe. Jag kom på det.
+
+– Du byggde det, sa Majken. Du kom inte på det.
+
+– Jag kom på det med händerna.
+
+Sture Stämpel gick ett varv runt jättebullen. Han mätte ett hörn med linjal.
+
+– Fyra hörn. Raka. Godkänt.
+
+På hans byxben satt lite grått ludd.
+
+– Nu?
+
+Sture borstade inte ens.
+
+Han bet i en bulle. Det prasslade. Ur bullen drog han ett papper, vikt två gånger. Han läste det noga, från början till slut.
+
+– Blankett 12, sa han. Äntligen en bulle med papperen i ordning.
+
+Majken såg på väskan med Stora Stämpeln. Sedan kände hon på lilla stämpeln i fickan. Stora Stämpeln hade aldrig lämnat tillbaka ett humör.
+
+Det hade hennes.
+
+Knut kom tillbaka uppför backen med en enda bulle på skyffeln. Sedan hade han ingenting att sopa. Han visste inte vad han skulle göra med händerna.
+
+Han sopade lite på en duva.
+
+Ibbe räknade bullar. Han pekade på var och en, med hela handen.
+
+– Tvåhundranittioåtta. Tvåhundranittionio ...
+
+Plopp.
+
+På marken låg en randig vänstervante.
+
+– Någon har tappat en vante, sa Ibbe.
+
+– Du, sa Majken.
+
+– Jag har aldrig tappat något i hela mitt liv.
+
+Knut var där på en sekund. Han sopade upp vanten och höll den mot ljuset.
+
+– En liten sovsäck, sa han. Åt en mus.
+
+– Hylla 1, sa Majken.
+
+Bullan hade burit med sig skylten och ställt den mot bordet. Nu stod hon och såg på den. Hon strök över ett ord med en mjölig tumme. Sedan doppade hon fingret i kanel och skrev dit två nya.
+
+BULLAN BÅNG – STADENS BAGARE.
+
+OFTAST GLAD.
+
+Då hördes det, någonstans i vimlet.
+
+Plopp.
+
+Och strax efter: ett fniss.
+
+– En groda, sa Ibbe. Det hör man.
+
+Majken suckade inte ens. Hon tog fram en ny Blankett 7B ur en ny bunt.
+
+Studsar. Rullar. Låter.
+
+Och längst ner en liten sned ruta. Den fanns redan.
+
+Hon hade ritat dit den på hela högen.
+
+[BILD: Närbild på en tjock hög med Blankett 7B i Majkens händer. På varenda blad, så långt ner i högen man kan se: samma sneda, handritade ruta med ordet "fnissar". Bakom högen, i vimlet av ben, studsar något litet. Det är inte vitt den här gången.]
