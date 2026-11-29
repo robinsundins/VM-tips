@@ -1,6 +1,6 @@
 # Vem har tappat humöret?
 
-*Hittegodset i Snubbelstad, bok 1 – version 3, sammanslagen från kapitelfilerna i `manus/`. Ändra i kapitelfilerna, inte här.*
+*Hittegodset i Snubbelstad, bok 1 – version 4, sammanslagen från kapitelfilerna i `manus/`. Ändra i kapitelfilerna, inte här.*
 
 ---
 
@@ -134,21 +134,21 @@ Majken kryssade.
 
 Han kliade sig där humöret hade studsat.
 
-– Då går det omkring någon som är sur, sa han. Den som tappar humöret blir sur. Det vet väl alla.
+– Då går det omkring någon som är sur, sa han. Den som tappar humöret blir sur.
 
-Det visste faktiskt alla. Ibbe hade rätt, för en gångs skull.
+Det visste faktiskt alla. Ibbe såg lite förvånad ut själv.
 
-Majken tog fram stämpeln. Lilla stämpeln, alltså.
+Majken tog fram stämpeln.
 
-Stora Stämpeln fanns bara på en bild på väggen. Den riktiga bar Sture Stämpel i en egen väska. Han var stadens kontrollant. En kontrollant går runt och ser efter att alla gör rätt. Majken tittade på bilden varje dag. Vissa dagar två gånger.
-
-Humöret fick syn på lilla stämpeln. Det fnissade.
+Humöret fick syn på den. Det fnissade.
 
 – Den är inte rolig, sa Majken.
 
 Humöret fick syn på Vantberget. Det fnissade så att det fick hicka.
 
-Då kom Hubert Hittepå ut från rummet bakom disken. Han var föreståndare. Det är den som bestämmer på kontoret. Mustaschen kom först och Hubert en stund senare.
+Då kom Hubert Hittepå ut från rummet bakom disken. Han var föreståndare. Det betyder att han bestämde. Han mindes bara inte vad.
+
+Mustaschen kom först och Hubert en stund senare.
 
 Humöret såg mustaschen. Det fick lägga sig ner en stund.
 
@@ -166,6 +166,42 @@ Hon ritade en ruta. Den blev lite sned. Hon kryssade i den ändå.
 
 [BILD: Närbild på Blankett 7B. Prydliga tryckta rutor: STUDSAR (ikryssad), RULLAR, LÅTER. Längst ner en sned ruta ritad för hand, med ordet "fnissar" i Majkens handstil. Också ikryssad.]
 
+Boing.
+
+Den här gången tog det i väggen. Där hängde en bild i guldram. Nu hängde den snett.
+
+– Inte den! sa Majken.
+
+Hon rättade till bilden med två fingrar. På den stod Sture Stämpel, stadens kontrollant, med Stora Stämpeln i famnen.
+
+– Du tittar på den varje dag, sa Ibbe.
+
+– Vissa dagar två gånger, sa Majken.
+
+Hon såg på sin egen stämpel. Det var lilla stämpeln. Den fick plats i fickan.
+
+Då rörde det sig i fickan.
+
+– Nu?
+
+Upp tittade något litet, grått och luddigt. Det var Nuda.
+
+Nuda var ett tålamod, och ett väldigt kort. Ett tålamod är det man väntar med. Nuda orkade vänta i fyra sekunder.
+
+– Nu?
+
+– Snart, sa Majken.
+
+Nuda bodde i hennes ficka, för ingen hade hämtat det.
+
+Nu tittade det också på bilden. Men inte på stämpeln. Det tittade på mannen i hatten.
+
+– Det är hans, sa Ibbe. Det vet hela stan.
+
+– Utom Sture, sa Majken.
+
+[BILD: Väggen bakom disken. En bild i guldram: Sture Stämpel i hatt, rak som en linjal, med Stora Stämpeln i famnen som ett spädbarn. Stämpeln är stor som en limpa och har handtag av guld. Nedanför står Majken med sin lilla stämpel i handen och tittar upp på den stora. Ur hennes förklädesficka tittar Nuda upp åt samma håll – fast på mannen.]
+
 – Först ska det vägas, sa hon. Enligt reglerna.
 
 Hon lade humöret på vågen.
@@ -178,7 +214,7 @@ Boing. Huberts mustasch. Där blev det sittande. Det ville inte ner.
 
 Ingen frågade vad han menade. Hubert sa så mycket.
 
-[BILD: Humöret mitt i luften ovanför vågen. Majken med pennan lyft. Hubert skelar ner mot sin egen mustasch, som har en liten grop i sig.]
+[BILD: Humöret mitt i luften ovanför vågen. Majken med pennan lyft. Hubert skelar ner mot sin egen mustasch, som har en liten grop i sig. Nuda hänger över kanten på förklädesfickan och tittar på.]
 
 – Jag håller i det, sa Ibbe.
 
@@ -189,28 +225,6 @@ Han plockade ner humöret och tryckte fast det på vågen. Vågen visade två ki
 – Jag har tunga händer. Det vet väl alla.
 
 Majken suckade och skrev: Vikt: studsig.
-
-Då rörde det sig i hennes förklädesficka.
-
-– Nu?
-
-Upp ur fickan tittade något litet, grått och luddigt. Det var Nuda.
-
-Nuda var ett tålamod. Tålamod är det man har när man kan vänta. Nuda var ett väldigt kort tålamod. Det kunde vänta i ungefär fyra sekunder.
-
-Ingen hade hämtat det, så det bodde på kontoret. Det kunde säga en enda sak.
-
-– Nu?
-
-– Snart, sa Majken.
-
-Nudas blankett satt på väggen och hade suttit där länge. På raden "Ägare" hade Majken skrivit med blyerts: Sture Stämpel?
-
-– Det är Sture Stämpels, sa Ibbe. Det vet hela stan.
-
-– Utom Sture, sa Majken.
-
-Hon hade försökt säga det till honom sju gånger. Han hade aldrig tid att höra klart.
 
 – Nu? sa Nuda.
 
@@ -426,7 +440,9 @@ Majken vek ihop Blankett 7B och lade ner den i kassen igen. Sedan lade hon dit h
 
 – Det vet jag snart, sa Ibbe.
 
-Den här gången fick kassen bestämma. Den drog dem förbi hittegodskontoret och ända bort till ett hus med en kringla. Över dörren satt en skylt.
+Den här gången fick kassen bestämma. Humöret sniffade i luften och drog dit det luktade kardemumma.
+
+Förbi hittegodskontoret. Förbi en kiosk där det stod UPPHITTAT ÄR MITT. Och ända bort till ett hus med en kringla. Över dörren satt en skylt.
 
 BULLAN BÅNG – STADENS GLADASTE BAGARE
 
@@ -630,7 +646,9 @@ Handen stängdes.
 
 – Nu har det en prislapp, sa Fiffi Fynd.
 
-Fiffi hade en kiosk tvärs över gatan från hittegodskontoret. Hon stoppade humöret i en burk, skruvade på locket och sprang dit. När Majken och Ibbe kom fram hängde där redan en ny skylt. Färgen var inte torr.
+Fiffi hade en kiosk tvärs över gatan från hittegodskontoret. Hon var lika gammal som Majken och hade en penna bakom varje öra. En för priser och en för högre priser.
+
+Hon stoppade humöret i en burk, skruvade på locket och sprang dit. När Majken och Ibbe kom fram hängde där redan en ny skylt. Färgen var inte torr.
 
 EN GLAD STUND, 2 KRONOR
 
@@ -642,11 +660,13 @@ En farbror betalade. Fiffi skruvade av locket och satte humöret på hans axel. 
 
 – Det är mjöl, sa Fiffi. Tiden är ute. Nästa!
 
+En pojke försökte knåda sin lillasyster.
+
+– Nästa!
+
 En tant klappade en limpa.
 
 – Limpan kostar en krona extra.
-
-En pojke försökte knåda sin lillasyster.
 
 Farbrorn ställde sig sist i kön igen.
 
@@ -659,6 +679,8 @@ Farbrorn ställde sig sist i kön igen.
 – Jag säljer det inte. Jag lånar ut det. För två kronor.
 
 Majken bläddrade i sin bunt. Hon hade ingen blankett om att låna ut.
+
+– Jag har en, sa Fiffi. Den kostar en krona.
 
 Då tystnade hela kön.
 
@@ -678,15 +700,21 @@ Något litet och grått hade klättrat ur Majkens förklädesficka. Nu satt det 
 
 – Ludd, sa Sture och borstade.
 
+– Det är inte ludd, sa Majken. Det är ditt tåla...
+
+– Nå? Nu då? sa Sture till Fiffi.
+
+Det var inte första gången Majken försökte. Han hade aldrig tid att höra klart.
+
 – Nu? sa luddet.
 
 Majken såg på Ibbe. Ibbe såg på Fiffi. Fiffi såg på ett moln.
 
 Sture såg ingenting. Majken stoppade tillbaka Nuda i fickan.
 
-Då hoppade humöret. Från limpan, över hela kön och ner på Stures hatt.
+Då hoppade humöret. Från tantens axel, över hela kön och ner på Stures hatt.
 
-Sture stod alldeles stilla. Mungiporna åkte uppåt. De hade aldrig varit där uppe förut, och de darrade lite.
+Sture stod alldeles stilla. Mungiporna åkte uppåt. De hittade inte riktigt vägen, och de darrade lite.
 
 På Fiffis disk låg en bulle. Den var fyra dagar gammal och hård som en sten. Men den var rund.
 
@@ -760,19 +788,13 @@ Hon lade händerna bakom ryggen.
 
 [BILD: Sture håller fram Stora Stämpeln med båda händerna, som en tårta. Majken står framför honom med händerna bakom ryggen. Bakifrån ser vi att hon håller så hårt i sina egna fingrar att knogarna är vita.]
 
-Ibbe öppnade munnen. Han kom inte på något att säga. Det hade aldrig hänt förut.
+Ibbe öppnade munnen. Han kom inte på något att säga. Det var första gången i hela hans liv.
 
 – Bullan! ropade Sture. Bullan ska också bli godkänd!
 
 Han dansade i väg mot bageriet med stämpeln i ena handen och bullen i den andra. Hela kön dansade efter.
 
-– Varför tog du den inte? sa Ibbe.
-
-– Det var inte Sture som gav mig den, sa Majken. Det var humöret.
-
-– Jag hade tagit den ändå, sa Ibbe.
-
-Sist i kön gick hunden. Den var ju godkänd.
+Sist gick hunden. Den var ju godkänd.
 
 ---
 
@@ -783,6 +805,12 @@ I Bullan Bångs bageri får det plats åtta personer.
 Nu stod där 43. Och en hund.
 
 Längst fram stod Sture Stämpel med humöret på hatten. Längst bak stod Majken och Ibbe, för de hade inte dansat.
+
+– Varför tog du den inte? viskade Ibbe.
+
+– Det var humöret som frågade, sa Majken. Det gäller inte. Enligt reglerna.
+
+– Jag hade tagit den ändå.
 
 Bullan stod vid bänken med ryggen mot allihop.
 
@@ -1032,8 +1060,6 @@ Och sedan skrattade Bullan Bång. Det var ett runt och bullrigt skratt, och det 
 
 Hon skrattade så att det sura inte fick plats längre.
 
-Nu fanns det plats för något annat.
-
 Och från hyllan:
 
 Ppolp.
@@ -1082,7 +1108,7 @@ Bullan såg på klockan. Hon slutade le.
 
 – Festen är i morgon bitti, sa hon.
 
-På plåtarna låg 300 bullar med hörn. Och en rund.
+I bageriet fanns 300 bullar med hörn. Och en rund.
 
 – Tvåhundranittionio, sa Ibbe. Jag åt en.
 
@@ -1150,8 +1176,6 @@ Majken tog fram Blankett 3.
 
 [BILD: Olga Ojdå klappar händerna och strålar. Hakan ligger på marken vid hennes fötter. Hon har inte märkt något. Majken står redan bredvid med Blankett 3 och pennan.]
 
-Fiffi Fynd sålde platser längst fram, en krona styck.
-
 – En snögubbe, sa Hubert Hittepå. Jag minns den väl.
 
 – Det där är mitt torn, sa Ibbe. Jag kom på det.
@@ -1164,7 +1188,7 @@ Sture Stämpel gick ett varv runt jättebullen. Han mätte ett hörn med linjal.
 
 – Fyra hörn. Raka. Godkänt.
 
-På hans byxben satt lite grått ludd.
+På hans byxben satt lite grått ludd. Det hade klättrat ur Majkens ficka igen.
 
 – Nu?
 
@@ -1176,7 +1200,7 @@ Sture läste det noga, från början till slut.
 
 – Blankett 12, sa han. Äntligen en bulle med papperen i ordning.
 
-Sedan väntade han.
+Han skrev under. Han kryssade i "kort". Sedan väntade han på sitt skratt.
 
 En sekund. Nuda satte sig upp.
 
@@ -1190,11 +1214,11 @@ Fyra.
 
 Nuda sjönk ihop. Majken plockade ner det och stoppade det i fickan. Sture märkte ingenting.
 
-– Fyra sekunder, sa Ibbe. Det är rekord.
+– Fyra sekunder, sa Ibbe. Hans rekord.
 
-– Han måste vänta klart, sa Majken. Det gör han aldrig.
+– Så nära, sa Majken.
 
-– Nästa år kanske, sa Ibbe.
+– Nästa år kanske.
 
 Majken såg på väskan med Stora Stämpeln. Sedan kände hon på lilla stämpeln i fickan.
 
@@ -1204,13 +1228,21 @@ Lilla stämpeln hade lämnat tillbaka ett humör.
 
 Det tyckte i alla fall Majken.
 
-Knut kom tillbaka uppför backen med en enda bulle på skyffeln. Sedan hade han ingenting att sopa. Han visste inte vad han skulle göra med händerna.
+Knut kom tillbaka uppför backen med en enda bulle på skyffeln.
+
+– Stadens enda runda bulle, sa Fiffi Fynd och satte en prislapp på den. Tio kronor.
+
+– Den har rullat nerför hela backen, sa Majken.
+
+– Elva. Den har varit med om saker.
+
+Sedan hade Knut ingenting att sopa. Han visste inte vad han skulle göra med händerna.
 
 Han sopade lite på en duva.
 
 Ibbe räknade bullar. Han pekade på var och en, med hela handen.
 
-– Tvåhundranittioåtta. Tvåhundranittionio ...
+– Tvåhundranittiosju. Tvåhundranittioåtta ...
 
 Plopp.
 

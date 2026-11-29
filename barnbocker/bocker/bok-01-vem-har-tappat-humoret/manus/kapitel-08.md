@@ -114,8 +114,6 @@ Och sedan skrattade Bullan Bång. Det var ett runt och bullrigt skratt, och det 
 
 Hon skrattade så att det sura inte fick plats längre.
 
-Nu fanns det plats för något annat.
-
 Och från hyllan:
 
 Ppolp.
@@ -164,7 +162,7 @@ Bullan såg på klockan. Hon slutade le.
 
 – Festen är i morgon bitti, sa hon.
 
-På plåtarna låg 300 bullar med hörn. Och en rund.
+I bageriet fanns 300 bullar med hörn. Och en rund.
 
 – Tvåhundranittionio, sa Ibbe. Jag åt en.
 

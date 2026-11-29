@@ -22,21 +22,21 @@ Majken kryssade.
 
 Han kliade sig där humöret hade studsat.
 
-– Då går det omkring någon som är sur, sa han. Den som tappar humöret blir sur. Det vet väl alla.
+– Då går det omkring någon som är sur, sa han. Den som tappar humöret blir sur.
 
-Det visste faktiskt alla. Ibbe hade rätt, för en gångs skull.
+Det visste faktiskt alla. Ibbe såg lite förvånad ut själv.
 
-Majken tog fram stämpeln. Lilla stämpeln, alltså.
+Majken tog fram stämpeln.
 
-Stora Stämpeln fanns bara på en bild på väggen. Den riktiga bar Sture Stämpel i en egen väska. Han var stadens kontrollant. En kontrollant går runt och ser efter att alla gör rätt. Majken tittade på bilden varje dag. Vissa dagar två gånger.
-
-Humöret fick syn på lilla stämpeln. Det fnissade.
+Humöret fick syn på den. Det fnissade.
 
 – Den är inte rolig, sa Majken.
 
 Humöret fick syn på Vantberget. Det fnissade så att det fick hicka.
 
-Då kom Hubert Hittepå ut från rummet bakom disken. Han var föreståndare. Det är den som bestämmer på kontoret. Mustaschen kom först och Hubert en stund senare.
+Då kom Hubert Hittepå ut från rummet bakom disken. Han var föreståndare. Det betyder att han bestämde. Han mindes bara inte vad.
+
+Mustaschen kom först och Hubert en stund senare.
 
 Humöret såg mustaschen. Det fick lägga sig ner en stund.
 
@@ -54,6 +54,42 @@ Hon ritade en ruta. Den blev lite sned. Hon kryssade i den ändå.
 
 [BILD: Närbild på Blankett 7B. Prydliga tryckta rutor: STUDSAR (ikryssad), RULLAR, LÅTER. Längst ner en sned ruta ritad för hand, med ordet "fnissar" i Majkens handstil. Också ikryssad.]
 
+Boing.
+
+Den här gången tog det i väggen. Där hängde en bild i guldram. Nu hängde den snett.
+
+– Inte den! sa Majken.
+
+Hon rättade till bilden med två fingrar. På den stod Sture Stämpel, stadens kontrollant, med Stora Stämpeln i famnen.
+
+– Du tittar på den varje dag, sa Ibbe.
+
+– Vissa dagar två gånger, sa Majken.
+
+Hon såg på sin egen stämpel. Det var lilla stämpeln. Den fick plats i fickan.
+
+Då rörde det sig i fickan.
+
+– Nu?
+
+Upp tittade något litet, grått och luddigt. Det var Nuda.
+
+Nuda var ett tålamod, och ett väldigt kort. Ett tålamod är det man väntar med. Nuda orkade vänta i fyra sekunder.
+
+– Nu?
+
+– Snart, sa Majken.
+
+Nuda bodde i hennes ficka, för ingen hade hämtat det.
+
+Nu tittade det också på bilden. Men inte på stämpeln. Det tittade på mannen i hatten.
+
+– Det är hans, sa Ibbe. Det vet hela stan.
+
+– Utom Sture, sa Majken.
+
+[BILD: Väggen bakom disken. En bild i guldram: Sture Stämpel i hatt, rak som en linjal, med Stora Stämpeln i famnen som ett spädbarn. Stämpeln är stor som en limpa och har handtag av guld. Nedanför står Majken med sin lilla stämpel i handen och tittar upp på den stora. Ur hennes förklädesficka tittar Nuda upp åt samma håll – fast på mannen.]
+
 – Först ska det vägas, sa hon. Enligt reglerna.
 
 Hon lade humöret på vågen.
@@ -66,7 +102,7 @@ Boing. Huberts mustasch. Där blev det sittande. Det ville inte ner.
 
 Ingen frågade vad han menade. Hubert sa så mycket.
 
-[BILD: Humöret mitt i luften ovanför vågen. Majken med pennan lyft. Hubert skelar ner mot sin egen mustasch, som har en liten grop i sig.]
+[BILD: Humöret mitt i luften ovanför vågen. Majken med pennan lyft. Hubert skelar ner mot sin egen mustasch, som har en liten grop i sig. Nuda hänger över kanten på förklädesfickan och tittar på.]
 
 – Jag håller i det, sa Ibbe.
 
@@ -77,28 +113,6 @@ Han plockade ner humöret och tryckte fast det på vågen. Vågen visade två ki
 – Jag har tunga händer. Det vet väl alla.
 
 Majken suckade och skrev: Vikt: studsig.
-
-Då rörde det sig i hennes förklädesficka.
-
-– Nu?
-
-Upp ur fickan tittade något litet, grått och luddigt. Det var Nuda.
-
-Nuda var ett tålamod. Tålamod är det man har när man kan vänta. Nuda var ett väldigt kort tålamod. Det kunde vänta i ungefär fyra sekunder.
-
-Ingen hade hämtat det, så det bodde på kontoret. Det kunde säga en enda sak.
-
-– Nu?
-
-– Snart, sa Majken.
-
-Nudas blankett satt på väggen och hade suttit där länge. På raden "Ägare" hade Majken skrivit med blyerts: Sture Stämpel?
-
-– Det är Sture Stämpels, sa Ibbe. Det vet hela stan.
-
-– Utom Sture, sa Majken.
-
-Hon hade försökt säga det till honom sju gånger. Han hade aldrig tid att höra klart.
 
 – Nu? sa Nuda.
 

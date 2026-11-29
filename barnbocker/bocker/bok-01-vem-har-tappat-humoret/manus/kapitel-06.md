@@ -4,7 +4,9 @@
 
 – Nu har det en prislapp, sa Fiffi Fynd.
 
-Fiffi hade en kiosk tvärs över gatan från hittegodskontoret. Hon stoppade humöret i en burk, skruvade på locket och sprang dit. När Majken och Ibbe kom fram hängde där redan en ny skylt. Färgen var inte torr.
+Fiffi hade en kiosk tvärs över gatan från hittegodskontoret. Hon var lika gammal som Majken och hade en penna bakom varje öra. En för priser och en för högre priser.
+
+Hon stoppade humöret i en burk, skruvade på locket och sprang dit. När Majken och Ibbe kom fram hängde där redan en ny skylt. Färgen var inte torr.
 
 EN GLAD STUND, 2 KRONOR
 
@@ -16,11 +18,13 @@ En farbror betalade. Fiffi skruvade av locket och satte humöret på hans axel. 
 
 – Det är mjöl, sa Fiffi. Tiden är ute. Nästa!
 
+En pojke försökte knåda sin lillasyster.
+
+– Nästa!
+
 En tant klappade en limpa.
 
 – Limpan kostar en krona extra.
-
-En pojke försökte knåda sin lillasyster.
 
 Farbrorn ställde sig sist i kön igen.
 
@@ -33,6 +37,8 @@ Farbrorn ställde sig sist i kön igen.
 – Jag säljer det inte. Jag lånar ut det. För två kronor.
 
 Majken bläddrade i sin bunt. Hon hade ingen blankett om att låna ut.
+
+– Jag har en, sa Fiffi. Den kostar en krona.
 
 Då tystnade hela kön.
 
@@ -52,15 +58,21 @@ Något litet och grått hade klättrat ur Majkens förklädesficka. Nu satt det 
 
 – Ludd, sa Sture och borstade.
 
+– Det är inte ludd, sa Majken. Det är ditt tåla...
+
+– Nå? Nu då? sa Sture till Fiffi.
+
+Det var inte första gången Majken försökte. Han hade aldrig tid att höra klart.
+
 – Nu? sa luddet.
 
 Majken såg på Ibbe. Ibbe såg på Fiffi. Fiffi såg på ett moln.
 
 Sture såg ingenting. Majken stoppade tillbaka Nuda i fickan.
 
-Då hoppade humöret. Från limpan, över hela kön och ner på Stures hatt.
+Då hoppade humöret. Från tantens axel, över hela kön och ner på Stures hatt.
 
-Sture stod alldeles stilla. Mungiporna åkte uppåt. De hade aldrig varit där uppe förut, och de darrade lite.
+Sture stod alldeles stilla. Mungiporna åkte uppåt. De hittade inte riktigt vägen, och de darrade lite.
 
 På Fiffis disk låg en bulle. Den var fyra dagar gammal och hård som en sten. Men den var rund.
 
@@ -134,16 +146,10 @@ Hon lade händerna bakom ryggen.
 
 [BILD: Sture håller fram Stora Stämpeln med båda händerna, som en tårta. Majken står framför honom med händerna bakom ryggen. Bakifrån ser vi att hon håller så hårt i sina egna fingrar att knogarna är vita.]
 
-Ibbe öppnade munnen. Han kom inte på något att säga. Det hade aldrig hänt förut.
+Ibbe öppnade munnen. Han kom inte på något att säga. Det var första gången i hela hans liv.
 
 – Bullan! ropade Sture. Bullan ska också bli godkänd!
 
 Han dansade i väg mot bageriet med stämpeln i ena handen och bullen i den andra. Hela kön dansade efter.
 
-– Varför tog du den inte? sa Ibbe.
-
-– Det var inte Sture som gav mig den, sa Majken. Det var humöret.
-
-– Jag hade tagit den ändå, sa Ibbe.
-
-Sist i kön gick hunden. Den var ju godkänd.
+Sist gick hunden. Den var ju godkänd.

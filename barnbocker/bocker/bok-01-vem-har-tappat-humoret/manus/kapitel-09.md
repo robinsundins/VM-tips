@@ -42,8 +42,6 @@ Majken tog fram Blankett 3.
 
 [BILD: Olga Ojdå klappar händerna och strålar. Hakan ligger på marken vid hennes fötter. Hon har inte märkt något. Majken står redan bredvid med Blankett 3 och pennan.]
 
-Fiffi Fynd sålde platser längst fram, en krona styck.
-
 – En snögubbe, sa Hubert Hittepå. Jag minns den väl.
 
 – Det där är mitt torn, sa Ibbe. Jag kom på det.
@@ -56,7 +54,7 @@ Sture Stämpel gick ett varv runt jättebullen. Han mätte ett hörn med linjal.
 
 – Fyra hörn. Raka. Godkänt.
 
-På hans byxben satt lite grått ludd.
+På hans byxben satt lite grått ludd. Det hade klättrat ur Majkens ficka igen.
 
 – Nu?
 
@@ -68,7 +66,7 @@ Sture läste det noga, från början till slut.
 
 – Blankett 12, sa han. Äntligen en bulle med papperen i ordning.
 
-Sedan väntade han.
+Han skrev under. Han kryssade i "kort". Sedan väntade han på sitt skratt.
 
 En sekund. Nuda satte sig upp.
 
@@ -82,11 +80,11 @@ Fyra.
 
 Nuda sjönk ihop. Majken plockade ner det och stoppade det i fickan. Sture märkte ingenting.
 
-– Fyra sekunder, sa Ibbe. Det är rekord.
+– Fyra sekunder, sa Ibbe. Hans rekord.
 
-– Han måste vänta klart, sa Majken. Det gör han aldrig.
+– Så nära, sa Majken.
 
-– Nästa år kanske, sa Ibbe.
+– Nästa år kanske.
 
 Majken såg på väskan med Stora Stämpeln. Sedan kände hon på lilla stämpeln i fickan.
 
@@ -96,13 +94,21 @@ Lilla stämpeln hade lämnat tillbaka ett humör.
 
 Det tyckte i alla fall Majken.
 
-Knut kom tillbaka uppför backen med en enda bulle på skyffeln. Sedan hade han ingenting att sopa. Han visste inte vad han skulle göra med händerna.
+Knut kom tillbaka uppför backen med en enda bulle på skyffeln.
+
+– Stadens enda runda bulle, sa Fiffi Fynd och satte en prislapp på den. Tio kronor.
+
+– Den har rullat nerför hela backen, sa Majken.
+
+– Elva. Den har varit med om saker.
+
+Sedan hade Knut ingenting att sopa. Han visste inte vad han skulle göra med händerna.
 
 Han sopade lite på en duva.
 
 Ibbe räknade bullar. Han pekade på var och en, med hela handen.
 
-– Tvåhundranittioåtta. Tvåhundranittionio ...
+– Tvåhundranittiosju. Tvåhundranittioåtta ...
 
 Plopp.
 

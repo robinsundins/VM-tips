@@ -87,3 +87,22 @@ Roligt 4/5, spännande 3/5, lätt att hänga med 3/5. Barnet kunde nu förklara 
 Om det inte räcker finns tre vägar: (1) tona ner Nuda i bok 1 så att läsaren inte väntar sig en upplösning, (2) låta Nuda hoppa hem en kort stund i slutet och trilla av igen, eller (3) ändra beslutet och låta tråden lösas upp längre fram i serien.
 
 **Också kvar:** mitten av kapitel 2 är fortfarande bokens segaste ställe (Stora Stämpeln och Nuda presenteras efter varandra), och Fiffi Fynd är den figur som testläsarna bryr sig minst om.
+
+## Version 4
+
+Version 3 finns i git som commit `e709923`. Version 4 är den som ligger i `manus/` och i `hela-manuset.md` nu.
+
+**Humor-doktorns slutkontroll (version 3):** inga skämt hade gått förlorade. Kapitel 2 var fortfarande bokens enda svacka. **Seriebibel-väktarens slutkontroll:** alla tio tidigare fel lösta, några nya småsaker.
+
+### Val jag tog inför version 4
+
+| Fråga | Jag valde |
+|---|---|
+| Kapitel 2 | Ombyggt kring bilden på väggen: humöret studsar i en bild av Sture med Stora Stämpeln, och Nuda tittar på mannen i hatten. Sture och Nuda presenteras i handling i stället för i två förklarande stycken. |
+| Varför säger ingen till Sture? | Majken försöker i kap 6: "Det är inte ludd. Det är ditt tåla…" och han avbryter med "Nå? Nu då?". **Obs:** det går lite längre än "barnen pratar bakom hans rygg". Han fattar fortfarande ingenting. Säg till om det ska bort. |
+| Majkens nej till Stora Stämpeln | Flyttat till början av kap 7 och i hennes egen röst: "Det var humöret som frågade. Det gäller inte. Enligt reglerna." Kap 6 slutar nu rent på hunden. |
+| Nuda och Sture i slutet | Sture kryssar i "kort" på Blankett 12 och väntar på sitt skratt i fyra sekunder. Ibbe: "Hans rekord." Majken: "Så nära." Majken säger inte längre regeln rakt ut. |
+| Fiffi Fynd | Får en penna bakom varje öra ("en för priser och en för högre priser"), säljer en blankett till Majken för en krona, och sätter prislapp på den enda runda bullen ("Elva. Den har varit med om saker."). Kiosken syns redan i kap 4. |
+| Kap 8 | "Nu fanns det plats för något annat." struken – raden förklarade raden före. |
+
+**Idé jag inte genomförde (kräver ditt beslut):** Fiffis kiosk har en låda med bara högervantar, som spegel till Vantberget.

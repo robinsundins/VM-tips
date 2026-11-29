@@ -6,6 +6,12 @@ Nu stod där 43. Och en hund.
 
 Längst fram stod Sture Stämpel med humöret på hatten. Längst bak stod Majken och Ibbe, för de hade inte dansat.
 
+– Varför tog du den inte? viskade Ibbe.
+
+– Det var humöret som frågade, sa Majken. Det gäller inte. Enligt reglerna.
+
+– Jag hade tagit den ändå.
+
 Bullan stod vid bänken med ryggen mot allihop.
 
 BÅNG.

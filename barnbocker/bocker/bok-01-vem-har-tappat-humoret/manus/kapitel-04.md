@@ -82,7 +82,9 @@ Majken vek ihop Blankett 7B och lade ner den i kassen igen. Sedan lade hon dit h
 
 – Det vet jag snart, sa Ibbe.
 
-Den här gången fick kassen bestämma. Den drog dem förbi hittegodskontoret och ända bort till ett hus med en kringla. Över dörren satt en skylt.
+Den här gången fick kassen bestämma. Humöret sniffade i luften och drog dit det luktade kardemumma.
+
+Förbi hittegodskontoret. Förbi en kiosk där det stod UPPHITTAT ÄR MITT. Och ända bort till ett hus med en kringla. Över dörren satt en skylt.
 
 BULLAN BÅNG – STADENS GLADASTE BAGARE
 
