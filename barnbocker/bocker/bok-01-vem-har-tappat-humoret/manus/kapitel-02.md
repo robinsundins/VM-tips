@@ -102,7 +102,7 @@ Boing. Huberts mustasch. Där blev det sittande. Det ville inte ner.
 
 Ingen frågade vad han menade. Hubert sa så mycket.
 
-[BILD: Humöret mitt i luften ovanför vågen. Majken med pennan lyft. Hubert skelar ner mot sin egen mustasch, som har en liten grop i sig. Nuda hänger över kanten på förklädesfickan och tittar på.]
+[BILD: Humöret sitter i Huberts mustasch, som sjunker ner i en liten grop. Hubert skelar ner mot det. Vågen står tom. Majken med pennan lyft. Nuda hänger över kanten på förklädesfickan och tittar på.]
 
 – Jag håller i det, sa Ibbe.
 

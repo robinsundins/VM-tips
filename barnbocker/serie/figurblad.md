@@ -37,6 +37,17 @@ Bladen är avstämda mot `bocker/bok-01-vem-har-tappat-humoret/manus/kapitel-01.
 
 `bildstil.md` har uppdaterats på tre ställen där provprompterna citerar de ändrade blocken. **`seriebibel-vaktare` behöver få veta** om ändringarna godkänns.
 
+## Ändringslogg: avstämning mot manus version 4 (bok 1)
+
+Kort. Allt är märkt **ÄNDRAT** eller **NYTT (v4)** på sin plats. Inget block var godkänt.
+
+- **Fiffi Fynd, ÄNDRAT:** en penna bakom varje öra ("En för priser och en för högre priser", kap 6). Åldern är ändrad från 9 till 8, eftersom manuset nu säger att hon är "lika gammal som Majken".
+- **Nuda, NYTT läge:** *hänger över fickkanten* (kap 2, vägningen).
+- **Sture:** blocket är orört. Manuset bekräftar nu hatten ("mannen i hatten", kap 2), och bilden på kontorets vägg visar honom med Stora Stämpeln i famnen.
+- **Statister:** pojken och lillasystern i kön (kap 6) har inga egna block. De syns en gång, på håll.
+
+`bildstil.md` berörs inte: provprompterna där innehåller varken Fiffi eller bilden på väggen. **`seriebibel-vaktare` behöver få veta** om Fiffis ändringar godkänns.
+
 ## Så används bladen
 
 - Varje figur har ett **fast block** på engelska. Det beskriver bara det som alltid är sant.
@@ -104,6 +115,7 @@ Nuda, a tiny creature the size of a walnut: a squat, low tuft of steel-grey fluf
 
 **Lägen:**
 - *I fickan:* `Only Nuda's eyes and eyebrows show above the edge of the apron pocket.`
+- *Hänger över fickkanten (NYTT, v4, kap 2):* `Nuda hangs over the edge of the apron pocket, wide awake, with its whole face and both tiny feet outside the pocket, watching.`
 
 - **Från manus v3:** litet, grått och luddigt; åker i Majkens förklädesficka; klättrar själv ur fickan och sätter sig på Stures byxben (kap 6, 9).
 - **Likheten med Sture (regel 2, förslag):** samma stålgrå ludd som Stures ögonbryn och polisonger, **samma stränga buskiga ögonbryn**, och samma otåliga fot. Det syns även i svartvitt.
@@ -139,6 +151,7 @@ Sture Stämpel, a strict town inspector of about 55, short and square: a wide, b
 - *Glad med humöret (kap 6–7) (ÄNDRAT, "arms flung wide" struket):* `He beams with a huge, silly, delighted smile that does not suit his face at all, and his hat is tilted.`
 
 - **Från manus v3:** kontrollant, otålig, hatt och väska ("Runt hörnet kom en hatt, en väska och en man", kap 6), kavaj med krage (kap 7), byxben med "ludd". Ur kavajen faller en linjal och sju pennor (kap 7).
+- **Från manus v4:** på kontorets vägg hänger en bild i guldram av Sture "med Stora Stämpeln i famnen"; Nuda tittar på "mannen i hatten" (kap 2). I den bilden används hela blocket ovan plus rekvisitablocket för Stora Stämpeln, så att mannen i ramen och mannen i kap 6 är samma man.
 - **(förslag):** stämpelformen, plommonstopet, ögonbryn och polisonger, fickuret, den mörkröda slipsen, väskans utseende.
 - **Viktigt:** Sture har **ingen mustasch**, så att han inte blandas ihop med Hubert.
 - **Storlek:** kort – inte mycket längre än Majken. Då går det att tro på att Knut skakar honom som en dörrmatta.
@@ -169,14 +182,18 @@ Chin off: her chin has dropped off and lies nearby as a small, smooth, round, sk
 
 ## Fiffi Fynd
 
-**Silhuetten:** ett barn i alldeles för lång rock med bågnande fickor, keps på sned och en säljbricka i rem runt halsen.
+**Silhuetten:** ett barn i alldeles för lång rock med bågnande fickor, keps på sned, en penna som sticker ut bakom varje öra och en säljbricka i rem runt halsen.
+
+**ÄNDRAT (v4):** (1) "and a pencil tucked behind each ear, one on each side, two pencils in all, their ends sticking out from under her hair" är tillagt efter kepsen. (2) "9-year-old" är ändrat till "8-year-old". Se ändringsloggen.
 
 ```
-Fiffi Fynd, a clever 9-year-old girl who runs her own street kiosk. A straight black bob with a sharp fringe under an oversized flat cap worn sideways. Light brown skin, one eyebrow always raised, a sly one-sided smile. She wears a teal coat that is far too long for her, reaching her shoes, with rolled-up sleeves and many bulging pockets, and a wooden seller's tray hanging from a strap around her neck.
+Fiffi Fynd, a clever 8-year-old girl who runs her own street kiosk. A straight black bob with a sharp fringe under an oversized flat cap worn sideways, and a pencil tucked behind each ear, one on each side, two pencils in all, their ends sticking out from under her hair. Light brown skin, one eyebrow always raised, a sly one-sided smile. She wears a teal coat that is far too long for her, reaching her shoes, with rolled-up sleeves and many bulging pockets, and a wooden seller's tray hanging from a strap around her neck.
 ```
 
 - **Från manus v3:** en flicka ("hon") med egen kiosk tvärs över gatan från kontoret. Stoppar humöret i en burk och skruvar på locket (kap 6).
-- **(förslag):** allt utseende, och att hon är 9 år. Manuset säger inte hur gammal hon är.
+- **Från manus v4:** "lika gammal som Majken", alltså 8. "En penna bakom varje öra. En för priser och en för högre priser." Kiosken har skylten UPPHITTAT ÄR MITT (kap 4).
+- **(förslag):** allt övrigt utseende.
+- **Pennorna och Majken:** Majken har *en* penna, bakom höger öra. Fiffi har *två*. Rivalerna speglar varandra, och det är roligt, men bildverktyg smittar gärna antalet mellan dem. Kontrollera pennorna i varje bild där någon av dem är med.
 - **Uttryck:** aldrig elak min. Listig och nöjd, som någon som just gjort en bra affär.
 - **Att tänka på:** säljbrickan står i det fasta blocket. Bakom kioskluckan syns den knappt, men den finns där. Säg till om den hellre ska vara ett läge.
 
@@ -317,6 +334,6 @@ När en figur bara skymtar används kortblocket i stället för det fasta blocke
 
 ## Frågor till användaren
 
-Se rapporten från `bildprompt-regissor`. Kort: Ibbes och Majkens utseende, Fiffis ålder, Huberts svarta mustasch, Sture som stämpelform utan mustasch, Nudas ögonbryn, hur Olgas tappade haka ser ut, Bullans knut vid örat och mössa som sjunker ihop, hundens utseende.
+Se rapporten från `bildprompt-regissor`. Kort: Ibbes och Majkens utseende, Fiffis utseende (åldern kommer nu ur manus v4), Huberts svarta mustasch, Sture som stämpelform utan mustasch, Nudas ögonbryn, hur Olgas tappade haka ser ut, Bullans knut vid örat och mössa som sjunker ihop, hundens utseende.
 
 Om något block ändras ska `seriebibel-vaktare` få veta det.

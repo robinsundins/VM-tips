@@ -214,7 +214,7 @@ Boing. Huberts mustasch. Där blev det sittande. Det ville inte ner.
 
 Ingen frågade vad han menade. Hubert sa så mycket.
 
-[BILD: Humöret mitt i luften ovanför vågen. Majken med pennan lyft. Hubert skelar ner mot sin egen mustasch, som har en liten grop i sig. Nuda hänger över kanten på förklädesfickan och tittar på.]
+[BILD: Humöret sitter i Huberts mustasch, som sjunker ner i en liten grop. Hubert skelar ner mot det. Vågen står tom. Majken med pennan lyft. Nuda hänger över kanten på förklädesfickan och tittar på.]
 
 – Jag håller i det, sa Ibbe.
 
@@ -1036,7 +1036,7 @@ Hon tog närmaste bulle och tryckte in den i munnen på honom.
 
 Den hamnade på tvären. Ett hörn i varje kind.
 
-[BILD, helsida: Ibbes ansikte rakt framifrån. Bullen sitter på tvären i munnen, och hela ansiktet har blivit fyrkantigt: kinderna har hörn, ögonen är runda som tefat. Bakom honom, liten och oskarp, en hårknut som just börjat kröka sig i spetsen.]
+[BILD, helsida: Ibbes ansikte rakt framifrån. Bullen sitter på tvären i munnen, och hela ansiktet har blivit fyrkantigt: kinderna har hörn, ögonen är runda som tefat. I förgrunden, oskarp, Bullans axel och en hårknut som just börjat kröka sig i spetsen.]
 
 – Mmf, sa Ibbe. Mmf mmf mmf mmf.
 

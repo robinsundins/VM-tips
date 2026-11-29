@@ -3,10 +3,38 @@
 > # PRELIMINÄR – bygger på stilförslag A och ej godkända figurblad
 >
 > - **Stilen är inte vald.** Prompterna använder stilförslag A (tusch och en dekorfärg, kanelorange) ur `serie/bildstil.md`. Det är bildregissörens rekommendation, inte användarens beslut.
-> - **Figurbladen är inte godkända.** Blocken är kopierade ur `serie/figurblad.md` så som de såg ut efter nattens avstämning mot manus version 3.
+> - **Figurbladen är inte godkända.** Blocken är kopierade ur `serie/figurblad.md` så som de ser ut efter avstämningen mot manus version 4.
 > - **Ingen bild är genererad.** Prompterna är otestade.
 > - **Bildvalen är förslag.** Vilka bilder som ska finnas, och var, bestämmer användaren. Varje bild som inte har en `[BILD: …]`-markering i manuset är märkt **NY**.
 > - Manus och seriebibel är inte rörda.
+
+## Ändringslogg: avstämning mot manus version 4
+
+Kapitel 1, 3 och 5 är oförändrade i manuset. Allt nedan är fortfarande förslag.
+
+**Obs, ny numrering i kapitel 2.** K2-2 är nu en ny bild (Sture i guldram). Vägningsbilden, som förut hette K2-2, heter nu **K2-3**. Den gamla K2-3 (vinjetten "Nuda i fickan") är struken.
+
+| Bild | Vad som hänt | Varför |
+|---|---|---|
+| K2-2 | **Ny prompt:** Sture i guldram, Majken med lilla stämpeln, Nuda i fickan | Ny markering i kap 2 |
+| K2-3 (förut K2-2) | **Ändrad:** Nuda är vaken och hänger över fickkanten. Majken står vid diskens kortände så att fickan syns. Humöret sitter kvar i mustaschen, som texten säger | Markeringen har fått Nuda |
+| Gamla K2-3 | **Struken:** vinjetten "Nuda i fickan" | Den nya K2-2 visar samma sak på samma ställe, och gör dessutom jämförelsen med Sture |
+| K6-1 | **Ändrad:** Fiffis pennor. Pojken och lillasystern går därifrån i bakgrunden. Kiosken har fått sin gamla skylt | Kap 6 och kap 4 |
+| K6-2 | Bara bildtexten: Sture syns nu första gången *på bild* i K2-2, och i egen person här | Kap 2 |
+| K6-3, K6-4 | Bara Fiffis block (K6-3) och kioskens miljöblock | Kap 6 och kap 4 |
+| K7-1 | Bara en rad under Undvik: barnen står längst bak | Kap 7 |
+| K9-2 | Bara Fiffis block | Kap 6 |
+| K9-3 | **Ändrad:** Sture har skrivit under Blankett 12 och står och väntar på sitt skratt. Förut läste han | Kap 9 |
+| K9-4 | **Ändrad:** i bakgrunden ligger den runda bullen på Knuts skyffel, med Fiffis prislapp | Kap 9 |
+| O, K1-1, K1-2, K3-1, K3-2 | Bara kontorets miljöblock: bilden på väggen visar Sture med stämpeln i famnen, och Nudas blankett är borta | Kap 2 |
+
+**Block som ändrats (överallt, med sök-och-ersätt):**
+- **Fiffi Fynd:** en penna bakom varje öra, och 8 år i stället för 9 (manuset: "lika gammal som Majken"). Se `serie/figurblad.md`.
+- **Hittegodskontoret:** meningen om väggen.
+- **Fiffis kiosk:** en gammal stor skylt på taket (UPPHITTAT ÄR MITT läggs på i efterhand), utöver den nymålade över luckan.
+- **Nytt läge för Nuda:** "hänger över fickkanten" (K2-3).
+
+**Rörde inte:** K2-1, kapitel 4, K6-5, K7-2, K7-3, kapitel 8, K9-1, K9-5 och BV. Deras markeringar och textställen stämmer med version 4.
 
 ## Så byter du stil eller figurblock i efterhand
 
@@ -37,7 +65,7 @@ Stilblock A säger att dekorfärgen bara får sitta på det som prompten pekar u
 |---|---|
 | Snurran på humörets mage | Hela boken |
 | Bullans hår (rakt, sedan krökt, sedan snurra) | Kap 5–9 |
-| Snurran på en rund bulle | Bara tre bullar: Fiffis gamla (kap 6–7), den första nya (kap 8) och den som rullar (kap 9) |
+| Snurran på en rund bulle | Bara tre bullar: Fiffis gamla (kap 6–7), den första nya (kap 8) och den som rullar (kap 9, samma bulle i K9-1 och på Knuts skyffel i K9-4) |
 | Stämpelmärken av kanel | Kap 6–7, och hundens panna i kap 9 |
 | Kanelskriften på skylten | Kap 9 |
 | Ett sken under hinken | Kap 1, bara som en föraning |
@@ -73,17 +101,21 @@ Poängen kommer hos Fiffi: i K6-1 ligger de fem första sakerna till salu på ki
 
 **6. Brevinkastet och brevlådan.** Bageridörrens brevinkast är en bred, liggande rektangel (K7-3). Ibbes mun med bullen på tvären har exakt samma form (K8-3). Humöret tog sig in genom det ena och kom hem tack vare den andra.
 
-**7. Nuda och Sture har samma ögonbryn och samma otåliga fot.** Syns första gången i K2-3 (bara Nuda), sedan sida vid sida i K6-2. I K9-3 står bådas fötter stilla, och Nudas ögonbryn är hoppfulla i stället för stränga. Det är enda gången i boken.
+**7. Nuda och Sture har samma ögonbryn och samma otåliga fot.** Syns första gången i K2-2, där Nuda tittar upp ur fickan på mannen i guldramen: samma ögonbryn i ramen och i fickan. Sedan sida vid sida i K6-2. I K9-3 står bådas fötter stilla, och Nudas ögonbryn är hoppfulla i stället för stränga. Det är enda gången i boken.
 
 **8. Knuts skägg och kvast har samma form** när de syns i samma bild (K1-2, K7-2, K9-1).
 
-**9. Huberts glasögon sitter i pannan** i varje bild (K2-2, K3-1, K3-2). I K3-1 känner han efter dem i koftfickan.
+**9. Huberts glasögon sitter i pannan** i varje bild (K2-3, K3-1, K3-2). I K3-1 känner han efter dem i koftfickan.
 
 **10. Kringlan.** Bageriets kringelskylt hänger rätt i K3-3 och K4-3. I kap 7 snurrar den ett varv av ett BÅNG. I K7-3 hänger den upp och ner.
 
 **11. Vantberget.** 212 vantar när boken börjar. Ibbe tar sin (en grop i berget, K1-2), Knut bär dit en ny efter trängseln (K7-3) och Ibbe tappar sin igen (nummer 213). Baksidesvinjetten visar berget med de två nya överst.
 
 **12. Allt pekar åt höger utom Ibbe** (K3-3): kassen, hunden, en duva, en vindflöjel, tvätten på ett streck och mjölprickarna.
+
+**13. Fiffis prislappar på bullar (NYTT efter version 4).** Under Fiffis gamla runda bulle hänger en prislapp som bara läsaren ser (K6-3). På festen sätter hon en ny lapp på stadens enda runda bulle, och den ligger kvar på Knuts skyffel i bakgrunden (K9-4).
+
+**14. Sture hänger på väggen (NYTT efter version 4).** Bilden i guldram finns i kontorets miljöblock och syns alltså i varje kontorsbild från kap 1. Den som bläddrar tillbaka efter kap 6 hittar honom där.
 
 ## Miljöblock – preliminära
 
@@ -99,7 +131,7 @@ Efter miljöblocket står ibland en rad som börjar `In this picture:` med det s
 
 ## Bildlista
 
-34 prompter: omslag, 32 bilder i inlagan och en valfri baksidesvinjett. Av de 32 följer 18 manusets markeringar, en per markering och i manusets ordning (tre av dem med ett föreslaget ändrat motiv). 14 är nya.
+34 prompter: omslag, 32 bilder i inlagan och en valfri baksidesvinjett. Av de 32 följer 19 manusets markeringar, en per markering och i manusets ordning (tre av dem med ett föreslaget ändrat motiv). 13 är nya.
 
 Per kapitel: kap 1–5 har tre bilder var, kap 6 har fem, kap 7 har tre, kap 8 har fyra (varav en är tre små marginalvinjetter) och kap 9 har fem.
 
@@ -110,8 +142,8 @@ Per kapitel: kap 1–5 har tre bilder var, kap 6 har fem, kap 7 har tre, kap 8 h
 | K1-2 | 1 | Knut och hinken | manus | Halvsida |
 | K1-3 | 1 | Humöret tittar upp och fnissar | NY | Vinjett |
 | K2-1 | 2 | Blankett 7B | manus | Halvsida |
-| K2-2 | 2 | Humöret i Huberts mustasch | manus, ändrat motiv | Halvsida |
-| K2-3 | 2 | Nuda i fickan | NY | Vinjett |
+| K2-2 | 2 | Sture i guldram | manus | Halvsida |
+| K2-3 | 2 | Humöret i Huberts mustasch | manus, ändrat motiv | Halvsida |
 | K3-1 | 3 | Hubert luktar med hela mustaschen | NY | Halvsida |
 | K3-2 | 3 | Hubert och tröskeln | manus | Helsida |
 | K3-3 | 3 | Ibbe åt vänster, kassen åt höger | manus | Halvsida |
@@ -135,12 +167,12 @@ Per kapitel: kap 1–5 har tre bilder var, kap 6 har fem, kap 7 har tre, kap 8 h
 | K8-4 | 8 | Händerna och den runda bullen | manus | Halvsida |
 | K9-1 | 9 | Bullen som rullar | manus | Helsida |
 | K9-2 | 9 | Olga klappar händerna | manus | Halvsida |
-| K9-3 | 9 | Tre sekunder | NY | Halvsida |
+| K9-3 | 9 | Tre sekunder av fyra | NY | Halvsida |
 | K9-4 | 9 | Oftast glad | NY | Halvsida |
 | K9-5 | 9 | Hela högen | manus | Helsida |
 | BV | Baksida | Vantberget, nummer 213 | NY, valfri | Vinjett |
 
-**Bilder som valdes bort** (finns som idé om något kapitel känns tomt): lappen på Ibbes vante med tre rader (kap 1), mustaschen som kommer in före Hubert (kap 2), bullen som går "dunk, dunk, dunk" och stannar (kap 4), handen som stängs om humöret (kap 5), baksidan av blanketten med 39 streck (kap 7), Majkens fyrkanter i mjölet (kap 8). Blanketten med 39 streck bör i så fall ritas för hand: bildverktyg kan inte räkna.
+**Bilder som valdes bort** (finns som idé om något kapitel känns tomt): lappen på Ibbes vante med tre rader (kap 1), mustaschen som kommer in före Hubert (kap 2), vinjetten med bara Nuda i fickan och en trampande fot (kap 2, struken efter version 4), hunden som går sist i dansen (kap 6, sista raden), bullen som går "dunk, dunk, dunk" och stannar (kap 4), handen som stängs om humöret (kap 5), baksidan av blanketten med 39 streck (kap 7), Majkens fyrkanter i mjölet (kap 8). Blanketten med 39 streck bör i så fall ritas för hand: bildverktyg kan inte räkna.
 
 ## Konsekvens när bilderna görs
 
@@ -176,7 +208,7 @@ It is in mid-air, stretched tall from the bounce, with a wide, happy, open-mouth
 Nuda, a tiny creature the size of a walnut: a squat, low tuft of steel-grey fluff, wider than it is tall, like a ball of lint. Two small black dot eyes under two bushy, stern little grey eyebrows, no visible mouth, no arms, and two tiny dark feet, one of them always tapping impatiently.
 Only Nuda's eyes and eyebrows show above the edge of the apron pocket.
 
-Setting: a cosy, crowded small-town lost property office. A long wooden counter with an ink pad, an old weighing scale and a pile of forms on it. Behind the counter, tall wooden shelves filled with found objects, each with a blank paper tag on a string. The lowest shelf holds a tall heap of mittens of every pattern. On a higher shelf stands a single glass jar full of small folded paper notes. On the wall hangs a framed picture of a huge rubber stamp with a gold handle, and beside it one paper form pinned up with a drawing pin. One lamp hangs from the ceiling above the counter.
+Setting: a cosy, crowded small-town lost property office. A long wooden counter with an ink pad, an old weighing scale and a pile of forms on it. Behind the counter, tall wooden shelves filled with found objects, each with a blank paper tag on a string. The lowest shelf holds a tall heap of mittens of every pattern. On a higher shelf stands a single glass jar full of small folded paper notes. On the wall hangs a gold-framed picture of a short, square man in a bowler hat, holding a huge rubber stamp with a gold handle in his arms. One lamp hangs from the ceiling above the counter.
 In this picture: on the counter lies one single bun that is perfectly square, with four sharp corners and no swirl. A dotted trail of small round white flour marks leads from the door across the floor and up onto the counter.
 
 Composition: portrait format, at the eye level of the children, with the counter running across the lower half. The bouncing creature is the brightest thing in the picture and sits just below the empty title area. The girl is on the left, the boy on the right, both looking and leaning in different directions.
@@ -218,7 +250,7 @@ Chin off: her chin has dropped off and lies nearby as a small, smooth, round, sk
 
 Majken, an 8-year-old girl, small and upright with very straight posture. Straw-blond hair in two short, stiff braids that stick straight out sideways from her head, level like a ruler, and a fringe cut perfectly straight. Round serious face, small snub nose, light skin with a few freckles, calm steady eyes. She wears a dark green knitted sweater with a neat white collar, a grey-blue office apron that is much too big for her and reaches her ankles, with one large front pocket, knee socks pulled up to exactly the same height, and sturdy brown shoes. A sharpened pencil is tucked behind her right ear.
 
-Setting: a cosy, crowded small-town lost property office. A long wooden counter with an ink pad, an old weighing scale and a pile of forms on it. Behind the counter, tall wooden shelves filled with found objects, each with a blank paper tag on a string. The lowest shelf holds a tall heap of mittens of every pattern. On a higher shelf stands a single glass jar full of small folded paper notes. On the wall hangs a framed picture of a huge rubber stamp with a gold handle, and beside it one paper form pinned up with a drawing pin. One lamp hangs from the ceiling above the counter.
+Setting: a cosy, crowded small-town lost property office. A long wooden counter with an ink pad, an old weighing scale and a pile of forms on it. Behind the counter, tall wooden shelves filled with found objects, each with a blank paper tag on a string. The lowest shelf holds a tall heap of mittens of every pattern. On a higher shelf stands a single glass jar full of small folded paper notes. On the wall hangs a gold-framed picture of a short, square man in a bowler hat, holding a huge rubber stamp with a gold handle in his arms. One lamp hangs from the ceiling above the counter.
 In this picture: the heap of mittens is at its fullest. Through the glass pane of the entrance door, low down, the top of a scruffy black dog's head with one ear up and one ear down is passing by outside.
 
 Composition: landscape format. The old lady is on the left, seen in full figure from a little distance, never in close-up. The chin is a small round shape on the floor in the lower middle of the picture. The girl is on the right behind the counter. The open drawer sits between them.
@@ -258,7 +290,7 @@ He carries a wide push broom and a long-handled metal dustpan. The push broom is
 Ibbe, a 7-year-old boy, short and wiry, always leaning forward as if he is about to run. A big mop of black curly hair that stands up tall on top of his head, warm brown skin, large dark eyes, a gap where one front tooth is missing, chin lifted in total confidence. He wears a bright yellow jacket zipped up crookedly, a striped sweater, blue trousers with a patch on one knee, one sock pulled up and one sock slumped down around the ankle, and sneakers with untied laces.
 He wears a red-and-white striped knitted mitten on each hand.
 
-Setting: a cosy, crowded small-town lost property office. A long wooden counter with an ink pad, an old weighing scale and a pile of forms on it. Behind the counter, tall wooden shelves filled with found objects, each with a blank paper tag on a string. The lowest shelf holds a tall heap of mittens of every pattern. On a higher shelf stands a single glass jar full of small folded paper notes. On the wall hangs a framed picture of a huge rubber stamp with a gold handle, and beside it one paper form pinned up with a drawing pin. One lamp hangs from the ceiling above the counter.
+Setting: a cosy, crowded small-town lost property office. A long wooden counter with an ink pad, an old weighing scale and a pile of forms on it. Behind the counter, tall wooden shelves filled with found objects, each with a blank paper tag on a string. The lowest shelf holds a tall heap of mittens of every pattern. On a higher shelf stands a single glass jar full of small folded paper notes. On the wall hangs a gold-framed picture of a short, square man in a bowler hat, holding a huge rubber stamp with a gold handle in his arms. One lamp hangs from the ceiling above the counter.
 In this picture: the heap of mittens has one small empty dent where a mitten has just been taken. The entrance door behind the man is still swinging. On the floor, a dotted trail of small round white flour marks leads in from the door and stops under the dustpan, like the track of something that has been bouncing. In the open doorway, a small scruffy charcoal-black stray dog with a long low body, short legs, one ear up and one ear down sniffs at the first flour mark.
 
 Composition: landscape format, seen from a low angle at the boy's eye level, so that the man looks huge and the bucket hangs right in the centre of the picture. The man is on the left, leaning backwards away from the bucket; the boy is on the right, leaning forwards towards it; their two bodies make a V shape with the bucket in the middle.
@@ -341,19 +373,68 @@ Children's chapter book illustration with a hand-drawn look. Loose, lively black
 
 **Att besluta:** den här bilden kan lika gärna sättas av en formgivare som en riktig blankett med Majkens handstil pålagd. Det blir troligen snyggare och säkrare än en genererad bild.
 
-## K2-2 · Humöret i Huberts mustasch
+## K2-2 · Sture i guldram
+
+- **Var:** kapitel 2, efter "– Utom Sture, sa Majken."
+- **Markering:** manusets andra i kapitlet. **NY PROMPT efter version 4.**
+- **Format:** halvsida, stående.
+- **Vad bilden gör:** visar det texten bara antyder. Två tittar upp på samma bild och ser olika saker: Majken ser stämpeln, Nuda ser mannen. Och läsaren ser något ingen säger: mannen i ramen och det lilla grå i fickan har exakt samma buskiga, stränga ögonbryn. Ibbe säger "Det är hans". Bilden visar hur man vet det. Det är också första gången läsaren ser Sture, fyra kapitel innan han kommer runt hörnet.
+- **Dekorfärg:** ingen. Guldramen är grå, så att orange fortsätter att betyda kanel.
+- **Text som läggs på:** ingen.
+
+**Prompt**
+```
+Inside a small-town lost property office, by the wall behind the counter. High on the wall hangs a picture in a wide, ornate gold frame. The picture shows a short, square, very strict man in a bowler hat, standing as straight as a ruler and cradling a huge rubber stamp in both arms, the way one holds a newborn baby. Below the picture stands a girl, small beside the big frame, holding a small rubber stamp in one hand and looking up at the big stamp in the picture. A tiny grey fluff creature peeks up out of her apron pocket and looks up at the picture too, but at the man's face, not at the stamp. The tiny creature and the man in the picture have exactly the same bushy, stern eyebrows. On the wallpaper just beside the frame there is one small round white flour mark. Exactly one person in the room and one tiny creature; the man exists only inside the framed picture.
+
+Majken, an 8-year-old girl, small and upright with very straight posture. Straw-blond hair in two short, stiff braids that stick straight out sideways from her head, level like a ruler, and a fringe cut perfectly straight. Round serious face, small snub nose, light skin with a few freckles, calm steady eyes. She wears a dark green knitted sweater with a neat white collar, a grey-blue office apron that is much too big for her and reaches her ankles, with one large front pocket, knee socks pulled up to exactly the same height, and sturdy brown shoes. A sharpened pencil is tucked behind her right ear.
+She holds a small round wooden rubber stamp in one hand.
+
+Nuda, a tiny creature the size of a walnut: a squat, low tuft of steel-grey fluff, wider than it is tall, like a ball of lint. Two small black dot eyes under two bushy, stern little grey eyebrows, no visible mouth, no arms, and two tiny dark feet, one of them always tapping impatiently.
+Only Nuda's eyes and eyebrows show above the edge of the apron pocket.
+Nuda is looking up at the face of the man in the framed picture.
+
+The man in the framed picture is Sture Stämpel, a strict town inspector of about 55, short and square: a wide, box-shaped body, almost no neck, and a round black bowler hat, so that his whole outline looks like a rubber stamp with a round handle. Bushy, stern steel-grey eyebrows and fluffy steel-grey sideburns, no moustache, no beard, a small tight mouth. He wears a charcoal three-piece suit buttoned all the way up, a narrow dark red tie, a pocket watch on a chain, and polished black shoes.
+
+In his arms, in the framed picture: The Great Stamp, a rubber stamp as big as a loaf of bread: a heavy dark wooden block with a thick rubber base and a curved, gleaming gold handle on top.
+
+Setting: a cosy, crowded small-town lost property office. A long wooden counter with an ink pad, an old weighing scale and a pile of forms on it. Behind the counter, tall wooden shelves filled with found objects, each with a blank paper tag on a string. The lowest shelf holds a tall heap of mittens of every pattern. On a higher shelf stands a single glass jar full of small folded paper notes. On the wall hangs a gold-framed picture of a short, square man in a bowler hat, holding a huge rubber stamp with a gold handle in his arms. One lamp hangs from the ceiling above the counter.
+In this picture: the gold-framed picture is the one described above, and it is the only picture on the wall. It hangs perfectly straight.
+
+Composition: portrait format, seen from the side and a little from below, at the girl's height. The gold frame fills the upper half of the picture. The girl stands in the lower half, in three-quarter view, so that her lifted face, the small stamp in her hand and her apron pocket can all be seen. The small stamp in her hand and the huge stamp in the picture sit on the same vertical line, one far above the other. For this picture, keep the rest of the room calm: only the edge of the counter and a little of the shelves.
+
+Expressions: the man in the picture is stiff, solemn and proud, without the smallest smile. The girl looks up with quiet longing and her mouth a little open; it is the only time she is not businesslike. The tiny creature's eyebrows are as stern as the man's, but it leans towards him.
+
+Spot colour: no cinnamon orange anywhere in this picture; black line, white paper and grey wash only. The gold frame and the gold handle are shown in light grey.
+
+Children's chapter book illustration with a hand-drawn look. Loose, lively black ink line drawn with a dip pen, slightly wobbly and uneven, with small ink blots and quick hatching for shadows. Two-colour print: black ink plus one single flat spot colour, a warm cinnamon orange, used sparingly and only on the details named above; everything else is black line on off-white paper with a little soft grey wash. Where a description names other colours, show them as light, mid or dark grey tones instead. Simple cartoon faces with dot eyes and very expressive eyebrows and mouths, slightly exaggerated body proportions, clear readable silhouettes. Everyone treats the absurd situation as completely ordinary. The background is full of small funny hand-drawn details to discover, with clear empty paper around the main figures. Flat, even light, no dramatic shadows. No text, letters, numbers, speech bubbles, signatures or watermarks anywhere; signs and labels are blank, and papers show only empty boxes and wavy scribble lines.
+```
+
+**Undvik**
+- Sture som en riktig person i rummet. Han finns bara i ramen.
+- En leende Sture. Mustasch eller skägg på honom.
+- Två stora stämplar, eller en stor stämpel i Majkens hand. Hennes är liten och får plats i en ficka.
+- En namnskylt eller text på ramen.
+- Nuda större än en valnöt, eller gullig. Nuda som tittar på stämpeln.
+- Humöret, Ibbe eller Hubert i bilden. Bilden ska vara en stilla paus mitt i studsandet.
+- Ett stort fotografiskt porträtt i en annan stil än resten. Bilden i ramen är ritad med samma linje som allt annat.
+
+**Att besluta:** (1) Sture ritas ordentligt redan här, med hela sitt figurblock (rekommenderas: då känner barnet igen honom direkt i kap 6), eller (2) bilden i ramen hålls liten och enkel, bara hatt, fyrkantig kropp och stämpel, så att kap 6 blir hans riktiga entré. I så fall stryks hans figurblock ur prompten och likheten i ögonbrynen går förlorad.
+
+**Löpande bildskämt (förslag):** mjölpricken bredvid ramen är märket efter humörets "Boing". Den kan sitta kvar på väggen i K2-3 och K3-1.
+
+## K2-3 · Humöret i Huberts mustasch
 
 - **Var:** kapitel 2, efter "Ingen frågade vad han menade. Hubert sa så mycket."
-- **Markering:** manusets andra i kapitlet, **med föreslaget ändrat motiv**.
+- **Markering:** manusets tredje i kapitlet, **med föreslaget ändrat motiv**. (Hette K2-2 före version 4.)
 - **Format:** halvsida, liggande.
-- **Om markeringen:** den säger "Humöret mitt i luften ovanför vågen … Hubert skelar ner mot sin egen mustasch, som har en liten grop i sig". Men texten har just sagt att humöret blev *sittande* i mustaschen och inte ville ner. Förslag: visa det sittande i mustaschen, som i en hängmatta. Då stämmer bilden med texten, och gropen blir större och roligare.
-- **Vad bilden gör:** visar det texten håller tyst om. Hubert säger "Åh, jäst!" och ingen frågar vad han menar. Bilden visar varför: han har fått en bagares glada min och luktar lyckligt i luften. Det är första gången regel 6 syns, och barnet kan minnas det när Olga börjar klappa bullar. Majken ser bara den tomma vågen.
+- **Om markeringen:** den säger "Humöret mitt i luften ovanför vågen. Majken med pennan lyft. Hubert skelar ner mot sin egen mustasch, som har en liten grop i sig. Nuda hänger över kanten på förklädesfickan och tittar på." Men texten har just sagt "Boing. Huberts mustasch. Där blev det sittande. Det ville inte ner." Markeringen säger alltså fortfarande emot texten. Förslag, som förut: visa humöret sittande i mustaschen, som i en hängmatta. Då stämmer bilden med texten, och gropen blir större och roligare.
+- **Vad bilden gör:** visar det texten håller tyst om. Hubert säger "Åh, jäst!" och ingen frågar vad han menar. Bilden visar varför: han har fått en bagares glada min och luktar lyckligt i luften. Det är första gången regel 6 syns, och barnet kan minnas det när Olga börjar klappa bullar. Majken ser bara den tomma vågen. Nuda, som inte kan vänta, är den enda som tittar på rätt ställe.
 - **Dekorfärg:** snurran på humörets mage.
 - **Text som läggs på:** ingen.
 
 **Prompt**
 ```
-Inside a small-town lost property office. A small white creature has just landed in the middle of a tall man's enormous moustache and sits there as if in a hammock; the moustache sags in a soft, deep dent under its weight. The man goes cross-eyed looking down at it and sniffs the air blissfully with wide nostrils, as if he smells fresh bread. On the counter beside him stands an old weighing scale whose empty pan is still swinging. Behind the counter a girl holds a pencil lifted over a paper form and stares at the empty scale. From the lower corner of the picture, one small hand in a striped knitted mitten is reaching up towards the moustache. Exactly two people and one reaching hand; no other people.
+Inside a small-town lost property office. A small white creature has just landed in the middle of a tall man's enormous moustache and sits there as if in a hammock; the moustache sags in a soft, deep dent under its weight. The man goes cross-eyed looking down at it and sniffs the air blissfully with wide nostrils, as if he smells fresh bread. On the counter beside him stands an old weighing scale whose empty pan is still swinging. At the end of the counter stands a girl, seen in full figure, who holds a pencil lifted over a paper form and stares at the empty scale. A tiny grey fluff creature hangs over the edge of her apron pocket, wide awake, and looks up at the white creature in the moustache. From the lower corner of the picture, one small hand in a striped knitted mitten is reaching up towards the moustache. Exactly two people, one reaching hand and two small creatures; no other people.
 
 Hubert Hittepå, a kind, proud man of about 65, tall and thin, stooping forward so that his body curves like a question mark. Bald, egg-shaped head. A huge, glossy black handlebar moustache, wider than his face, with the tips curled upward. Small friendly eyes, and round reading glasses pushed up on his forehead and forgotten there. He wears a long moss-green cardigan with elbow patches and sagging pockets, a crooked bow tie, baggy trousers, and checked felt slippers.
 
@@ -362,12 +443,15 @@ It sits snugly, with a wide, happy smile.
 
 Majken, an 8-year-old girl, small and upright with very straight posture. Straw-blond hair in two short, stiff braids that stick straight out sideways from her head, level like a ruler, and a fringe cut perfectly straight. Round serious face, small snub nose, light skin with a few freckles, calm steady eyes. She wears a dark green knitted sweater with a neat white collar, a grey-blue office apron that is much too big for her and reaches her ankles, with one large front pocket, knee socks pulled up to exactly the same height, and sturdy brown shoes. A sharpened pencil is tucked behind her right ear.
 
-Setting: a cosy, crowded small-town lost property office. A long wooden counter with an ink pad, an old weighing scale and a pile of forms on it. Behind the counter, tall wooden shelves filled with found objects, each with a blank paper tag on a string. The lowest shelf holds a tall heap of mittens of every pattern. On a higher shelf stands a single glass jar full of small folded paper notes. On the wall hangs a framed picture of a huge rubber stamp with a gold handle, and beside it one paper form pinned up with a drawing pin. One lamp hangs from the ceiling above the counter.
+Nuda, a tiny creature the size of a walnut: a squat, low tuft of steel-grey fluff, wider than it is tall, like a ball of lint. Two small black dot eyes under two bushy, stern little grey eyebrows, no visible mouth, no arms, and two tiny dark feet, one of them always tapping impatiently.
+Nuda hangs over the edge of the apron pocket, wide awake, with its whole face and both tiny feet outside the pocket, watching.
+
+Setting: a cosy, crowded small-town lost property office. A long wooden counter with an ink pad, an old weighing scale and a pile of forms on it. Behind the counter, tall wooden shelves filled with found objects, each with a blank paper tag on a string. The lowest shelf holds a tall heap of mittens of every pattern. On a higher shelf stands a single glass jar full of small folded paper notes. On the wall hangs a gold-framed picture of a short, square man in a bowler hat, holding a huge rubber stamp with a gold handle in his arms. One lamp hangs from the ceiling above the counter.
 In this picture: the ceiling lamp is still swinging, with a small round white flour mark on its shade.
 
-Composition: landscape format, at the girl's eye level. The man's head and moustache fill the upper left; the scale stands in the middle of the counter; the girl is on the right. The creature in the moustache is the centre of the picture.
+Composition: landscape format, at the girl's eye level. The man's head and moustache fill the upper left; the scale stands in the middle of the counter; the girl stands on the right, at the short end of the counter and not behind it, so that her apron pocket is in full view. The creature in the moustache is the centre of the picture, and the tiny creature in the pocket looks diagonally up at it.
 
-Expressions: the man is blissful and a little silly, cross-eyed, smiling under the moustache. The girl is patient and slightly put out: the scale is empty and there is no box for that.
+Expressions: the man is blissful and a little silly, cross-eyed, smiling under the moustache. The girl is patient and slightly put out: the scale is empty and there is no box for that. The tiny creature in the pocket is stern and impatient, and the only one looking at the right place.
 
 Spot colour: cinnamon orange only on the spiral swirl on the creature's belly.
 
@@ -379,37 +463,12 @@ Children's chapter book illustration with a hand-drawn look. Loose, lively black
 - Glasögonen på näsan. De sitter i pannan.
 - Humöret större än en knuten näve.
 - En hel Ibbe i bilden: bara handen i vanten.
+- Humöret i luften, eller på vågen. Det sitter i mustaschen.
+- Majken bakom disken (då syns inte fickan). Nuda gömd, sovande eller större än en valnöt.
 
-**Att besluta:** (1) mitt förslag, humöret sittande i mustaschen, eller (2) som markeringen, humöret i luften ovanför vågen och en liten grop kvar i mustaschen. Jag rekommenderar 1.
+**Svår bild:** fyra figurblock. Gör Hubert, humöret och Majken först. Nuda i fickan kan läggas in efteråt.
 
-## K2-3 · Nuda i fickan
-
-- **Var:** kapitel 2, efter "Det kunde vänta i ungefär fyra sekunder."
-- **Markering:** NY.
-- **Format:** liten vinjett.
-- **Vad bilden gör:** visar det texten håller tyst om. Texten säger "litet, grått och luddigt". Bilden lägger till två stränga, buskiga ögonbryn och en fot som trampar otåligt. I kapitel 6 kommer en man med precis de ögonbrynen och precis den foten.
-- **Dekorfärg:** ingen.
-- **Text som läggs på:** ingen. (Vill man ha med Nudas blankett på väggen läggs "Ägare: Sture Stämpel?" på i blyertsstil.)
-
-**Prompt**
-```
-Small spot illustration: close-up of the large front pocket of a child's grey-blue office apron. A tiny grey fluff creature is peeking up out of the pocket, with one tiny foot hooked over the pocket's edge and tapping impatiently; small movement lines show the tapping. The round wooden handle of a small rubber stamp also sticks up out of the pocket beside it. Nothing else: no face, no hands, only the pocket and a little of the apron around it.
-
-Nuda, a tiny creature the size of a walnut: a squat, low tuft of steel-grey fluff, wider than it is tall, like a ball of lint. Two small black dot eyes under two bushy, stern little grey eyebrows, no visible mouth, no arms, and two tiny dark feet, one of them always tapping impatiently.
-
-Composition: a small vignette with no frame. The pocket fills the picture and the creature sits at its top edge, a little off centre. For this picture, keep everything around it calm and almost empty.
-
-Expressions: the creature looks up with stern, impatient eyebrows, exactly like a very small, very strict inspector who has been kept waiting.
-
-Spot colour: no cinnamon orange anywhere in this picture; black line, white paper and grey wash only.
-
-Children's chapter book illustration with a hand-drawn look. Loose, lively black ink line drawn with a dip pen, slightly wobbly and uneven, with small ink blots and quick hatching for shadows. Two-colour print: black ink plus one single flat spot colour, a warm cinnamon orange, used sparingly and only on the details named above; everything else is black line on off-white paper with a little soft grey wash. Where a description names other colours, show them as light, mid or dark grey tones instead. Simple cartoon faces with dot eyes and very expressive eyebrows and mouths, slightly exaggerated body proportions, clear readable silhouettes. Everyone treats the absurd situation as completely ordinary. The background is full of small funny hand-drawn details to discover, with clear empty paper around the main figures. Flat, even light, no dramatic shadows. No text, letters, numbers, speech bubbles, signatures or watermarks anywhere; signs and labels are blank, and papers show only empty boxes and wavy scribble lines.
-```
-
-**Undvik**
-- Nuda större än en valnöt. Nuda med mun, armar eller svans.
-- Nuda gullig och storögd. Nuda är sträng.
-- En hög luddboll: Nuda är låg och bred.
+**Att besluta:** (1) mitt förslag, humöret sittande i mustaschen, eller (2) som markeringen, humöret i luften ovanför vågen och en liten grop kvar i mustaschen. Jag rekommenderar 1. Väljs 2 bör manusförfattaren flytta markeringen till efter "Boing. Lampan.", annars visar bilden något som texten redan har lämnat.
 
 ---
 
@@ -436,7 +495,7 @@ It sits snugly, with a wide, happy smile.
 Ibbe, a 7-year-old boy, short and wiry, always leaning forward as if he is about to run. A big mop of black curly hair that stands up tall on top of his head, warm brown skin, large dark eyes, a gap where one front tooth is missing, chin lifted in total confidence. He wears a bright yellow jacket zipped up crookedly, a striped sweater, blue trousers with a patch on one knee, one sock pulled up and one sock slumped down around the ankle, and sneakers with untied laces.
 He wears a red-and-white striped knitted mitten on each hand.
 
-Setting: a cosy, crowded small-town lost property office. A long wooden counter with an ink pad, an old weighing scale and a pile of forms on it. Behind the counter, tall wooden shelves filled with found objects, each with a blank paper tag on a string. The lowest shelf holds a tall heap of mittens of every pattern. On a higher shelf stands a single glass jar full of small folded paper notes. On the wall hangs a framed picture of a huge rubber stamp with a gold handle, and beside it one paper form pinned up with a drawing pin. One lamp hangs from the ceiling above the counter.
+Setting: a cosy, crowded small-town lost property office. A long wooden counter with an ink pad, an old weighing scale and a pile of forms on it. Behind the counter, tall wooden shelves filled with found objects, each with a blank paper tag on a string. The lowest shelf holds a tall heap of mittens of every pattern. On a higher shelf stands a single glass jar full of small folded paper notes. On the wall hangs a gold-framed picture of a short, square man in a bowler hat, holding a huge rubber stamp with a gold handle in his arms. One lamp hangs from the ceiling above the counter.
 In this picture: on the counter lies a short list with three ticked lines of wavy scribble, and a pencil beside it.
 
 Composition: landscape format. The man and the creature are large on the left, the man's body curving over the counter like a question mark. The boy is smaller, on the right, by the door. The yo-yo lies in the empty floor between them.
@@ -472,7 +531,7 @@ Hubert Hittepå, a kind, proud man of about 65, tall and thin, stooping forward 
 The Good Mood, a small bouncy creature no bigger than a child's fist: a soft round blob, flour-white like a ball of risen dough, with one cinnamon-brown spiral swirl on its belly like the swirl of a cinnamon bun. Two small black dot eyes and a small simple mouth, no arms, no legs, no hair. It squashes and stretches like dough and leaves little puffs of flour behind it when it moves.
 It is in mid-air, stretched tall from the bounce, with a wide, happy, open-mouthed smile.
 
-Setting: a cosy, crowded small-town lost property office. A long wooden counter with an ink pad, an old weighing scale and a pile of forms on it. Behind the counter, tall wooden shelves filled with found objects, each with a blank paper tag on a string. The lowest shelf holds a tall heap of mittens of every pattern. On a higher shelf stands a single glass jar full of small folded paper notes. On the wall hangs a framed picture of a huge rubber stamp with a gold handle, and beside it one paper form pinned up with a drawing pin. One lamp hangs from the ceiling above the counter.
+Setting: a cosy, crowded small-town lost property office. A long wooden counter with an ink pad, an old weighing scale and a pile of forms on it. Behind the counter, tall wooden shelves filled with found objects, each with a blank paper tag on a string. The lowest shelf holds a tall heap of mittens of every pattern. On a higher shelf stands a single glass jar full of small folded paper notes. On the wall hangs a gold-framed picture of a short, square man in a bowler hat, holding a huge rubber stamp with a gold handle in his arms. One lamp hangs from the ceiling above the counter.
 In this picture: the place on the higher shelf where the jar usually stands is empty, with a small ladder leaning against the shelves. The entrance door is wide open to the street. Just outside it, a small scruffy charcoal-black stray dog with a long low body, short legs, one ear up and one ear down watches one paper note float past its nose.
 
 Composition: portrait format, full page. The man's long body makes a steep diagonal from the slipper on the threshold at the lower right up to the floating jar at the upper left. The paper notes are scattered over the whole page, some large and close, some tiny and far away. The leaping creature is in the lower left.
@@ -790,15 +849,15 @@ Children's chapter book illustration with a hand-drawn look. Loose, lively black
 - **Var:** kapitel 6, efter "– Limpan kostar en krona extra."
 - **Markering:** NY.
 - **Format:** halvsida, liggande.
-- **Vad bilden gör:** presenterar Fiffi och kiosken, och visar det texten håller tyst om. På kioskhyllan ligger en glaskula, en jojo, en leksaksbil, en visselpipa och en kam, alla med prislapp. Det är precis de saker Ibbe har tappat i kapitel 1 till 5. Sist i kön hukar en hund som ingen har lagt märke till.
+- **Vad bilden gör:** presenterar Fiffi och kiosken, och visar det texten håller tyst om. På kioskhyllan ligger en glaskula, en jojo, en leksaksbil, en visselpipa och en kam, alla med prislapp. Det är precis de saker Ibbe har tappat i kapitel 1 till 5. Sist i kön hukar en hund som ingen har lagt märke till. **ÄNDRAT efter version 4:** Fiffi har en penna bakom varje öra. Pojken som nyss försökte knåda sin lillasyster går därifrån i bakgrunden, och systern är fortfarande lite tillknådad i mössan och inte nöjd. Kiosken har sin gamla skylt på taket.
 - **Dekorfärg:** snurran på humörets mage.
-- **Text som läggs på:** skylten över luckan: "EN GLAD STUND, 2 KRONOR". Prislapparna kan lämnas tomma.
+- **Text som läggs på:** den gamla stora skylten på taket: "UPPHITTAT ÄR MITT". Den nymålade skylten över luckan: "EN GLAD STUND, 2 KRONOR". Prislapparna kan lämnas tomma.
 
 **Prompt**
 ```
-A tiny street kiosk with a queue in front of it. Behind the serving hatch stands a girl who holds an empty glass jar with its lid off in one hand, and holds out the open palm of her other hand for payment. In front of the hatch stands a tall thin woman with a small white creature sitting on her shoulder; she is tenderly patting the loaf of bread in her arm and smiling a wide, dreamy smile. Behind her the queue winds away and round the corner of the kiosk, shown only as a row of hats, backs and shoes. At the very end of the queue, a cheerful old man hugging a bag of flour has just lined up again, and behind him slinks a small dog. On one shelf of the kiosk, in a neat row, each with a blank price tag on a string, lie a glass marble, a yo-yo, a small toy car, a whistle on a string and a comb. Exactly three people seen clearly, plus the hats and backs of the queue.
+A tiny street kiosk with a queue in front of it. Behind the serving hatch stands a girl who holds an empty glass jar with its lid off in one hand, and holds out the open palm of her other hand for payment. In front of the hatch stands a tall thin woman with a small white creature sitting on her shoulder; she is tenderly patting the loaf of bread in her arm and smiling a wide, dreamy smile. Behind her the queue winds away and round the corner of the kiosk, shown only as a row of hats, backs and shoes. At the very end of the queue, a cheerful old man hugging a bag of flour has just lined up again, and behind him slinks a small dog. In the background, small, a boy in a knitted cap is walking away from the kiosk, looking in puzzlement at his own two hands; beside him stomps his much smaller sister in a hooded coat, her hood squashed crooked and lopsided as if it has been kneaded like dough, glaring up at him. On one shelf of the kiosk, in a neat row, each with a blank price tag on a string, lie a glass marble, a yo-yo, a small toy car, a whistle on a string and a comb. Exactly three people seen clearly, two small children far in the background, plus the hats and backs of the queue.
 
-Fiffi Fynd, a clever 9-year-old girl who runs her own street kiosk. A straight black bob with a sharp fringe under an oversized flat cap worn sideways. Light brown skin, one eyebrow always raised, a sly one-sided smile. She wears a teal coat that is far too long for her, reaching her shoes, with rolled-up sleeves and many bulging pockets, and a wooden seller's tray hanging from a strap around her neck.
+Fiffi Fynd, a clever 8-year-old girl who runs her own street kiosk. A straight black bob with a sharp fringe under an oversized flat cap worn sideways, and a pencil tucked behind each ear, one on each side, two pencils in all, their ends sticking out from under her hair. Light brown skin, one eyebrow always raised, a sly one-sided smile. She wears a teal coat that is far too long for her, reaching her shoes, with rolled-up sleeves and many bulging pockets, and a wooden seller's tray hanging from a strap around her neck.
 
 The Loaf Lady, a tall thin woman of about 60 with a long nose and a headscarf tied under her chin, carrying a loaf of bread in the crook of her arm like a cat.
 
@@ -810,7 +869,7 @@ It sits snugly, with a wide, happy smile.
 The Dog, a small scruffy stray mongrel with a long low body, short legs, a wiry charcoal-black coat, one ear standing up and one ear folded down, a square whiskery muzzle and a thin tail. No collar.
 Nobody has noticed it: it slinks along with its head low and its tail down.
 
-Setting: a tiny, crooked, home-built street kiosk made of old doors and crates, with a wide serving hatch, a striped awning, a counter, and shelves crammed with second-hand odds and ends, each with a blank price tag on a string. Above the hatch hangs a freshly painted blank sign with the paint still dripping. A small-town street with cobblestones.
+Setting: a tiny, crooked, home-built street kiosk made of old doors and crates, with a wide serving hatch, a striped awning, a counter, and shelves crammed with second-hand odds and ends, each with a blank price tag on a string. On top of the kiosk stands a large, old, weathered blank signboard. Above the hatch hangs a smaller, freshly painted blank sign with the paint still dripping. A small-town street with cobblestones.
 
 Composition: landscape format. The kiosk and the girl are on the left, the tall woman with the creature on her shoulder in the middle, and the queue curls away to the right and out of sight. The row of five small objects on the shelf is clearly visible beside the girl's head.
 
@@ -823,19 +882,21 @@ Children's chapter book illustration with a hand-drawn look. Loose, lively black
 
 **Undvik**
 - En elak eller girig Fiffi. Hon är nöjd, som efter en bra affär.
-- Fiffi som en vuxen kioskägare. Hon är nio.
-- Text eller siffror på skylten och prislapparna.
+- Fiffi som en vuxen kioskägare. Hon är åtta, lika gammal som Majken.
+- Fiffi med en penna, eller ingen. Hon har två, en bakom varje öra. (Majken har en. Verktyget smittar gärna.)
+- Text eller siffror på skyltarna och prislapparna. Bara en skylt: kiosken har två, en gammal på taket och en nymålad över luckan.
 - Humöret i burken (burken är tom nu: humöret sitter på tantens axel).
+- Humöret på pojken eller systern. De har haft sin tur.
 - Majken och Ibbe i bilden.
 
-**Svår bild:** fem figurblock. Gör Fiffi, tanten och humöret först. Farbrorn och hunden sist i kön kan läggas in efteråt.
+**Svår bild:** fem figurblock och två barn på håll. Gör Fiffi, tanten och humöret först. Farbrorn och hunden sist i kön, och syskonen i bakgrunden, kan läggas in efteråt. Syskonen kan strykas helt om bilden blir för full.
 
 ## K6-2 · "Ludd"
 
 - **Var:** kapitel 6, efter "– Ludd, sa Sture och borstade."
 - **Markering:** NY.
 - **Format:** halvsida, stående.
-- **Vad bilden gör:** visar det ingen i boken säger till Sture. Det sitter något litet och grått på hans byxben, och det har precis samma ögonbryn som han. Båda trampar otåligt med samma fot. Han tittar ner på det och ser ludd. Det är också här läsaren ser Sture för första gången, så silhuetten ska sitta: en stämpel med handtag.
+- **Vad bilden gör:** visar det ingen i boken säger till Sture. Det sitter något litet och grått på hans byxben, och det har precis samma ögonbryn som han. Båda trampar otåligt med samma fot. Han tittar ner på det och ser ludd. Läsaren har sett Sture på bild i guldramen (K2-2), men det är här han syns i egen person första gången, så silhuetten ska sitta: en stämpel med handtag. Jämför med K2-2: där tittade Nuda upp på honom från en ficka, nu sitter det på hans byxben.
 - **Dekorfärg:** ingen.
 - **Text som läggs på:** ingen.
 
@@ -872,7 +933,7 @@ Children's chapter book illustration with a hand-drawn look. Loose, lively black
 - **Format:** helsida, stående.
 - **Vad bilden gör:** visar det bara läsaren får se. Under bullen, som Sture håller över huvudet som en pokal, hänger Fiffis prislapp. Fiffi räknar pengar och tittar inte ens upp. Och en sak till som texten håller tyst om: den gamla bullen har en snurra. Den bakades för fyra dagar sedan, dagen innan Bullan tappade humöret.
 - **Dekorfärg:** snurran på humöret och den lite blekta snurran på den gamla bullen.
-- **Text som läggs på:** prislappen under bullen: "BULLE, NÄSTAN NY".
+- **Text som läggs på:** prislappen under bullen: "BULLE, NÄSTAN NY". Om kioskens skyltar syns: "UPPHITTAT ÄR MITT" på den gamla på taket och "EN GLAD STUND, 2 KRONOR" på den nymålade.
 
 **Prompt**
 ```
@@ -884,9 +945,9 @@ He beams with a huge, silly, delighted smile that does not suit his face at all,
 The Good Mood, a small bouncy creature no bigger than a child's fist: a soft round blob, flour-white like a ball of risen dough, with one cinnamon-brown spiral swirl on its belly like the swirl of a cinnamon bun. Two small black dot eyes and a small simple mouth, no arms, no legs, no hair. It squashes and stretches like dough and leaves little puffs of flour behind it when it moves.
 It sits snugly, with a wide, happy smile.
 
-Fiffi Fynd, a clever 9-year-old girl who runs her own street kiosk. A straight black bob with a sharp fringe under an oversized flat cap worn sideways. Light brown skin, one eyebrow always raised, a sly one-sided smile. She wears a teal coat that is far too long for her, reaching her shoes, with rolled-up sleeves and many bulging pockets, and a wooden seller's tray hanging from a strap around her neck.
+Fiffi Fynd, a clever 8-year-old girl who runs her own street kiosk. A straight black bob with a sharp fringe under an oversized flat cap worn sideways, and a pencil tucked behind each ear, one on each side, two pencils in all, their ends sticking out from under her hair. Light brown skin, one eyebrow always raised, a sly one-sided smile. She wears a teal coat that is far too long for her, reaching her shoes, with rolled-up sleeves and many bulging pockets, and a wooden seller's tray hanging from a strap around her neck.
 
-Setting: a tiny, crooked, home-built street kiosk made of old doors and crates, with a wide serving hatch, a striped awning, a counter, and shelves crammed with second-hand odds and ends, each with a blank price tag on a string. Above the hatch hangs a freshly painted blank sign with the paint still dripping. A small-town street with cobblestones.
+Setting: a tiny, crooked, home-built street kiosk made of old doors and crates, with a wide serving hatch, a striped awning, a counter, and shelves crammed with second-hand odds and ends, each with a blank price tag on a string. On top of the kiosk stands a large, old, weathered blank signboard. Above the hatch hangs a smaller, freshly painted blank sign with the paint still dripping. A small-town street with cobblestones.
 
 Composition: portrait format, full page, seen from slightly below. One tall vertical line runs up the middle: the man's square body, the hat, the creature on the hat, his raised arms, and at the very top the round bun against empty sky. The dangling price tag hangs clearly below the bun. The kiosk and the girl are small, at the right edge.
 
@@ -899,6 +960,7 @@ Children's chapter book illustration with a hand-drawn look. Loose, lively black
 
 **Undvik**
 - En fyrkantig bulle. Just den här är rund.
+- Fiffi med en penna, eller ingen. Hon har en bakom varje öra.
 - Text på prislappen. Prislappen på bullens ovansida (den ska hänga under).
 - Stora Stämpeln framme. Väskan är stängd.
 - Ett leende som ser naturligt ut på Sture. Det ska se ut som om det är lånat.
@@ -912,7 +974,7 @@ Children's chapter book illustration with a hand-drawn look. Loose, lively black
 - **Format:** halvsida, liggande.
 - **Vad bilden gör:** förstärker, och visar ögonblicket precis efter. Texten säger att hunden sträckte på sig. Bilden visar en hund som har blivit en ny hund: bröstet ut, nosen i vädret, svansen rakt upp. Bakom den står Sture på en låda och sträcker sig efter ett moln. Här syns Stora Stämpeln för första gången.
 - **Dekorfärg:** snurran på humöret, kanelen på stämpelns undersida och alla stämpelmärken.
-- **Text som läggs på:** ingen. Märkena är ringar med ett krumelur i, utan bokstäver. (Ordet "GODKÄNT" blir för litet för att läsa. Vill man ha det läggs det på i det största märket, på kioskväggen.)
+- **Text som läggs på:** ingen. Märkena är ringar med ett krumelur i, utan bokstäver. (Ordet "GODKÄNT" blir för litet för att läsa. Vill man ha det läggs det på i det största märket, på kioskväggen.) Om kioskens gamla skylt på taket syns: "UPPHITTAT ÄR MITT".
 
 **Prompt**
 ```
@@ -929,7 +991,7 @@ The Great Stamp, a rubber stamp as big as a loaf of bread: a heavy dark wooden b
 The Good Mood, a small bouncy creature no bigger than a child's fist: a soft round blob, flour-white like a ball of risen dough, with one cinnamon-brown spiral swirl on its belly like the swirl of a cinnamon bun. Two small black dot eyes and a small simple mouth, no arms, no legs, no hair. It squashes and stretches like dough and leaves little puffs of flour behind it when it moves.
 It sits snugly, with a wide, happy smile.
 
-Setting: a tiny, crooked, home-built street kiosk made of old doors and crates, with a wide serving hatch, a striped awning, a counter, and shelves crammed with second-hand odds and ends, each with a blank price tag on a string. Above the hatch hangs a freshly painted blank sign with the paint still dripping. A small-town street with cobblestones.
+Setting: a tiny, crooked, home-built street kiosk made of old doors and crates, with a wide serving hatch, a striped awning, a counter, and shelves crammed with second-hand odds and ends, each with a blank price tag on a string. On top of the kiosk stands a large, old, weathered blank signboard. Above the hatch hangs a smaller, freshly painted blank sign with the paint still dripping. A small-town street with cobblestones.
 
 Composition: landscape format. The proud dog is large in the left foreground, in profile, facing left, away from all the fuss. The man on the crate is in the right middle distance, his arm and the stamp making a long line up towards the small cloud in the upper right corner, with a clear gap between the stamp and the cloud. Every stamp mark is a plain ring of the same size with a wavy scribble inside.
 
@@ -946,6 +1008,8 @@ Children's chapter book illustration with a hand-drawn look. Loose, lively black
 - En hund med halsband, eller en söt valp. Den är en sliten gatuhund som just har fått sitt livs största ögonblick.
 - Stämpeln som når molnet. Ett stämplat moln.
 - Två stämplar i bilden.
+
+**Att besluta (nytt efter version 4):** kapitlet slutar nu på raden "Sist gick hunden. Den var ju godkänd." Den stolta hunden kan (1) stå kvar här, direkt efter stämplandet (rekommenderas: då syns förvandlingen i samma ögonblick som den sker, och K6-5 får vara kapitlets tysta slutbild), eller (2) flyttas till en liten slutvinjett efter sista raden, där den går sist i dansen med näsan i vädret. Då visar den här bilden bara Sture och molnet.
 
 ## K6-5 · Nej tack, inte i dag
 
@@ -1028,6 +1092,7 @@ Children's chapter book illustration with a hand-drawn look. Loose, lively black
 - Sture som ler. Hela skämtet är att leendet är borta just nu.
 - Humöret kvar på hatten.
 - En hotfull folkmassa. De är glada och menar väl, och det är det som är så jobbigt.
+- Majken och Ibbe bland dem som jublar. I version 4 står de längst bak och viskar; de är utanför bilden, bakom betraktaren.
 - Bullans ansikte.
 - Bokstäver i stämpelmärkena.
 
@@ -1389,7 +1454,7 @@ Majken, an 8-year-old girl, small and upright with very straight posture. Straw-
 Nuda, a tiny creature the size of a walnut: a squat, low tuft of steel-grey fluff, wider than it is tall, like a ball of lint. Two small black dot eyes under two bushy, stern little grey eyebrows, no visible mouth, no arms, and two tiny dark feet, one of them always tapping impatiently.
 Only Nuda's eyes and eyebrows show above the edge of the apron pocket.
 
-Fiffi Fynd, a clever 9-year-old girl who runs her own street kiosk. A straight black bob with a sharp fringe under an oversized flat cap worn sideways. Light brown skin, one eyebrow always raised, a sly one-sided smile. She wears a teal coat that is far too long for her, reaching her shoes, with rolled-up sleeves and many bulging pockets, and a wooden seller's tray hanging from a strap around her neck.
+Fiffi Fynd, a clever 8-year-old girl who runs her own street kiosk. A straight black bob with a sharp fringe under an oversized flat cap worn sideways, and a pencil tucked behind each ear, one on each side, two pencils in all, their ends sticking out from under her hair. Light brown skin, one eyebrow always raised, a sly one-sided smile. She wears a teal coat that is far too long for her, reaching her shoes, with rolled-up sleeves and many bulging pockets, and a wooden seller's tray hanging from a strap around her neck.
 
 Setting: a small-town square at the very top of a steep cobbled hill, on a bright morning. A long festival table with a white cloth stands on the slope and clearly tilts downhill. Strings of blank bunting hang between the lamp posts. Crooked little houses stand all around, and the hill drops away steeply on one side.
 In this picture: the festival table is empty now; all the buns are in the tower.
@@ -1414,18 +1479,18 @@ Children's chapter book illustration with a hand-drawn look. Loose, lively black
 
 **Att besluta:** vill du hellre ha jättebullen som en egen bild, utan Olga i förgrunden? Då blir kapitlet sex bilder.
 
-## K9-3 · Tre sekunder
+## K9-3 · Tre sekunder av fyra
 
 - **Var:** kapitel 9, efter "Tre. Nuda spände sig på byxbenet, redo att hoppa."
 - **Markering:** NY.
 - **Format:** halvsida, stående.
-- **Vad bilden gör:** visar ögonblicket precis före, och det är seriens stora hemlighet i en bild. Sture väntar, för första gången. Hans fot står stilla. Nuda sitter hopkrupet som en fjäder på byxbenet, och för en enda gång är dess ögonbryn inte stränga utan hoppfulla. En sekund till, och det hade hoppat hem. Jämför med K6-2: samma två figurer, samma vinkel, men ingen fot trampar.
+- **Vad bilden gör:** visar ögonblicket precis före, och det är seriens stora hemlighet i en bild. Sture väntar, för första gången. Hans fot står stilla. Nuda sitter hopkrupet som en fjäder på byxbenet, och för en enda gång är dess ögonbryn inte stränga utan hoppfulla. En sekund till, och det hade hoppat hem. Jämför med K6-2: samma två figurer, samma vinkel, men ingen fot trampar. **ÄNDRAT efter version 4:** Sture läser inte längre. Han har skrivit under Blankett 12, kryssat i "kort", och står nu rak och väntar på att skrattet ska levereras, som en man vid en busshållplats. Det är roligare: han har beställt ett skratt på papper och tror att det kommer av sig självt.
 - **Dekorfärg:** ingen.
-- **Text som läggs på:** ingen. Papperet i Stures hand (Blankett 12) har bara tomma rutor.
+- **Text som läggs på:** ingen krävs. Papperet i Stures hand (Blankett 12) har tre små rutor, ett kryss i den första och en krumelur till underskrift längst ner. Vill man läsa något läggs "kort", "lagom" och "tills du får ont i magen" på vid rutorna.
 
 **Prompt**
 ```
-A festival in a small-town square. A short, square man in a bowler hat stands perfectly still, holding a small folded sheet of paper, brown at the edges, up in front of his eyes and reading it with deep approval. In his other hand he holds a square bun with one bite taken out of it. A ruler sticks out of his breast pocket. For once, neither of his feet is tapping. On his left trouser leg, just above the shoe, sits a tiny grey fluff creature, crouched low and tense like a spring, ready to jump, looking straight up at him. For once the creature's bushy eyebrows are not stern but lifted, wide and hopeful, and both its tiny feet are still. A boxy black leather case stands closed on the ground beside the man. Exactly one person and one tiny creature; no other people.
+A festival in a small-town square. A short, square man in a bowler hat stands perfectly still and perfectly straight, waiting. In one hand he holds a small sheet of paper, brown at the edges and creased from being folded twice; on it are three small tick boxes with a cross in the first one, and a wavy scribble of a signature at the bottom. In his other hand he still holds the pencil he has just signed with. He stares straight ahead with his chin up, like a man waiting for a bus that he knows will be on time. A ruler sticks out of his breast pocket. For once, neither of his feet is tapping. On his left trouser leg, just above the shoe, sits a tiny grey fluff creature, crouched low and tense like a spring, ready to jump, looking straight up at him. For once the creature's bushy eyebrows are not stern but lifted, wide and hopeful, and both its tiny feet are still. A boxy black leather case stands closed on the ground beside the man, and on top of the case he has put down a square bun with one bite taken out of it. Exactly one person and one tiny creature; no other people.
 
 Sture Stämpel, a strict town inspector of about 55, short and square: a wide, box-shaped body, almost no neck, and a round black bowler hat, so that his whole outline looks like a rubber stamp with a round handle. Bushy, stern steel-grey eyebrows and fluffy steel-grey sideburns, no moustache, no beard, a small tight mouth. He wears a charcoal three-piece suit buttoned all the way up, a narrow dark red tie, a pocket watch on a chain, and polished black shoes.
 
@@ -1433,9 +1498,9 @@ Nuda, a tiny creature the size of a walnut: a squat, low tuft of steel-grey fluf
 
 Setting: a small-town square on a bright morning, almost empty in this view. Behind the man, the lowest corner of a huge tower built of square buns, with sharp, straight edges.
 
-Composition: portrait format, seen from low down, at about knee height, exactly like the earlier picture of these two: the tiny creature close and clear in the lower part of the picture, the man towering above it against empty paper. The man looks at the paper; the creature looks at the man. For this picture, keep the background calm and almost empty.
+Composition: portrait format, seen from low down, at about knee height, exactly like the earlier picture of these two: the tiny creature close and clear in the lower part of the picture, the man towering above it against empty paper. The man looks straight ahead into the air; the creature looks at the man. For this picture, keep the background calm and almost empty.
 
-Expressions: the man is content and absorbed: at last, a bun with its paperwork in order. The tiny creature is holding its breath and hoping with all its might. Everything is perfectly still.
+Expressions: the man is solemn, satisfied and expectant: the paperwork is in order, so the laugh he has ordered must be on its way. He is not smiling yet. The tiny creature is holding its breath and hoping with all its might. Everything is perfectly still.
 
 Spot colour: no cinnamon orange anywhere in this picture; black line, white paper and grey wash only.
 
@@ -1444,7 +1509,8 @@ Children's chapter book illustration with a hand-drawn look. Loose, lively black
 
 **Undvik**
 - En fot som trampar, hos någon av dem. Rörelsestreck.
-- Sture som ler brett (det är inte glada Sture, det är nöjda Sture: munnen är bara lite mindre stram).
+- Sture som ler eller skrattar. Skrattet har inte kommit, och det kommer inte: munnen är bara lite mindre stram än vanligt.
+- Sture som läser papperet, eller som tittar på fickuret. Han har läst klart och väntar tålmodigt. Det är hela poängen.
 - Sture som tittar ner på Nuda. Han märker ingenting.
 - Text på papperet. Mustasch på Sture.
 - Stora Stämpeln framme. Väskan är stängd.
@@ -1456,13 +1522,13 @@ Children's chapter book illustration with a hand-drawn look. Loose, lively black
 - **Var:** kapitel 9, efter "OFTAST GLAD."
 - **Markering:** NY.
 - **Format:** halvsida, liggande.
-- **Vad bilden gör:** låter bokens tema stå på en skylt i stället för i en mun. Bullan har strukit ett ord med tummen och skriver två nya med kanel. Ingen förklarar något. I bakgrunden sopar Knut lite på en duva, eftersom han inte har något annat att sopa. Hunden tittar på.
-- **Dekorfärg:** Bullans hårsnurra, kanelen på hennes fingertopp och i skålen, och hundens stämpelmärke. Skriften läggs på i efterhand, i samma orange.
+- **Vad bilden gör:** låter bokens tema stå på en skylt i stället för i en mun. Bullan har strukit ett ord med tummen och skriver två nya med kanel. Ingen förklarar något. I bakgrunden sopar Knut lite på en duva, eftersom han inte har något annat att sopa. Hunden tittar på. **ÄNDRAT efter version 4:** bakom Knut ligger hans skyffel på marken, och på den den enda runda bullen, nu med Fiffis prislapp. Det är därför han har händerna fria och ingenting att sopa.
+- **Dekorfärg:** Bullans hårsnurra, kanelen på hennes fingertopp och i skålen, hundens stämpelmärke och snurran på den runda bullen på skyffeln. Skriften läggs på i efterhand, i samma orange.
 - **Text som läggs på:** hela skylten. Tryckt: "BULLAN BÅNG – STADENS BAGARE", där ordet "GLADASTE" skymtar under en mjölig tumstrykning. Under, i kanelorange handskrift: "OFTAST GLAD."
 
 **Prompt**
 ```
-A festival in a small-town square. A painted wooden signboard has been carried here and stands leaning against the leg of a table. The sign is blank, with one wide, floury smear across its middle where a thumb has wiped something out, and empty space below the smear. A big baker woman crouches in front of the sign with one fingertip dipped in cinnamon, about to write on the empty space; her other hand holds a small bowl of cinnamon. Her thumb is white with flour. She looks at the sign with a small, thoughtful smile. In the background, a big barrel-shaped street sweeper with a stiff straw-yellow beard shaped like a broom, a flat grey cap and blue overalls is gently sweeping at a pigeon with his broom, for want of anything else to sweep; the pigeon looks offended. Beside the sign sits a small scruffy charcoal-black stray dog with a long low body, short legs, one ear up and one ear down, with a round ring-shaped stamp mark on its forehead, watching her write. Exactly one woman in the foreground, one man far in the background and one dog; no other people.
+A festival in a small-town square. A painted wooden signboard has been carried here and stands leaning against the leg of a table. The sign is blank, with one wide, floury smear across its middle where a thumb has wiped something out, and empty space below the smear. A big baker woman crouches in front of the sign with one fingertip dipped in cinnamon, about to write on the empty space; her other hand holds a small bowl of cinnamon. Her thumb is white with flour. She looks at the sign with a small, thoughtful smile. In the background, a big barrel-shaped street sweeper with a stiff straw-yellow beard shaped like a broom, a flat grey cap and blue overalls is gently sweeping at a pigeon with his broom, for want of anything else to sweep; the pigeon looks offended. On the ground behind him lies his long-handled metal dustpan, and on the dustpan sits one single round bun with a spiral swirl and a blank price tag tied to it on a string. Beside the sign sits a small scruffy charcoal-black stray dog with a long low body, short legs, one ear up and one ear down, with a round ring-shaped stamp mark on its forehead, watching her write. Exactly one woman in the foreground, one man far in the background and one dog; no other people.
 
 Bullan Bång, a baker woman of about 50, big, round and strong, with thick powerful forearms dusted with flour and round cheeks. Cinnamon-brown hair. She wears a flour-white baker's cap, a white apron over a blue-and-white striped dress with the sleeves rolled up above the elbows, and sturdy clogs.
 Happy version: her cinnamon-brown hair is rolled into one big coiled bun, a perfect spiral like a cinnamon bun, sitting on the right side of her head just below the cap. The baker's cap is tall, round and puffy. Rosy cheeks, curved laughing eyebrows, a wide warm smile, soft round shoulders, hands open and gentle.
@@ -1473,7 +1539,7 @@ Composition: landscape format. The signboard is large and faces the viewer, a li
 
 Expressions: the woman is calm and a little amused at herself; her smile here is smaller and quieter than her laugh. The man is at a loss, with nothing to do. The dog is attentive.
 
-Spot colour: cinnamon orange only on the woman's spiral bun of hair, on the cinnamon on her fingertip and in the small bowl, and on the stamp mark on the dog's forehead. Nothing else.
+Spot colour: cinnamon orange only on the woman's spiral bun of hair, on the cinnamon on her fingertip and in the small bowl, on the stamp mark on the dog's forehead, and on the spiral swirl of the one round bun on the dustpan. Nothing else.
 
 Children's chapter book illustration with a hand-drawn look. Loose, lively black ink line drawn with a dip pen, slightly wobbly and uneven, with small ink blots and quick hatching for shadows. Two-colour print: black ink plus one single flat spot colour, a warm cinnamon orange, used sparingly and only on the details named above; everything else is black line on off-white paper with a little soft grey wash. Where a description names other colours, show them as light, mid or dark grey tones instead. Simple cartoon faces with dot eyes and very expressive eyebrows and mouths, slightly exaggerated body proportions, clear readable silhouettes. Everyone treats the absurd situation as completely ordinary. The background is full of small funny hand-drawn details to discover, with clear empty paper around the main figures. Flat, even light, no dramatic shadows. No text, letters, numbers, speech bubbles, signatures or watermarks anywhere; signs and labels are blank, and papers show only empty boxes and wavy scribble lines.
 ```
@@ -1483,6 +1549,7 @@ Children's chapter book illustration with a hand-drawn look. Loose, lively black
 - En liten skylt, eller en skylt som är vänd bort. Texten ska gå att läsa när den är pålagd.
 - En Bullan som gapskrattar. Det här är den lugna bilden efter skrattet.
 - Knut som slår duvan. Han sopar lite, försiktigt.
+- Fler än en rund bulle. Text eller siffror på prislappen ("11 kronor" läggs på i efterhand om man vill). Fiffi i bilden: lappen räcker.
 - Någon som står bredvid och ser rörd ut. Ingen vuxen förklarar något i den här boken, inte ens i bild.
 
 ## K9-5 · Hela högen
@@ -1569,7 +1636,7 @@ Children's chapter book illustration with a hand-drawn look. Loose, lively black
 3. **K9-5, sista bilden:** vad är det som studsar, och hur mycket får det avslöja?
 4. **K7-2, Knut och Sture:** skakningen, eller den mildare varianten precis efter?
 5. **Dekorfärgens regel:** "orange är kanel" (med stämpelmärkena), eller bara det tappade och dess ägare?
-6. **Tre markeringar med ändrat motiv:** K2-2 (humöret i mustaschen), K4-3 (ryggar i stället för spegling), K8-3 (se punkt 1).
+6. **Tre markeringar med ändrat motiv:** K2-3 (humöret i mustaschen), K4-3 (ryggar i stället för spegling), K8-3 (se punkt 1).
 7. **Löpande bildskämt:** mjölprickarna, Ibbes tappade saker hos Fiffi, fotografiet av glada Bullan (K5-1), snurran på Fiffis gamla bulle (K6-3). Ja eller nej till var och en.
-8. **Antalet bilder:** 32 i inlagan är i överkant. Vinjetterna K1-3, K2-3 och K8-2 går att stryka utan att något annat ändras.
+8. **Antalet bilder:** 32 i inlagan är i överkant. Vinjetterna K1-3 och K8-2 går att stryka utan att något annat ändras.
 9. **K8-2:** tre marginalvinjetter, eller en enda bild?
