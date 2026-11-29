@@ -4,17 +4,17 @@
 
 – Nu har det en prislapp, sa Fiffi Fynd.
 
-Fiffi hade en kiosk tvärs över gatan från hittegodskontoret. Hon sprang dit med humöret under tröjan. När Majken och Ibbe kom fram hängde där redan en ny skylt. Färgen var inte torr.
+Fiffi hade en kiosk tvärs över gatan från hittegodskontoret. Hon stoppade humöret i en burk, skruvade på locket och sprang dit. När Majken och Ibbe kom fram hängde där redan en ny skylt. Färgen var inte torr.
 
 EN GLAD STUND, 2 KRONOR
 
 Kön ringlade runt hörnet.
 
-En farbror betalade. Fiffi satte humöret på hans axel. Farbrorn sken upp. Han tog en påse mjöl från hyllan och luktade länge på den.
+En farbror betalade. Fiffi skruvade av locket och satte humöret på hans axel. Farbrorn sken upp. Han tog en påse mjöl från hyllan och luktade länge på den.
 
 – Det luktar mjöl! sa han.
 
-– Det är mjöl, sa Fiffi. Tiden är ute, sa Fiffi. Nästa!
+– Det är mjöl, sa Fiffi. Tiden är ute. Nästa!
 
 En tant klappade en limpa.
 
@@ -22,13 +22,17 @@ En tant klappade en limpa.
 
 En pojke försökte knåda sin lillasyster.
 
+Farbrorn ställde sig sist i kön igen.
+
+– Andra gången kostar tre kronor, sa Fiffi. Då vet du ju att det är bra.
+
 – Stackars Bullan, sa tanten och klappade vidare. Hon som alltid är så glad.
 
 – Du säljer något som inte är ditt, sa Majken.
 
-– Jag säljer det inte. Jag hyr ut det.
+– Jag säljer det inte. Jag lånar ut det. För två kronor.
 
-Majken bläddrade i sin bunt. Hon hade ingen blankett mot uthyrning.
+Majken bläddrade i sin bunt. Hon hade ingen blankett om att låna ut.
 
 Då tystnade hela kön.
 
@@ -36,11 +40,11 @@ Runt hörnet kom en hatt, en väska och en man. Det var Sture Stämpel. Det var 
 
 Majken stod rakare än hon någonsin hade stått.
 
-– Kontroll! sa Sture. Har kiosken tillstånd för glada stunder? Nå? Nu då?
+– Kontroll! sa Sture. Vem har sagt att kiosken får sälja glada stunder? Nå? Nu då?
 
-– Jag har en skylt, sa Fiffi.
+– Skylten, sa Fiffi.
 
-– En skylt är inget tillstånd. Nå?
+– En skylt får inte bestämma. Nå?
 
 – Nu? sa det nerifrån.
 
@@ -90,6 +94,14 @@ GODKÄNT, på en hund som bara gick förbi. Hunden hade aldrig blivit godkänd f
 
 Han försökte godkänna ett moln också. Han nådde inte.
 
+– Från och med nu ska allt vara runt! ropade Sture. Runda bord! Runda dörrar! Runda rutor!
+
+– Runda rutor heter ringar, sa Majken.
+
+Hon kunde inte låta bli.
+
+– Ännu bättre! Kryssa i en ring!
+
 Sedan fick Sture syn på Majkens bunt.
 
 – Blanketter! Så många! Så fina!
@@ -112,9 +124,11 @@ Majken hade tänkt på det här varje dag. Vissa dagar två gånger.
 
 Hon sträckte fram handen.
 
-Sture log. Det var ett stort och mjöligt leende. Det satt på honom som en lånad mössa.
+Sture log. Det var ett stort och mjöligt leende. Det var alldeles för stort för honom.
 
 Majken såg på leendet. Hon såg på det vita på hatten.
+
+Den riktiga Sture skulle aldrig ge bort sin stämpel. Inte ens en liten stund.
 
 Hon lade händerna bakom ryggen.
 

@@ -4,7 +4,7 @@
 
 Saken stod inte stilla. Den studsade från disken till lampan, från lampan till Ibbes huvud och från Ibbes huvud tillbaka till disken.
 
-Knut Kvast tog sin hink och gick. Han såg ut som en man som äntligen skulle få sopa i fred.
+Knut Kvast tog sin hink och sin skyffel och gick. Han såg ut som en man som äntligen skulle få sopa i fred.
 
 Majken drog ut en låda och bläddrade.
 
@@ -20,7 +20,13 @@ Majken kryssade.
 
 – Glad groda. Det är nästan samma sak.
 
-Majken tog fram stämpeln. Lilla stämpeln, alltså. Stora Stämpeln fanns bara på en bild på väggen. Den riktiga bar Sture Stämpel i en egen väska. Han var stadens kontrollant och fick stämpla vad han ville. Majken tittade på bilden varje dag. Vissa dagar två gånger.
+Han kliade sig där humöret hade studsat.
+
+– Då går det omkring någon som är sur, sa han. Den som tappar humöret blir sur. Det vet väl alla.
+
+Det visste faktiskt alla. Ibbe hade rätt, för en gångs skull.
+
+Majken tog fram stämpeln. Lilla stämpeln, alltså. Stora Stämpeln fanns bara på en bild på väggen. Den riktiga bar Sture Stämpel i en egen väska. Han var stadens kontrollant. En kontrollant går runt och ser efter att alla gör rätt. Sture fick stämpla vad han ville. Majken tittade på bilden varje dag. Vissa dagar två gånger.
 
 Humöret fick syn på lilla stämpeln. Det fnissade.
 
@@ -54,21 +60,25 @@ Hon ritade en ruta. Den blev lite sned. Hon kryssade i den ändå.
 
 Hon lade humöret på vågen.
 
-Boing. Det satt på lampan.
+Boing. Lampan.
 
 Hon lade dit det igen.
 
-Boing. Det satt på Vantberget.
+Boing. Vantberget.
 
-Hon lade dit det en tredje gång.
+En gång till.
 
-Boing. Det satt i Huberts mustasch och såg ut att trivas.
+Boing. Huberts mustasch. Där blev det sittande. Det ville inte ner.
 
-[BILD: Humöret mitt i luften ovanför vågen. Majken med pennan i högsta hugg. Hubert skelar ner mot sin egen mustasch, som har en liten grop i sig.]
+– Åh, jäst! sa Hubert.
+
+Ingen frågade vad han menade. Hubert sa så mycket.
+
+[BILD: Humöret mitt i luften ovanför vågen. Majken med pennan lyft. Hubert skelar ner mot sin egen mustasch, som har en liten grop i sig.]
 
 – Jag håller i det, sa Ibbe.
 
-Han tryckte ner humöret med handen. Vågen visade två kilo.
+Han plockade ner humöret och tryckte fast det på vågen. Vågen visade två kilo.
 
 – Det där är din hand, sa Majken.
 
@@ -80,15 +90,21 @@ Då rörde det sig i hennes förklädesficka.
 
 – Nu?
 
-Upp ur fickan tittade något litet, grått och luddigt. Det var Nuda. Nuda var ett tålamod, ett väldigt kort, och ingen hade hämtat det. Nuda kunde säga en enda sak.
+Upp ur fickan tittade något litet, grått och luddigt. Det var Nuda.
+
+Nuda var ett tålamod. Tålamod är det man har när man kan vänta. Nuda var ett väldigt kort tålamod. Det kunde vänta i ungefär fyra sekunder.
+
+Ingen hade hämtat det, så det bodde på kontoret. Det kunde säga en enda sak.
 
 – Nu?
 
 – Snart, sa Majken.
 
-Nudas blankett satt på väggen och hade suttit där länge. På raden "Ägare" hade Majken skrivit med blyerts: S.S.?
+Nudas blankett satt på väggen och hade suttit där länge. På raden "Ägare" hade Majken skrivit med blyerts: Sture Stämpel?
 
-– Alla vet vems det är, sa Ibbe. Utom han.
+– Det är Sture Stämpels, sa Ibbe. Det vet hela stan.
+
+– Utom Sture, sa Majken.
 
 – Nu? sa Nuda.
 

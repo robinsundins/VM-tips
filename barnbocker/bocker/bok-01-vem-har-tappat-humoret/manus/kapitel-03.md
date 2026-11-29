@@ -4,9 +4,9 @@
 
 – Vit, sa Ibbe. Olga Ojdå har vitt hår. Det är Olgas. Klart.
 
-– Jag har två punkter kvar.
+– Jag har två punkter kvar, sa Majken.
 
-– Jag behöver bara en. Det vet väl alla.
+– Jag behöver bara en, sa Ibbe.
 
 – Punkt två. En brun snurra på magen.
 
@@ -14,7 +14,7 @@ Humöret visade gärna upp magen. Där satt snurran, brun och lite klibbig, runt
 
 – Olga har en brun handväska, sa Ibbe.
 
-– Har den en snurra?
+– Har den en snurra? sa Majken.
 
 – Den har ett spänne.
 
@@ -28,15 +28,15 @@ Hubert stack ner hela mustaschen och drog in.
 
 – Olga luktar också, sa Ibbe. Halstabletter.
 
-– Det är inte kardemumma.
+– Det är inte kardemumma, sa Majken.
 
-– Det är gott.
+– Det är gott, sa Ibbe.
 
 Du som läser har kanske en egen gissning nu. Behåll den för dig själv. Ibbe tycker inte om när någon vet fortare än han.
 
 – Du gissar bara, sa Majken.
 
-– Jag gissar inte. Jag vet fort.
+– Jag gissar inte, sa Ibbe. Jag vet fort.
 
 – Vänta! ropade Hubert. Jag hämtar mitt minne. Då vet vi på en gång.
 
@@ -74,15 +74,17 @@ Det blev tyst.
 
 – Det är en ledtråd, sa Ibbe. Olga dricker mjölk.
 
-– Alla dricker mjölk.
+– Alla dricker mjölk, sa Majken.
 
 – Just det. Olga också.
 
-Majken plockade upp lapparna, skruvade på locket och ställde tillbaka burken på hylla 4. Sedan fyllde hon i Blankett 4: Minne, återfunnet. Dem hade hon en hel bunt av.
+Majken plockade upp lapparna, skruvade på locket och ställde tillbaka burken på hylla 4. Sedan fyllde hon i Blankett 4: Minne, tappat igen. Dem hade hon en hel bunt av.
 
 – Vi går till Olga, sa Ibbe. Så får du se.
 
-Majken lade humöret i en nätkasse. Hon vek Blankett 7B och lade ner den också. Nuda fick åka i förklädesfickan.
+Majken lade humöret i en nätkasse. Hon vek Blankett 7B och lade ner den också. Lilla stämpeln stoppade hon i fickan. Bunten med alla de andra blanketterna tog hon under armen. Man kan behöva vilken som helst.
+
+Nuda fick åka i förklädesfickan.
 
 – Nu? sa Nuda.
 

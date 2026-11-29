@@ -4,9 +4,9 @@ Olga Ojdå öppnade dörren med en hand under hakan.
 
 – Vi har hittat ditt humör, sa Ibbe.
 
-– Mitt? Har jag tappat det?
+– Mitt? sa Olga. Har jag tappat det?
 
-– Ja. Sånt märker man inte själv.
+– Ja, sa Ibbe. Sånt märker man inte själv.
 
 Majken knöt upp kassen. Humöret tog ett skutt och landade mitt i Olgas vita hår.
 
@@ -50,7 +50,11 @@ Hakan låg på bordet. Humöret trillade ur håret och ner bland bullarna.
 
 – Det satt en stund, sa Ibbe.
 
-Olga satte tillbaka hakan. Hon slutade klappa.
+Majken räckte Olga hakan.
+
+– Blankett 3, sa hon. Skriv under här.
+
+Olga satte hakan på plats och skrev. Hon hade slutat klappa.
 
 – Jag köpte dem i dag, sa hon. Och Bullan sa inte ens hej! Hon som alltid är så glad!
 
@@ -66,17 +70,17 @@ Den stannade.
 
 – Den är trasig, sa han.
 
-Majken lade tillbaka humöret i kassen. Kassen ställde sig genast rakt ut i luften. Åt samma håll som förut.
+Majken vek ihop Blankett 7B och lade ner den i kassen igen. Sedan lade hon dit humöret. Kassen ställde sig genast rakt ut i luften. Åt samma håll som förut.
 
 – Jag hade rätt, sa Ibbe.
 
-– Du sa att det var Olgas.
+– Du sa att det var Olgas, sa Majken.
 
 – Det var hos Olga vi fick veta det.
 
-– Veta vad?
+– Veta vad? sa Majken.
 
-– Det vet jag snart.
+– Det vet jag snart, sa Ibbe.
 
 Den här gången fick kassen bestämma. Den drog dem förbi hittegodskontoret och ända bort till ett hus med en kringla. Över dörren satt en skylt.
 
@@ -100,11 +104,17 @@ Hon såg på humörets mage. Där satt snurran. Hon såg på bullarna. Hon letad
 
 Inte en enda snurra.
 
-Hon sa ingenting. Hon skrev.
+– De har ramlat av, sa Ibbe.
 
-– Vad skriver du?
+Han letade på trappan. Han hittade en knapp och en halv halstablett.
 
-– Punkt fyra.
+– Nästan, sa han.
+
+Majken sa ingenting. Hon skrev.
+
+– Vad skriver du? sa Ibbe.
+
+– Punkt fyra, sa Majken.
 
 – Jag behöver ingen punkt fyra, sa Ibbe. Jag vet redan. Det är ...
 

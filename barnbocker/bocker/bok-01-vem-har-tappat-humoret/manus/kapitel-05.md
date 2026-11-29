@@ -40,7 +40,11 @@ Boing. Tillbaka i mjölet.
 
 Hon satte det på bagarmössan.
 
-Boing. Mjölet igen. Humöret verkade inte ledset. Det verkade tycka att det var en lek.
+Boing. Mjölet igen.
+
+Det fanns ingen plats för det. Bullan var full av surt, ända upp i mössan.
+
+Humöret verkade inte ledset. Det verkade tycka att det var en lek.
 
 – Det fastnade på Olga, sa Ibbe.
 
@@ -66,13 +70,13 @@ BÅNG.
 
 Han harklade sig.
 
-– Vad säger en bulle som har bråttom?
+– Vilken bulle är smartast?
 
 Bullan sa ingenting.
 
-– Jag måste rulla!
+– Vetebullen! Den vet!
 
-– Bullar har inte bråttom, sa Bullan.
+– Bullar vet ingenting, sa Bullan.
 
 Hon stod stenstilla. Men borta i mjölet fnissade det.
 
@@ -96,7 +100,7 @@ BÅNG.
 
 Hon bläddrade i sin bunt.
 
-– Blankett 12: Begäran om skratt. Du skriver under här. Sedan kryssar du i hur länge du vill skratta. Kort, lagom eller tills du får ont i magen.
+– Blankett 12: Beställning av skratt. Du skriver under här. Sedan kryssar du i hur länge du vill skratta. Kort, lagom eller tills du får ont i magen.
 
 Bullan tog blanketten. Hon vek den på mitten. Hon vek den en gång till. Sedan lade hon den i en klump deg.
 

@@ -6,7 +6,7 @@ Det gjorde det varje år. Det stod på torget, högst upp i Snubbelbacken, och h
 
 Längst ner i backen stod Knut Kvast med kvasten redo.
 
-Bullan Bång ställde fram plåtarna. Trehundra bullar med hörn.
+Bullan Bång ställde fram plåtarna. Tvåhundranittionio bullar med hörn.
 
 Ingenting hände.
 
@@ -26,15 +26,21 @@ Bullan såg efter den.
 
 Och så skrattade hon, så att hårknuten studsade.
 
-Knut sprang efter bullen med kvasten i högsta hugg. Han hade aldrig sett så lycklig ut.
+Knut sprang efter bullen med kvasten högt i luften. Han hade aldrig sett så lycklig ut.
 
-[BILD: Det lutande festbordet, fullt av fyrkantiga bullar som ligger blickstilla. En ensam rund bulle är på väg nerför Snubbelbacken i full fart. Efter den springer Knut Kvast, strålande glad. Bullan skrattar med händerna på magen. Hårknuten är en snurra igen.]
+[BILD: Det lutande festbordet, fullt av fyrkantiga bullar som ligger blickstilla. En ensam rund bulle är på väg nerför Snubbelbacken i full fart. Efter den springer Knut Kvast med kvasten, strålande glad. Bullan skrattar med händerna på magen. Hårknuten är en snurra igen.]
 
-Sedan började Bullan stapla. Fyra bullar i botten. Fyra till ovanpå. Varv efter varv, tills hon fick hämta en stege.
+Sedan började Bullan stapla, precis som Majken hade ritat i mjölet. Fyra bullar i botten. Fyra till ovanpå. Varv efter varv, tills hon fick hämta en stege.
 
 Det blev en jättebulle med hörn. Den sjönk inte. Den vajade inte ens.
 
-Snubbelstad jublade. Fiffi Fynd sålde platser längst fram, en krona styck.
+Snubbelstad jublade.
+
+Olga Ojdå släppte hakan för att klappa händerna.
+
+Majken tog fram Blankett 3.
+
+Fiffi Fynd sålde platser längst fram, en krona styck.
 
 – En snögubbe, sa Hubert Hittepå. Jag minns den väl.
 
@@ -54,13 +60,27 @@ På hans byxben satt lite grått ludd.
 
 Sture borstade inte ens.
 
-Han bet i en bulle. Det prasslade. Ur bullen drog han ett papper, vikt två gånger. Han läste det noga, från början till slut.
+Han bet i en bulle. Det prasslade. Ur bullen drog han ett papper, vikt två gånger. Det var brunt i kanterna. Det hade varit i ugnen, ända sedan Bullan bakade in det.
+
+Sture läste det noga, från början till slut.
 
 – Blankett 12, sa han. Äntligen en bulle med papperen i ordning.
 
-Majken såg på väskan med Stora Stämpeln. Sedan kände hon på lilla stämpeln i fickan. Stora Stämpeln hade aldrig lämnat tillbaka ett humör.
+Han väntade i ungefär fyra sekunder.
 
-Det hade hennes.
+– Nå? Nu då?
+
+– Nu? sa luddet.
+
+Majken plockade Nuda från hans byxben och stoppade ner det i fickan. Sture märkte ingenting.
+
+Majken såg på väskan med Stora Stämpeln. Sedan kände hon på lilla stämpeln i fickan.
+
+Stora Stämpeln hade godkänt en hund.
+
+Lilla stämpeln hade lämnat tillbaka ett humör.
+
+Det tyckte i alla fall Majken.
 
 Knut kom tillbaka uppför backen med en enda bulle på skyffeln. Sedan hade han ingenting att sopa. Han visste inte vad han skulle göra med händerna.
 
@@ -84,7 +104,7 @@ Knut var där på en sekund. Han sopade upp vanten och höll den mot ljuset.
 
 – En liten sovsäck, sa han. Åt en mus.
 
-– Hylla 1, sa Majken.
+– Hylla 1, sa Majken. Nummer tvåhundratretton.
 
 Bullan hade burit med sig skylten och ställt den mot bordet. Nu stod hon och såg på den. Hon strök över ett ord med en mjölig tumme. Sedan doppade hon fingret i kanel och skrev dit två nya.
 

@@ -16,9 +16,19 @@ Majken kände efter i sin bunt. Kanel på vartenda blad. Hon hade en enda blanke
 
 Sedan fanns det inget mer att fylla i.
 
+Hon tog upp lilla stämpeln ur fickan och höll den över blanketten. Redo.
+
 Ibbe öppnade munnen. Han hade ingen gissning. Han stängde den igen.
 
 De satte sig på var sin mjölsäck. Ibbe satt på sina händer. Det hjälpte lite.
+
+Majken väntade enligt reglerna.
+
+Punkt ett: sitt.
+
+Punkt två: sitt kvar.
+
+Det fanns ingen punkt tre. Det var det som var svårt.
 
 BÅNG.
 
@@ -70,8 +80,6 @@ Majken sa ingenting. Hon hade ingen blankett för det.
 
 Ibbe sa ingenting. Det hade han gjort i fyra minuter nu. Hans gamla rekord var elva sekunder.
 
-Det blev för mycket för honom.
-
 Han drog efter andan.
 
 – Men du som alltid är så ...
@@ -104,9 +112,9 @@ Och sedan skrattade Bullan Bång. Det var ett runt och bullrigt skratt, och det 
 
 – En brevlåda! sa hon. Med bulle i!
 
-Majken hoppade till. Lilla stämpeln for ner i blanketten.
+Hon skrattade så att det sura inte fick plats längre.
 
-Dunk.
+Nu fanns det plats för något annat.
 
 Och från hyllan:
 
@@ -114,7 +122,11 @@ Ppolp.
 
 Det är ett plopp, fast baklänges.
 
-Hyllan var tom. Under bagarmössan snurrade en hårknut upp sig. Ett varv. Två varv. Tre.
+Majken hoppade till. Lilla stämpeln for ner i blanketten.
+
+Dunk.
+
+Då var hyllan redan tom. Under bagarmössan snurrade en hårknut upp sig. Ett varv. Två varv. Tre.
 
 Bullan torkade ögonen med förklädet. Hon tog en klump deg. Hon lyfte näven.
 
@@ -142,7 +154,7 @@ Majken såg på stämpeln i sin hand. Hon såg på den tomma hyllan.
 
 Ibbe svalde det sista hörnet.
 
-– Det var min min, sa han.
+– Det var min brevlåda, sa han.
 
 – Det var stämpeln som lät.
 
@@ -154,8 +166,22 @@ Bullan såg på klockan. Hon slutade le.
 
 På plåtarna låg trehundra bullar med hörn. Och en rund.
 
-– Jag hinner inte baka nya.
+– Tvåhundranittionio, sa Ibbe. Jag åt en.
 
-Borta vid dörren stod ett torn. Det var nitton bullar högt.
+– Jag hinner inte baka nya, sa Bullan.
 
-Det stod kvar.
+Borta vid dörren stod Ibbes torn. Det var nitton bullar högt.
+
+Ibbe gav det en knuff. Det stod kvar.
+
+– Trasigt, sa han. Det rullar inte ens.
+
+Majken såg på tornet. Hon såg på plåtarna. Sedan ritade hon med fingret i mjölet på bänken. En fyrkant. Tre till bredvid. Fyra till ovanpå.
+
+– Fyra i botten, sa hon. Enligt reglerna.
+
+Bullan såg på tornet. Hon såg på fyrkanterna i mjölet.
+
+Hon sa ingenting.
+
+Men hårknuten snurrade ett varv till.

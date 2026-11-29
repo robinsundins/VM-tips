@@ -1,6 +1,6 @@
 # Kapitel 7: Upp med humöret, Bullan!
 
-I Bullan Bångs bageri får det plats elva personer.
+I Bullan Bångs bageri får det plats åtta personer.
 
 Nu stod där fyrtiotre. Och en hund.
 
@@ -18,13 +18,25 @@ BÅNG.
 
 Han tog humöret från hatten och kastade det rakt upp.
 
-Duns, sa det i taket. Det landade på hatten igen.
+I en halv sekund var Stures leende borta.
+
+– Nå? hann han säga.
+
+Duns, sa det i taket. Det landade på hatten igen. Leendet också.
 
 – Högre! ropade tanten med limpan.
 
-Upp. Duns. Det regnade mjöl från taket. Hunden blev vit.
+Upp.
 
-Upp. Duns. Den gången kom det inte ner på hatten. Det åkte ner innanför Stures krage. Där nynnade det vidare.
+– Nå?
+
+Duns. Det regnade mjöl från taket. Hunden blev vit.
+
+Upp.
+
+– Nå? Nu d...
+
+Duns. Den gången kom det inte ner på hatten. Det åkte ner innanför Stures krage och satte sig på hans axel. Där nynnade det vidare.
 
 Farbrorn med mjölpåsen försökte kittla Bullan med en visp. Någon började sjunga. Hunden sjöng med.
 
@@ -34,7 +46,7 @@ BÅNG.
 
 – Men du som alltid är så glad! sa tanten.
 
-Majken vände på Blankett 7B och drog ett streck på baksidan.
+Majken vände på Blankett 7B och drog ett streck på baksidan. Ett streck för varje gång någon sa just det.
 
 – Du som alltid är så glad! sa farbrorn.
 
@@ -54,7 +66,9 @@ BÅNG. En till.
 
 BÅNG. En till.
 
-En av dem hoppade av bänken och landade vid Ibbes fot. Han tog upp den. Han tog upp en till. Han ställde den ena på den andra.
+Vid dörren stod en plåt med färdiga bullar. För varje BÅNG hoppade den. En bulle trillade av och landade vid Ibbes fot. Den var hård och hade fyra raka sidor.
+
+Han tog upp den. Han tog en till från plåten. Han ställde den ena på den andra.
 
 Den stod kvar.
 
@@ -68,19 +82,19 @@ Han lyfte Stora Stämpeln mot hennes panna.
 
 Bullan lyfte brödspaden.
 
-Då gick dörren upp. Där stod Knut Kvast. Han såg stämpeln. Han såg spaden. Han såg något litet och vitt som stack upp ur Stures krage och fnissade.
+Då gick dörren upp. Där stod Knut Kvast med kvasten i handen. Han såg stämpeln. Han såg spaden. Han såg något litet och vitt som stack upp ur Stures krage och fnissade.
 
 – I tre dagar jagade jag den där, sa han. Nu räcker det.
 
-Han tog Sture i kragen, lyfte honom från golvet och skakade honom som en dörrmatta.
+Han ställde kvasten mot väggen. Sedan tog han Sture i kragen, lyfte honom från golvet och skakade honom som en dörrmatta.
 
 Ur Sture föll en linjal. Sju pennor. En bulle som var fyra dagar gammal.
 
 Och sist, med ett fniss, humöret.
 
-[BILD: Knut Kvast håller Sture Stämpel i kragen med raka armar och skakar. Stures hatt har åkt ner över ögonen. Ur kavajen regnar pennor, en linjal, en rund bulle – och humöret, på väg ut med huvudet före. I bakgrunden bygger Ibbe i lugn och ro på ett torn av fyrkantiga bullar. Ingen ser det utom hunden.]
+[BILD: Knut Kvast håller Sture Stämpel i kragen med raka armar och skakar. Kvasten står lutad mot väggen bredvid. Stures hatt har åkt ner över ögonen. Ur kavajen regnar pennor, en linjal, en rund bulle – och humöret, på väg ut med huvudet före. I bakgrunden, vid en plåt med färdiga bullar, bygger Ibbe i lugn och ro på ett torn av fyrkantiga bullar. Ingen ser det utom hunden.]
 
-Knut ställde ner honom. Sture blinkade. Mungiporna åkte ner och hittade hem.
+Knut ställde ner honom. Sture blinkade. Mungiporna åkte ner och stannade där.
 
 – Nå? sa han. Nu då? Vad gör alla människor här? Och vem har godkänt den här hunden?
 
@@ -90,13 +104,15 @@ Bullan tog ett nytt tag om brödspaden.
 
 – UT!
 
-Hon fick ut fyrtiotre personer och en hund med en enda brödspade. Det tog två vändor.
+Hon fick ut fyrtiofyra personer och en hund med en enda brödspade. Det tog två vändor.
 
 Dörren smällde igen.
 
-Sedan var det tyst på gatan. Kön gick hem med kanel i pannan. Sture gick för att anmäla sig själv. Efter honom gick Fiffi Fynd.
+Sedan var det tyst på gatan. Kön gick hem med kanel i pannan. Sture gick hem för att skälla ut sig själv. Efter honom gick Fiffi Fynd.
 
 – Tre kronor, sa hon. Kanelen var extra.
+
+På trappan låg en vante som någon hade tappat i trängseln. En vänstervante. Knut Kvast sopade upp den på skyffeln och gick mot hittegodskontoret.
 
 Majken såg på sin blankett. Trettionio streck.
 
