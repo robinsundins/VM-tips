@@ -22,7 +22,7 @@ Majken skrev ingenting om spännet. Hon lutade sig fram och luktade.
 
 – Punkt tre. Luktar gott. Hubert, vad är det för lukt?
 
-Hubert stack ner hela mustaschen och drog in.
+Hubert stack ner hela mustaschen och drog in lukten.
 
 – Kardemumma, sa han. Eller julafton. En av dem.
 

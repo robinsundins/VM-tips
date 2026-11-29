@@ -10,7 +10,7 @@ EN GLAD STUND, 2 KRONOR
 
 Kön ringlade runt hörnet.
 
-En farbror betalade. Fiffi skruvade av locket och satte humöret på hans axel. Farbrorn sken upp. Han tog en påse mjöl från hyllan och luktade länge på den.
+En farbror betalade. Fiffi skruvade av locket och satte humöret på hans axel. Farbrorn log med hela ansiktet. Han tog en påse mjöl från hyllan och luktade länge på den.
 
 – Det luktar mjöl! sa han.
 
@@ -36,7 +36,7 @@ Majken bläddrade i sin bunt. Hon hade ingen blankett om att låna ut.
 
 Då tystnade hela kön.
 
-Runt hörnet kom en hatt, en väska och en man. Det var Sture Stämpel. Det var han på bilden. Och i väskan låg den.
+Runt hörnet kom en hatt, en väska och en man. Det var Sture Stämpel. Och i väskan låg den. Den på bilden.
 
 Majken stod rakare än hon någonsin hade stått.
 
@@ -128,8 +128,6 @@ Sture log. Det var ett stort och mjöligt leende. Det var alldeles för stort f�
 
 Majken såg på leendet. Hon såg på det vita på hatten.
 
-Den riktiga Sture skulle aldrig ge bort sin stämpel. Inte ens en liten stund.
-
 Hon lade händerna bakom ryggen.
 
 – Nej tack, sa hon. Inte i dag.
@@ -142,4 +140,10 @@ Ibbe öppnade munnen. Han kom inte på något att säga. Det hade aldrig hänt f
 
 Han dansade i väg mot bageriet med stämpeln i ena handen och bullen i den andra. Hela kön dansade efter.
 
-Sist gick hunden. Den var ju godkänd.
+– Varför tog du den inte? sa Ibbe.
+
+– Det var inte Sture som gav mig den, sa Majken. Det var humöret.
+
+– Jag hade tagit den ändå, sa Ibbe.
+
+Sist i kön gick hunden. Den var ju godkänd.

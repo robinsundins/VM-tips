@@ -2,7 +2,7 @@
 
 I Bullan Bångs bageri får det plats åtta personer.
 
-Nu stod där fyrtiotre. Och en hund.
+Nu stod där 43. Och en hund.
 
 Längst fram stod Sture Stämpel med humöret på hatten. Längst bak stod Majken och Ibbe, för de hade inte dansat.
 
@@ -54,7 +54,7 @@ Ett streck till.
 
 – DU SOM ALLTID ÄR SÅ GLAD! sa alla de andra. På en gång.
 
-Majken ritade så fort hon kunde. Det blev trettionio streck. Sedan var baksidan full.
+Majken ritade så fort hon kunde. Det blev 39 streck. Sedan var baksidan full.
 
 BÅNG.
 
@@ -68,7 +68,7 @@ BÅNG. En till.
 
 Vid dörren stod en plåt med färdiga bullar. För varje BÅNG hoppade den. En bulle trillade av och landade vid Ibbes fot. Den var hård och hade fyra raka sidor.
 
-Han tog upp den. Han tog en till från plåten. Han ställde den ena på den andra.
+Ibbe tog upp den. Han tog en till från plåten. Han ställde den ena på den andra.
 
 Den stod kvar.
 
@@ -104,7 +104,7 @@ Bullan tog ett nytt tag om brödspaden.
 
 – UT!
 
-Hon fick ut fyrtiofyra personer och en hund med en enda brödspade. Det tog två vändor.
+Med en enda brödspade fick hon ut 43 personer, Knut Kvast och en hund. Det tog två vändor.
 
 Dörren smällde igen.
 
@@ -114,7 +114,7 @@ Sedan var det tyst på gatan. Kön gick hem med kanel i pannan. Sture gick hem f
 
 På trappan låg en vante som någon hade tappat i trängseln. En vänstervante. Knut Kvast sopade upp den på skyffeln och gick mot hittegodskontoret.
 
-Majken såg på sin blankett. Trettionio streck.
+Majken såg på sin blankett. 39 streck.
 
 – Har du någon idé? sa hon.
 

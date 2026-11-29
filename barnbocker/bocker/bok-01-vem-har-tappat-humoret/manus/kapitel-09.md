@@ -2,11 +2,11 @@
 
 Bordet lutade.
 
-Det gjorde det varje år. Det stod på torget, högst upp i Snubbelbacken. Runt omkring trängdes hela Snubbelstad och höll andan.
+Det gjorde det på varje bullfest. Nu var det morgon, och bordet stod på torget, högst upp i Snubbelbacken. Runt omkring trängdes hela Snubbelstad och höll andan.
 
 Längst ner i backen stod Knut Kvast med kvasten redo.
 
-Bullan Bång ställde fram plåtarna. Tvåhundranittionio bullar med hörn.
+Bullan Bång ställde fram plåtarna. 299 bullar med hörn.
 
 Ingenting hände.
 
@@ -40,6 +40,8 @@ Olga Ojdå släppte hakan för att klappa händerna.
 
 Majken tog fram Blankett 3.
 
+[BILD: Olga Ojdå klappar händerna och strålar. Hakan ligger på marken vid hennes fötter. Hon har inte märkt något. Majken står redan bredvid med Blankett 3 och pennan.]
+
 Fiffi Fynd sålde platser längst fram, en krona styck.
 
 – En snögubbe, sa Hubert Hittepå. Jag minns den väl.
@@ -60,19 +62,29 @@ På hans byxben satt lite grått ludd.
 
 Sture borstade inte ens.
 
-Han bet i en bulle. Det prasslade. Ur bullen drog han ett papper, vikt två gånger. Det var brunt i kanterna. Det hade varit i ugnen, ända sedan Bullan bakade in det.
+Han bet i en bulle. Det prasslade. Ur bullen drog han ett papper, vikt två gånger. Det var brunt i kanterna. Det hade legat i bullen ända sedan Bullan bakade in det.
 
 Sture läste det noga, från början till slut.
 
 – Blankett 12, sa han. Äntligen en bulle med papperen i ordning.
 
-Han väntade i ungefär fyra sekunder.
+Sedan väntade han.
+
+En sekund. Nuda satte sig upp.
+
+Två. Nuda sa ingenting.
+
+Tre. Nuda spände sig på byxbenet, redo att hoppa.
+
+Fyra.
 
 – Nå? Nu då?
 
-– Nu? sa luddet.
+Nuda sjönk ihop. Majken plockade ner det och stoppade det i fickan. Sture märkte ingenting.
 
-Majken plockade Nuda från hans byxben och stoppade ner det i fickan. Sture märkte ingenting.
+– Fyra sekunder, sa Ibbe. Han behöver fem.
+
+– Nästa år kanske, sa Majken.
 
 Majken såg på väskan med Stora Stämpeln. Sedan kände hon på lilla stämpeln i fickan.
 
@@ -104,7 +116,7 @@ Knut var där på en sekund. Han sopade upp vanten och höll den mot ljuset.
 
 – En liten sovsäck, sa han. Åt en mus.
 
-– Hylla 1, sa Majken. Nummer tvåhundratretton.
+– Hylla 1, sa Majken. Nummer 213.
 
 Bullan hade burit med sig skylten och ställt den mot bordet. Nu stod hon och såg på den. Hon strök över ett ord med en mjölig tumme. Sedan doppade hon fingret i kanel och skrev dit två nya.
 

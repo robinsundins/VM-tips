@@ -54,3 +54,23 @@ Förstautkastet (9 kapitel, ca 5 400 ord med bildbeskrivningar) finns orört i g
 | Blankett 12 | Byter namn från "Begäran om skratt" till "Beställning av skratt" (enklare ord). |
 | Svåra uttryck | Förenklas: "anmäla sig själv", "som en lånad mössa", "mungiporna hittade hem". |
 | Behålls trots tvekan | "Ppolp" med förklaringsraden, Bullans "Inte än.", det stilla humöret i kap 8, antydan om ett nytt humör i sista bilden. |
+
+## Version 2 och 3
+
+Version 2 (efter de tre granskningarna och språkrättning) finns i git som commit `1160d2b`. Version 3 är den som ligger i `manus/` nu.
+
+**Andra testläsningen (ny sjuåring, version 2):** Roligt 4/5, spännande 3/5, lätt att hänga med 3/5. Barnet kunde nu förklara vad det är att tappa humöret, varför bullarna är fyrkantiga, vems Nuda är, vad strecken räknar, och att det var skrattet och inte stämpeln som fick hem humöret. Kvar: Nuda och Sture slutade i ingenting, Majkens nej till Stora Stämpeln gick inte fram, kapitel 2 var segt och "blankett" förklarades aldrig.
+
+**Språkredaktören:** Inga stavfel eller formatfel. Bedömning av läsnivån: i första hand en högläsningsbok för 6–7-åringar och en läsa-själv-bok från ungefär 8 år.
+
+### Val jag tog inför version 3
+
+| Fråga | Jag valde |
+|---|---|
+| Nuda och Sture i slutet | Ett "nästan": Sture väntar i fyra sekunder, Nuda spänner sig för att hoppa, sedan "Nå? Nu då?". Ibbe: "Fyra sekunder. Han behöver fem." Majken: "Nästa år kanske." Tråden löses fortfarande inte upp. |
+| Majkens nej till Stora Stämpeln | Efteråt frågar Ibbe varför. Majken: "Det var inte Sture som gav mig den. Det var humöret." Ibbe: "Jag hade tagit den ändå." |
+| "Blankett" | Förklaras i kap 1: "En blankett är ett papper med rutor. Majken tyckte om rutor." |
+| Varför ett barn jobbar på kontoret | "Majken var åtta år och jobbade på hittegodskontoret. Ingen hade sagt nej." |
+| Kapitel 2 | Kortat i stämpelstycket och vägningen. |
+| Stora tal | Skrivs med siffror i berättartexten (212, 299, 43), med bokstäver i repliker där det långa ordet är skämtet. |
+| Språkredaktörens övriga förslag | Alla 15 genomförda. |

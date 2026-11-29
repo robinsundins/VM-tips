@@ -16,7 +16,7 @@ Där satt det. Det syntes knappt.
 
 Majken vek upp Blankett 7B. Hon satte pennan mot raden "Ägare".
 
-Då började Olga le. Hon gick raka vägen till köksbordet. Där stod en påse. Hon stack ner näsan i påsen och drog in.
+Då började Olga le. Hon gick raka vägen till köksbordet. Där stod en påse. Hon stack ner näsan i påsen och drog in lukten.
 
 – Åh, sa hon. Jäst!
 
@@ -30,7 +30,7 @@ Ibbe tog ett steg bakåt.
 
 Majken lyfte pennan från blanketten.
 
-– Olga, sa hon. Vad blir du glad av?
+– Olga, sa hon. Vad brukar du bli glad av?
 
 – Korsord, sa Olga. Och när bussen kommer i tid. Åh, titta! Mjöl!
 

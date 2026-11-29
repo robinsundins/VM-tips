@@ -12,17 +12,21 @@ Hon hade haft den i elva sekunder. Majken hade räknat.
 
 Det är svårt att säga "ojdå" utan haka.
 
-Det hade börjat så bra. Olga hade kommit in på hittegodskontoret, precis som varje vecka. Majken hade dragit ut lådan där det stod OLGA OJDÅ. Olga hade satt hakan på plats och känt efter.
+Det hade börjat så bra. Olga hade kommit för att hämta hakan, precis som varje vecka. Majken drog ut lådan där det stod OLGA OJDÅ. Olga satte hakan på plats och kände efter.
 
-– Den passar! hade hon ropat.
+– Den passar! ropade hon.
 
 Och då blev hon så förvånad att hon tappade den.
 
 [BILD: Olga Ojdå, en vithårig tant, står med uppspärrade ögon framför en öppen låda märkt OLGA OJDÅ. Hennes haka ligger på golvet. Bakom disken står Majken, 8 år, i förkläde. Hon ser inte det minsta förvånad ut.]
 
-Majken plockade upp hakan och blåste bort lite damm. Olga satte den på plats igen.
+Majken var åtta år och jobbade på hittegodskontoret. Ingen hade sagt nej.
 
-– Blankett 3: Haka, hämtad, sa Majken. Skriv under här. Och här.
+Hon plockade upp hakan och blåste bort lite damm. Olga satte den på plats igen.
+
+Majken tog fram en blankett. En blankett är ett papper med rutor. Majken tyckte om rutor.
+
+– Blankett 3: Haka, hämtad, sa hon. Skriv under här. Och här.
 
 – Två gånger? sa Olga.
 
@@ -30,7 +34,7 @@ Majken plockade upp hakan och blåste bort lite damm. Olga satte den på plats i
 
 Olga skrev. Sedan gick hon mot dörren, mycket långsamt, med en hand under hakan för säkerhets skull.
 
-Dörren hann inte stängas. In kom Ibbe. Han hade en vante på höger hand och ingen på vänster.
+Dörren hann inte gå igen. In kom Ibbe, precis som varje dag. Han hade en vante på höger hand och ingen på vänster.
 
 – Jag ska hämta en grej, sa han.
 
@@ -38,7 +42,7 @@ Dörren hann inte stängas. In kom Ibbe. Han hade en vante på höger hand och i
 
 – Jag har aldrig tappat något i hela mitt liv.
 
-Han gick raka vägen till hylla 1. Där låg Vantberget. Det var tvåhundratolv vantar, och alla var vänstervantar. Ingen visste varför.
+Han gick raka vägen till hylla 1. Där låg Vantberget. Det var 212 vantar, och alla var vänstervantar. Ingen visste varför.
 
 – Den där är min, sa Ibbe och pekade. Den randiga.
 
@@ -54,7 +58,7 @@ Och under det: OCH I MÅNDAGS.
 
 – Ja, sa Ibbe. Vem det nu är.
 
-Då öppnades dörren en tredje gång. Det var Knut Kvast, gatsoparen, och han gick baklänges. Framför sig bar han sin sopskyffel. På skyffeln stod en hink upp och ner.
+Då gick dörren upp en tredje gång. Det var Knut Kvast, gatsoparen, och han gick baklänges. Framför sig bar han sin sopskyffel. På skyffeln stod en hink upp och ner.
 
 Hinken hoppade.
 
@@ -86,7 +90,7 @@ Knut ställde ner skyffeln på disken. Hinken hoppade två varv runt stämpeldyn
 
 Hon höll pennan redo.
 
-– Är du säker?
+– Är du säker? sa Knut.
 
 – Lappen ska sitta på saken. Inte på hinken. Enligt reglerna.
 

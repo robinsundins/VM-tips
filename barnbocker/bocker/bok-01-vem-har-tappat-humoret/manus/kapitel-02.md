@@ -26,7 +26,9 @@ Han kliade sig där humöret hade studsat.
 
 Det visste faktiskt alla. Ibbe hade rätt, för en gångs skull.
 
-Majken tog fram stämpeln. Lilla stämpeln, alltså. Stora Stämpeln fanns bara på en bild på väggen. Den riktiga bar Sture Stämpel i en egen väska. Han var stadens kontrollant. En kontrollant går runt och ser efter att alla gör rätt. Sture fick stämpla vad han ville. Majken tittade på bilden varje dag. Vissa dagar två gånger.
+Majken tog fram stämpeln. Lilla stämpeln, alltså.
+
+Stora Stämpeln fanns bara på en bild på väggen. Den riktiga bar Sture Stämpel i en egen väska. Han var stadens kontrollant. En kontrollant går runt och ser efter att alla gör rätt. Majken tittade på bilden varje dag. Vissa dagar två gånger.
 
 Humöret fick syn på lilla stämpeln. Det fnissade.
 
@@ -34,7 +36,7 @@ Humöret fick syn på lilla stämpeln. Det fnissade.
 
 Humöret fick syn på Vantberget. Det fnissade så att det fick hicka.
 
-Då kom Hubert Hittepå ut från rummet bakom disken. Han var föreståndare. Mustaschen kom först och Hubert en stund senare.
+Då kom Hubert Hittepå ut från rummet bakom disken. Han var föreståndare. Det är den som bestämmer på kontoret. Mustaschen kom först och Hubert en stund senare.
 
 Humöret såg mustaschen. Det fick lägga sig ner en stund.
 
@@ -46,11 +48,7 @@ Humöret såg mustaschen. Det fick lägga sig ner en stund.
 
 Det gjorde han inte. Huberts minne låg i en burk på hylla 4, och där hade det legat länge.
 
-– Det fnissar, sa Majken och letade på blanketten. Studsar. Rullar. Låter. Det finns ingen ruta för "fnissar".
-
-– Strunta i det då, sa Ibbe.
-
-– Jag ritar en ruta.
+– Det fnissar, sa Majken och letade på blanketten. Studsar. Rullar. Låter. Det finns ingen ruta för "fnissar". Jag ritar en ruta.
 
 Hon ritade en ruta. Den blev lite sned. Hon kryssade i den ändå.
 
@@ -61,12 +59,6 @@ Hon ritade en ruta. Den blev lite sned. Hon kryssade i den ändå.
 Hon lade humöret på vågen.
 
 Boing. Lampan.
-
-Hon lade dit det igen.
-
-Boing. Vantberget.
-
-En gång till.
 
 Boing. Huberts mustasch. Där blev det sittande. Det ville inte ner.
 

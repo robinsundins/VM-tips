@@ -4,6 +4,8 @@ BÅNG.
 
 Så lät det.
 
+Majken öppnade dörren. Bara lite.
+
 Innanför dörren stod Bullan Bång med näven i luften. På bänken låg en klump deg.
 
 BÅNG. Hon vände på klumpen.

@@ -84,7 +84,7 @@ Han drog efter andan.
 
 – Men du som alltid är så ...
 
-Majken såg på baksidan av blanketten. Trettionio streck.
+Majken såg på baksidan av blanketten. 39 streck.
 
 Hon tog närmaste bulle och tryckte in den i munnen på honom.
 
@@ -164,7 +164,7 @@ Bullan såg på klockan. Hon slutade le.
 
 – Festen är i morgon bitti, sa hon.
 
-På plåtarna låg trehundra bullar med hörn. Och en rund.
+På plåtarna låg 300 bullar med hörn. Och en rund.
 
 – Tvåhundranittionio, sa Ibbe. Jag åt en.
 
