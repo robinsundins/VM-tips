@@ -113,6 +113,65 @@ Inget har använts i en skriven bok än.
 - **Stora Stämpeln:** Glada Sture erbjuder Majken Stora Stämpeln. Hon tackar nej.
 - **Sista bilden:** ett nytt plopp, och en blankett där rutan redan finns.
 
+## Bok 1 – fakta ur manuset som väntar på användarens godkännande
+
+> Detta är **INTE beslutat**. Det är vad manus version 3 inför, valt nattetid utan användaren. Godkänn eller stryk rad för rad. Får inte användas som kanon förrän användaren sagt ja. Rader märkta **(skaver)** går emot något som redan är beslutat ovan.
+
+**Stämplar och blanketter**
+- Lilla stämpeln är Majkens. Stora Stämpeln bär Sture i en egen väska: stor som en limpa, handtag av guld, stämplar GODKÄNT. På kontoret finns bara en bild av den på väggen.
+- Blankett 3: Haka, hämtad (en underskrift per hämtning).
+- Blankett 4: Minne, tappat igen (Majken har en hel bunt).
+- Blankett 7B: Upphittat humör, glatt. Rutor: Studsar, Rullar, Låter – plus Majkens handritade sneda ruta "fnissar", som hon sedan ritat dit på hela högen. Sista raden: "Ägare".
+- Blankett 12: Beställning av skratt (kort, lagom eller tills du får ont i magen).
+- På allt inlämnat sitter en lapp. Lappen ska sitta på saken, inte på det den ligger i.
+- Majken väger allt upphittat. Humörets vikt: "studsig".
+
+**Figurdetaljer**
+- Majken: bär förkläde; Nuda åker i förklädesfickan. Jobbar på kontoret för att "ingen hade sagt nej". Tittar på bilden av Stora Stämpeln varje dag.
+- Majken tackar nej till Stora Stämpeln med "Nej tack. Inte i dag." och förklarar för Ibbe: "Det var inte Sture som gav mig den. Det var humöret."
+- Majken har försökt säga till Sture sju gånger att Nuda är hans; han har aldrig tid att höra klart. **(skaver:** bibeln säger att barnen pratar om det bakom hans rygg.**)** På Nudas blankett står "Ägare: Sture Stämpel?" med blyerts.
+- Ibbe: tappar samma randiga vänstervante om och om igen. Säger "Det är trasigt" om allt som inte rullar. Rekord i att vara tyst: fyra minuter (förut elva sekunder).
+- Nuda: grått. Kan vänta i ungefär fyra sekunder. Söker sig till Stures byxben; Sture kallar det "ludd" och borstar bort det.
+- Hubert: stor mustasch ("mustaschen kom först"). Säger "Jag minns den väl" om det han hittar på. Minnet räcker i manuset bara några sekunder och tappas på tröskeln. **(skaver:** bibeln säger fem minuter.**)**
+- Sture: hatt och väska, har stämplat i trettio år, bär linjal och sju pennor. Minns inget av sin glada stund efteråt.
+- Olga: vitt hår, brun handväska, halstabletter. Blir glad av korsord och bussar i tid. Går med handen under hakan. Tappar hakan tre gånger på två dagar. **(skaver lätt:** "varje vecka".**)**
+- Fiffi: flicka ("hon"). Tar betalt för allt: glad stund 2 kr, andra gången 3 kr, limpa 1 kr extra, kanel 1 kr, plats längst fram 1 kr.
+- Knut: bär in saker på sopskyffeln. Sopar bullar i Snubbelbacken efter varje bullfest. Stark nog att skaka Sture som en dörrmatta.
+- Bullan: mjölvit bagarmössa, kanelbrun hårknut som är en snurra när hon är glad och hänger rak när hon är sur. Kör ut folk med brödspaden. Bakar en jättebulle till festen varje år. Runt, bullrigt skratt.
+- En namnlös hund som blev godkänd av Sture.
+
+**Platser**
+- Bageriet: hus med kringla, skylt "BULLAN BÅNG – STADENS GLADASTE BAGARE", efter boken ändrad till "STADENS BAGARE. OFTAST GLAD." Rymmer åtta personer.
+- Från kontoret: Olga bor till vänster, bageriet ligger till höger.
+- Torget ligger högst upp i Snubbelbacken; där står festbordet.
+- Fiffis kiosk säljer också mjöl, limpor och gamla bullar.
+- Vantberget: 213 vänstervantar efter bok 1.
+
+**Världsdetaljer**
+- Ett humör verkar på fel person bara när det *sätter sig* på huvud eller axlar (hår, hatt, mustasch). Händer, burkar och korta studsar räknas inte. Lyfts det av försvinner verkan genast.
+- Saken dras mot sin ägare (nätkassen står rakt ut som ett koppel). **Obs:** detta är en kompass som kan förkorta alla kommande deckargåtor – bör beslutas medvetet.
+- Saken kan inte hem så länge ägaren är "full" av bristen: humöret studsar av Bullan för att det inte finns plats.
+- Saken blir stilla och tyst när ägaren har det som värst och väntar då i närheten (humöret på hyllan). Obs: i kap 5 är det fortfarande studsigt intill Bullan, så regeln är inte "alltid stilla nära ägaren".
+- När saken hoppar hem säger det "Ppolp" – ett plopp baklänges.
+- Sture blir stilla när Nuda sitter på honom och klarar då att vänta i fyra sekunder.
+- Sura bullar rullar inte och går att stapla. Festens jättebulle byggdes av 299 fyrkantiga bullar, fyra i botten.
+
+**Öppna trådar till nästa bok**
+- Sista sidan: ett nytt plopp och ett fniss i vimlet på festen. Sista bilden säger att saken *inte är vit*. Ibbe gissar på groda.
+- Nuda och Sture: "Nästa år kanske." Testläsarna tycker att tråden slutar snopet (se nattloggen, tre vägar).
+- Majkens "Inte i dag" lämnar dörren öppen för Stora Stämpeln.
+- Majken tror fortfarande att det var lilla stämpeln som lämnade tillbaka humöret.
+
+**Berättarröst (förslag att besluta)**
+- Torr protokollförare: korta meningar, säger det omöjliga som fakta, kommenterar aldrig att något är konstigt.
+- Förklarar svåra ord i förbifarten ("En blankett är ett papper med rutor.").
+- Högst ett läsartilltal per kapitel (i manuset två totalt: kap 3 och kap 8).
+- Stora tal med siffror i berättartexten, med bokstäver i repliker där det långa ordet är skämtet.
+
+**Löpande skämt som nu är använda i en skriven bok**
+- Vantberget (212 → 213), Huberts minne, Ibbes "Jag har aldrig tappat något", Olgas haka, Majken ritar en ruta, Nudas "Nu?", alla utom Sture vet.
+- Nya kandidater: "Enligt reglerna", "Det är trasigt", Knuts felgissningar, Fiffis prislappar, den godkända hunden, "Du som alltid är så glad".
+
 ## Idéer, ej beslutade
 
 > Detta är **inte** kanon. Ordningen är inte bestämd. Får inte användas som fakta förrän användaren beslutat.
