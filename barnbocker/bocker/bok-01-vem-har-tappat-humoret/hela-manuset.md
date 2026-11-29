@@ -210,6 +210,8 @@ Nudas blankett satt på väggen och hade suttit där länge. På raden "Ägare" 
 
 – Utom Sture, sa Majken.
 
+Hon hade försökt säga det till honom sju gånger. Han hade aldrig tid att höra klart.
+
 – Nu? sa Nuda.
 
 Humöret fnissade så att det ramlade av disken.
@@ -1188,9 +1190,11 @@ Fyra.
 
 Nuda sjönk ihop. Majken plockade ner det och stoppade det i fickan. Sture märkte ingenting.
 
-– Fyra sekunder, sa Ibbe. Han behöver fem.
+– Fyra sekunder, sa Ibbe. Det är rekord.
 
-– Nästa år kanske, sa Majken.
+– Han måste vänta klart, sa Majken. Det gör han aldrig.
+
+– Nästa år kanske, sa Ibbe.
 
 Majken såg på väskan med Stora Stämpeln. Sedan kände hon på lilla stämpeln i fickan.
 

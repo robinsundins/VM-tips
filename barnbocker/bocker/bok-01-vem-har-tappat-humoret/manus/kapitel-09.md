@@ -82,9 +82,11 @@ Fyra.
 
 Nuda sjönk ihop. Majken plockade ner det och stoppade det i fickan. Sture märkte ingenting.
 
-– Fyra sekunder, sa Ibbe. Han behöver fem.
+– Fyra sekunder, sa Ibbe. Det är rekord.
 
-– Nästa år kanske, sa Majken.
+– Han måste vänta klart, sa Majken. Det gör han aldrig.
+
+– Nästa år kanske, sa Ibbe.
 
 Majken såg på väskan med Stora Stämpeln. Sedan kände hon på lilla stämpeln i fickan.
 

@@ -98,6 +98,8 @@ Nudas blankett satt på väggen och hade suttit där länge. På raden "Ägare" 
 
 – Utom Sture, sa Majken.
 
+Hon hade försökt säga det till honom sju gånger. Han hade aldrig tid att höra klart.
+
 – Nu? sa Nuda.
 
 Humöret fnissade så att det ramlade av disken.

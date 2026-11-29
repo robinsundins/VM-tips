@@ -74,3 +74,16 @@ Version 2 (efter de tre granskningarna och språkrättning) finns i git som comm
 | Kapitel 2 | Kortat i stämpelstycket och vägningen. |
 | Stora tal | Skrivs med siffror i berättartexten (212, 299, 43), med bokstäver i repliker där det långa ordet är skämtet. |
 | Språkredaktörens övriga förslag | Alla 15 genomförda. |
+
+## Tredje testläsningen (ny sjuåring, version 3)
+
+Roligt 4/5, spännande 3/5, lätt att hänga med 3/5. Barnet kunde nu förklara vad en blankett är, varför Majken tackade nej till stämpeln och varför humöret hoppade hem. Bullen på tvären i Ibbes mun är fortfarande bokens största skratt.
+
+**Kvar att lösa – det här är din fråga, inte min:** tråden med Nuda och Sture. Barnet förstår inte varför ingen bara säger till Sture att tålamodet är hans, och tycker att slutet blir snopet när Nuda inte hoppar hem. Det följer av beslutet att tråden aldrig ska lösas upp. Jag gjorde två små tillägg för att mildra det:
+
+- Kap 2: "Hon hade försökt säga det till honom sju gånger. Han hade aldrig tid att höra klart."
+- Kap 9: "– Fyra sekunder, sa Ibbe. Det är rekord. / – Han måste vänta klart, sa Majken. Det gör han aldrig. / – Nästa år kanske, sa Ibbe."
+
+Om det inte räcker finns tre vägar: (1) tona ner Nuda i bok 1 så att läsaren inte väntar sig en upplösning, (2) låta Nuda hoppa hem en kort stund i slutet och trilla av igen, eller (3) ändra beslutet och låta tråden lösas upp längre fram i serien.
+
+**Också kvar:** mitten av kapitel 2 är fortfarande bokens segaste ställe (Stora Stämpeln och Nuda presenteras efter varandra), och Fiffi Fynd är den figur som testläsarna bryr sig minst om.
