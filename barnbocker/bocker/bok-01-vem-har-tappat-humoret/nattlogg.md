@@ -106,3 +106,15 @@ Version 3 finns i git som commit `e709923`. Version 4 är den som ligger i `manu
 | Kap 8 | "Nu fanns det plats för något annat." struken – raden förklarade raden före. |
 
 **Idé jag inte genomförde (kräver ditt beslut):** Fiffis kiosk har en låda med bara högervantar, som spegel till Vantberget.
+
+## Fjärde testläsningen (ny sjuåring, version 4)
+
+Roligt 4/5, spännande 3/5, lätt att hänga med 3/5 – samma betyg som de tre tidigare. Huvudhistorien går fram helt: barnet vet varför humöret hoppar hem och att Majken har fel om stämpeln. Favoritfigur i alla fyra läsningar: Ibbe.
+
+**Fyra testläsare i rad pekar ut samma sak: Nuda-tråden.** Barnet förstår inte riktigt vad ett tålamod i en ficka är, eller vad som hade behövt hända för att Sture skulle få tillbaka det, och blir snopet i slutet. Tråden presenteras dessutom på det ställe i kap 2 där boken står still. Jag har inte gjort fler ändringar här, eftersom det inte går att putsa bort – det är en följd av beslutet att Nuda är med i varje bok och aldrig hoppar hem. Tre vägar:
+
+1. **Tona ner Nuda i bok 1.** Nuda finns med som luddboll som säger "Nu?", men att det är Stures antyds bara i bilderna. Tråden får växa i senare böcker.
+2. **Ge Nuda en egen liten seger i slutet.** Till exempel att Nuda för första gången orkar vänta i fem sekunder själv, så att slutet ger något även om Sture inte fattar.
+3. **Behåll som det är** och lita på att högläsaren förklarar.
+
+Mindre saker som också återkommer: Fiffi Fynd är rolig för vuxna men inte för barnet (pengaskämt), Hubert försvinner efter kap 3, och "Åh, jäst!" i kap 2 förstås först i kap 4.

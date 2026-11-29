@@ -194,7 +194,7 @@ Nuda var ett tålamod, och ett väldigt kort. Ett tålamod är det man väntar m
 
 Nuda bodde i hennes ficka, för ingen hade hämtat det.
 
-Nu tittade det också på bilden. Men inte på stämpeln. Det tittade på mannen i hatten.
+Nuda tittade också på bilden. Men inte på stämpeln. Nuda tittade på mannen i hatten.
 
 – Det är hans, sa Ibbe. Det vet hela stan.
 
@@ -1214,7 +1214,7 @@ Fyra.
 
 Nuda sjönk ihop. Majken plockade ner det och stoppade det i fickan. Sture märkte ingenting.
 
-– Fyra sekunder, sa Ibbe. Hans rekord.
+– Fyra sekunder, sa Ibbe. Stures rekord.
 
 – Så nära, sa Majken.
 

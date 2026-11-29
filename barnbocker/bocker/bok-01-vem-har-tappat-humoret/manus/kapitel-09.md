@@ -80,7 +80,7 @@ Fyra.
 
 Nuda sjönk ihop. Majken plockade ner det och stoppade det i fickan. Sture märkte ingenting.
 
-– Fyra sekunder, sa Ibbe. Hans rekord.
+– Fyra sekunder, sa Ibbe. Stures rekord.
 
 – Så nära, sa Majken.
 
