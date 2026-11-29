@@ -19,11 +19,13 @@
 Ingen i Snubbelstad tycker att något av detta är konstigt.
 
 1. **Det man tappar blir en sak.** Det säger "plopp" och ligger på marken. Vem som helst kan plocka upp det.
+   - **Det som tappas är det goda – ägaren blir kvar med bristen.** Ett tappat humör är *glatt* (det studsar, nynnar och fnissar), och ägaren blir sur. Ett tappat mod är modigt, och ägaren blir rädd.
+   - **Medvetet undantag: Nuda.** Nuda är ett "väldigt kort tålamod" – en ordlek på uttrycket "kort tålamod". Ska inte rättas.
 2. **Saken liknar sin ägare lite** (samma färg som håret, samma rutor som mössan). Det är barnens ledtråd.
 3. **Ägaren märker inget själv, men alla andra gör det.** Det blir värre för varje dag.
-4. **Saken har egen vilja men inga ord** – bara ljud (ett humör morrar, ett mod stretar framåt). Undantag: Nuda kan säga "Nu?".
+4. **Saken har egen vilja men inga ord** – bara ljud (ett humör nynnar och fnissar, ett mod stretar framåt). Undantag: Nuda kan säga "Nu?".
 5. **Blanketten lämnar aldrig tillbaka något.** Saken hoppar hem av sig själv när ägaren gör det saken handlar om (skrattar till, vågar en liten grej, väntar klart). Majken stämplar ändå och tror att det var stämpeln.
-6. **Hos fel person sitter saken som för stora stövlar** (den som får bagarens humör blir sur på bagarsaker). Går över när saken skakas av.
+6. **Hos fel person sitter saken som för stora stövlar** : den som får någon annans humör blir glad på ägarens vis (den som får bagarens humör blir glad åt bagarsaker). Går över när saken skakas av.
 7. **Inget försvinner för alltid.** Det som inte hämtas bor kvar på kontoret.
 
 **Dessutom:**
@@ -43,7 +45,7 @@ Två huvudpersoner. Ingen tredje – Nuda är trions tredje.
 - **Blind fläck:** tror att blanketten löser allt. Ser inte det som står framför henne om det inte finns en ruta för det.
 - **Röst:** noga, i punkter, med påhittade blankettnamn. Säger "enligt reglerna" om regler hon nyss hittat på.
 - **Repliker:**
-  - "Blankett 7B: Upphittat humör, surt. Kryssa i om det bits."
+  - "Blankett 7B: Upphittat humör, glatt. Kryssa i om det studsar."
   - "Vi kan inte bara *lämna tillbaka* det. Först ska det vägas."
   - "Det finns ingen ruta för 'luddig'. Jag ritar en ruta."
 
@@ -59,7 +61,7 @@ Två huvudpersoner. Ingen tredje – Nuda är trions tredje.
 
 ### Bifigurer (roliga namn)
 
-- **Nuda** – ett upphittat tålamod: litet, luddigt, väldigt kort. Kan bara säga "Nu?". Bor på kontoret. **Nuda är Sture Stämpels tålamod.** Sture inser det aldrig. Barnen (och läsaren) vet, och pratar om det bakom hans rygg. **Detta löses aldrig upp.**
+- **Nuda** – ett upphittat tålamod: litet, luddigt, väldigt kort (avsiktlig ordlek på "kort tålamod", se regel 1). Kan bara säga "Nu?". Bor på kontoret. **Nuda är Sture Stämpels tålamod.** Sture inser det aldrig. Barnen (och läsaren) vet, och pratar om det bakom hans rygg. **Detta löses aldrig upp.**
 - **Hubert Hittepå** – föreståndaren. Har tappat minnet; det ligger i en burk på hylla 4, full av små lappar. Snäll och stolt. Fyller i luckorna genom att hitta på. Får aldrig tillbaka minnet helt (se Löpande skämt).
 - **Sture Stämpel** – stadens kontrollant. Anser att allt går att lösa med fler regler. Majkens idol. Otålig: "Nå? Nu då?" **Är med i varje bok.**
 - **Olga Ojdå** – tant som blir förvånad av allt och tappar hakan varje vecka. Hakan har en egen låda med hennes namn.
@@ -96,10 +98,12 @@ Inget har använts i en skriven bok än.
 
 ## Böcker
 
-### Bok 1: "Det sura molnet på hylla 2" (arbetstitel) – beslutad, ej skriven
+### Bok 1: "Vem har tappat humöret?" – seriens debut. Beslutad, ej skriven
 
 - **Tema:** "Man får vara sur ibland. Det går över."
-- **Utgångsläge:** Någon har tappat humöret dagen före Stora Bullfesten. Bullan Bång bakar bara fyrkantiga, arga bullar.
+- **Vems humör:** Bullan Bångs.
+- **Utgångsläge:** Före Stora Bullfesten är Bullan tvärsur och bakar fyrkantiga, arga bullar. Hennes glada humör ligger på kontoret.
+- **Humöret:** mjölvitt med kanelsnurra, luktar kardemumma. Glatt: studsar, nynnar och fnissar.
 
 ## Idéer, ej beslutade
 
