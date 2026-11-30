@@ -84,13 +84,13 @@ Majken plockade upp lapparna, skruvade på locket och ställde tillbaka burken p
 
 Majken lade humöret i en nätkasse. Hon vek Blankett 7B och lade ner den också. Lilla stämpeln stoppade hon i fickan. Bunten med alla de andra blanketterna tog hon under armen. Man kan behöva vilken som helst.
 
-Nuda fick åka i förklädesfickan.
+Snart hade klättrat upp på disken och satt och såg på mannen i hatten.
 
-– Nu? sa Nuda.
+– Kommer Snart? sa Ibbe. Han stod redan på trappan.
 
-– Nu, sa Majken.
+– Snart kommer snart, sa Majken.
 
-Nuda blev så förvånat att det var tyst ända ut på gatan.
+Hon lyfte ner Snart i förklädesfickan.
 
 Olga bodde till vänster. Ibbe gick till vänster.
 

@@ -1,4 +1,4 @@
-# Kapitel 8: Nu?
+# Kapitel 8: Snart
 
 Bullan körde inte ut dem.
 
@@ -30,23 +30,27 @@ Punkt två: sitt kvar.
 
 Det fanns ingen punkt tre. Det var det som var svårt.
 
-BÅNG.
+Snart klättrade ur fickan och satte sig mellan dem. Snart behövde inga händer och inga punkter. Snart bara satt.
 
-– Nu? sa Nuda ur fickan.
-
-BÅNG.
-
-– Nu?
+Ibbe försökte sitta likadant.
 
 BÅNG.
 
-– Nu?
+– Snart, sa det lilla grå.
+
+BÅNG.
+
+– Snart.
+
+BÅNG.
+
+– Snart.
 
 Humöret flyttade sig en hylla närmare.
 
 BÅNG.
 
-– Nu?
+– Nu? viskade Ibbe.
 
 – Inte än, sa Bullan.
 
@@ -72,7 +76,7 @@ Ugnen knäppte. Ingen svarade.
 
 Bång, sa det. Knappt det.
 
-Inte ens Nuda sa något.
+Snart satt kvar.
 
 Humöret flyttade sig en hylla till. Nu satt det på den nedersta och lutade sig fram.
 
@@ -140,9 +144,11 @@ Bullan såg på den en lång stund.
 
 – Där är du ju, sa hon.
 
-– Nu? sa Nuda.
+Snart såg på bullen. Snart såg på snurran.
 
-Ingen behövde svara.
+– Nu, sa Snart.
+
+Det ordet hade ingen hört förut.
 
 [BILD: Bullans stora mjöliga händer, kupade runt en liten rund bulle med kanelsnurra. Bredvid, på plåten, rad efter rad av fyrkantiga bullar.]
 

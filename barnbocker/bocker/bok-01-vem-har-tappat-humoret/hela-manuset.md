@@ -1,6 +1,6 @@
 # Vem har tappat humöret?
 
-*Hittegodset i Snubbelstad, bok 1 – version 4, sammanslagen från kapitelfilerna i `manus/`. Ändra i kapitelfilerna, inte här.*
+*Hittegodset i Snubbelstad, bok 1 – version 5, sammanslagen från kapitelfilerna i `manus/`. Ändra i kapitelfilerna, inte här.*
 
 ---
 
@@ -180,27 +180,23 @@ Hon rättade till bilden med två fingrar. På den stod Sture Stämpel, stadens 
 
 Hon såg på sin egen stämpel. Det var lilla stämpeln. Den fick plats i fickan.
 
-Då rörde det sig i fickan.
+– Är du klar nu? sa Ibbe.
 
-– Nu?
+– Snart, sa det ur fickan.
 
-Upp tittade något litet, grått och luddigt. Det var Nuda.
+Upp tittade något litet, grått och luddigt. Det hette Snart.
 
-Nuda var ett tålamod, och ett väldigt kort. Ett tålamod är det man väntar med. Nuda orkade vänta i fyra sekunder.
+Snart var ett tålamod. Ett tålamod är det man väntar med. Snart kunde vänta hur länge som helst.
 
-– Nu?
+Snart bodde i Majkens ficka, för ingen hade hämtat det.
 
-– Snart, sa Majken.
-
-Nuda bodde i hennes ficka, för ingen hade hämtat det.
-
-Nuda tittade också på bilden. Men inte på stämpeln. Nuda tittade på mannen i hatten.
+Snart tittade också på bilden. Men inte på stämpeln. Snart tittade på mannen i hatten.
 
 – Det är hans, sa Ibbe. Det vet hela stan.
 
 – Utom Sture, sa Majken.
 
-[BILD: Väggen bakom disken. En bild i guldram: Sture Stämpel i hatt, rak som en linjal, med Stora Stämpeln i famnen som ett spädbarn. Stämpeln är stor som en limpa och har handtag av guld. Nedanför står Majken med sin lilla stämpel i handen och tittar upp på den stora. Ur hennes förklädesficka tittar Nuda upp åt samma håll – fast på mannen.]
+[BILD: Väggen bakom disken. En bild i guldram: Sture Stämpel i hatt, rak som en linjal, med Stora Stämpeln i famnen som ett spädbarn. Stämpeln är stor som en limpa och har handtag av guld. Nedanför står Majken med sin lilla stämpel i handen och tittar upp på den stora. Ur hennes förklädesficka tittar Snart upp åt samma håll – fast på mannen.]
 
 – Först ska det vägas, sa hon. Enligt reglerna.
 
@@ -214,7 +210,7 @@ Boing. Huberts mustasch. Där blev det sittande. Det ville inte ner.
 
 Ingen frågade vad han menade. Hubert sa så mycket.
 
-[BILD: Humöret sitter i Huberts mustasch, som sjunker ner i en liten grop. Hubert skelar ner mot det. Vågen står tom. Majken med pennan lyft. Nuda hänger över kanten på förklädesfickan och tittar på.]
+[BILD: Humöret sitter i Huberts mustasch, som sjunker ner i en liten grop. Hubert skelar ner mot det. Vågen står tom. Majken med pennan lyft. Snart sitter lugnt i förklädesfickan och tittar på.]
 
 – Jag håller i det, sa Ibbe.
 
@@ -226,7 +222,9 @@ Han plockade ner humöret och tryckte fast det på vågen. Vågen visade två ki
 
 Majken suckade och skrev: Vikt: studsig.
 
-– Nu? sa Nuda.
+– Kan vi gå nu? sa Ibbe.
+
+– Snart, sa fickan.
 
 Humöret fnissade så att det ramlade av disken.
 
@@ -334,13 +332,13 @@ Majken plockade upp lapparna, skruvade på locket och ställde tillbaka burken p
 
 Majken lade humöret i en nätkasse. Hon vek Blankett 7B och lade ner den också. Lilla stämpeln stoppade hon i fickan. Bunten med alla de andra blanketterna tog hon under armen. Man kan behöva vilken som helst.
 
-Nuda fick åka i förklädesfickan.
+Snart hade klättrat upp på disken och satt och såg på mannen i hatten.
 
-– Nu? sa Nuda.
+– Kommer Snart? sa Ibbe. Han stod redan på trappan.
 
-– Nu, sa Majken.
+– Snart kommer snart, sa Majken.
 
-Nuda blev så förvånat att det var tyst ända ut på gatan.
+Hon lyfte ner Snart i förklädesfickan.
 
 Olga bodde till vänster. Ibbe gick till vänster.
 
@@ -692,9 +690,9 @@ Majken stod rakare än hon någonsin hade stått.
 
 – Skylten, sa Fiffi.
 
-– En skylt får inte bestämma. Nå?
+– En skylt får inte bestämma. Nå? Nu då?
 
-– Nu? sa det nerifrån.
+– Snart, sa det nerifrån. Alldeles lugnt.
 
 Något litet och grått hade klättrat ur Majkens förklädesficka. Nu satt det på Stures byxben och såg ut att trivas.
 
@@ -706,11 +704,11 @@ Något litet och grått hade klättrat ur Majkens förklädesficka. Nu satt det 
 
 Det var inte första gången Majken försökte. Han hade aldrig tid att höra klart.
 
-– Nu? sa luddet.
+– Snart, sa luddet.
 
 Majken såg på Ibbe. Ibbe såg på Fiffi. Fiffi såg på ett moln.
 
-Sture såg ingenting. Majken stoppade tillbaka Nuda i fickan.
+Sture såg ingenting. Majken stoppade tillbaka Snart i fickan.
 
 Då hoppade humöret. Från tantens axel, över hela kön och ner på Stures hatt.
 
@@ -944,7 +942,7 @@ Hon tog i dörrhandtaget.
 
 ---
 
-# Kapitel 8: Nu?
+# Kapitel 8: Snart
 
 Bullan körde inte ut dem.
 
@@ -976,23 +974,27 @@ Punkt två: sitt kvar.
 
 Det fanns ingen punkt tre. Det var det som var svårt.
 
-BÅNG.
+Snart klättrade ur fickan och satte sig mellan dem. Snart behövde inga händer och inga punkter. Snart bara satt.
 
-– Nu? sa Nuda ur fickan.
-
-BÅNG.
-
-– Nu?
+Ibbe försökte sitta likadant.
 
 BÅNG.
 
-– Nu?
+– Snart, sa det lilla grå.
+
+BÅNG.
+
+– Snart.
+
+BÅNG.
+
+– Snart.
 
 Humöret flyttade sig en hylla närmare.
 
 BÅNG.
 
-– Nu?
+– Nu? viskade Ibbe.
 
 – Inte än, sa Bullan.
 
@@ -1018,7 +1020,7 @@ Ugnen knäppte. Ingen svarade.
 
 Bång, sa det. Knappt det.
 
-Inte ens Nuda sa något.
+Snart satt kvar.
 
 Humöret flyttade sig en hylla till. Nu satt det på den nedersta och lutade sig fram.
 
@@ -1086,9 +1088,11 @@ Bullan såg på den en lång stund.
 
 – Där är du ju, sa hon.
 
-– Nu? sa Nuda.
+Snart såg på bullen. Snart såg på snurran.
 
-Ingen behövde svara.
+– Nu, sa Snart.
+
+Det ordet hade ingen hört förut.
 
 [BILD: Bullans stora mjöliga händer, kupade runt en liten rund bulle med kanelsnurra. Bredvid, på plåten, rad efter rad av fyrkantiga bullar.]
 
@@ -1188,9 +1192,7 @@ Sture Stämpel gick ett varv runt jättebullen. Han mätte ett hörn med linjal.
 
 – Fyra hörn. Raka. Godkänt.
 
-På hans byxben satt lite grått ludd. Det hade klättrat ur Majkens ficka igen.
-
-– Nu?
+På hans byxben satt lite grått ludd. Snart hade klättrat ur Majkens ficka igen.
 
 Sture borstade inte ens.
 
@@ -1202,23 +1204,27 @@ Sture läste det noga, från början till slut.
 
 Han skrev under. Han kryssade i "kort". Sedan väntade han på sitt skratt.
 
-En sekund. Nuda satte sig upp.
+Snart väntade med honom.
 
-Två. Nuda sa ingenting.
+En sekund. Snart tittade upp mot hatten.
 
-Tre. Nuda spände sig på byxbenet, redo att hoppa.
+Två. Snart satt alldeles lugnt.
+
+Tre. Sture började vicka på foten. Snart gungade med.
 
 Fyra.
 
 – Nå? Nu då?
 
-Nuda sjönk ihop. Majken plockade ner det och stoppade det i fickan. Sture märkte ingenting.
+– Snart, sa Snart.
+
+Majken plockade ner Snart och stoppade det i fickan. Sture märkte ingenting.
 
 – Fyra sekunder, sa Ibbe. Stures rekord.
 
 – Så nära, sa Majken.
 
-– Nästa år kanske.
+Nere i fickan lade Snart sig till rätta. Det fanns en bullfest nästa år också.
 
 Majken såg på väskan med Stora Stämpeln. Sedan kände hon på lilla stämpeln i fickan.
 

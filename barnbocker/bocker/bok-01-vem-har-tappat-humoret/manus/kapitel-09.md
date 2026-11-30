@@ -54,9 +54,7 @@ Sture Stämpel gick ett varv runt jättebullen. Han mätte ett hörn med linjal.
 
 – Fyra hörn. Raka. Godkänt.
 
-På hans byxben satt lite grått ludd. Det hade klättrat ur Majkens ficka igen.
-
-– Nu?
+På hans byxben satt lite grått ludd. Snart hade klättrat ur Majkens ficka igen.
 
 Sture borstade inte ens.
 
@@ -68,23 +66,27 @@ Sture läste det noga, från början till slut.
 
 Han skrev under. Han kryssade i "kort". Sedan väntade han på sitt skratt.
 
-En sekund. Nuda satte sig upp.
+Snart väntade med honom.
 
-Två. Nuda sa ingenting.
+En sekund. Snart tittade upp mot hatten.
 
-Tre. Nuda spände sig på byxbenet, redo att hoppa.
+Två. Snart satt alldeles lugnt.
+
+Tre. Sture började vicka på foten. Snart gungade med.
 
 Fyra.
 
 – Nå? Nu då?
 
-Nuda sjönk ihop. Majken plockade ner det och stoppade det i fickan. Sture märkte ingenting.
+– Snart, sa Snart.
+
+Majken plockade ner Snart och stoppade det i fickan. Sture märkte ingenting.
 
 – Fyra sekunder, sa Ibbe. Stures rekord.
 
 – Så nära, sa Majken.
 
-– Nästa år kanske.
+Nere i fickan lade Snart sig till rätta. Det fanns en bullfest nästa år också.
 
 Majken såg på väskan med Stora Stämpeln. Sedan kände hon på lilla stämpeln i fickan.
 

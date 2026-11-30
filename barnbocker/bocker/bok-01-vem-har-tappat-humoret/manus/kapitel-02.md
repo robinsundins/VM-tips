@@ -68,27 +68,23 @@ Hon rättade till bilden med två fingrar. På den stod Sture Stämpel, stadens 
 
 Hon såg på sin egen stämpel. Det var lilla stämpeln. Den fick plats i fickan.
 
-Då rörde det sig i fickan.
+– Är du klar nu? sa Ibbe.
 
-– Nu?
+– Snart, sa det ur fickan.
 
-Upp tittade något litet, grått och luddigt. Det var Nuda.
+Upp tittade något litet, grått och luddigt. Det hette Snart.
 
-Nuda var ett tålamod, och ett väldigt kort. Ett tålamod är det man väntar med. Nuda orkade vänta i fyra sekunder.
+Snart var ett tålamod. Ett tålamod är det man väntar med. Snart kunde vänta hur länge som helst.
 
-– Nu?
+Snart bodde i Majkens ficka, för ingen hade hämtat det.
 
-– Snart, sa Majken.
-
-Nuda bodde i hennes ficka, för ingen hade hämtat det.
-
-Nuda tittade också på bilden. Men inte på stämpeln. Nuda tittade på mannen i hatten.
+Snart tittade också på bilden. Men inte på stämpeln. Snart tittade på mannen i hatten.
 
 – Det är hans, sa Ibbe. Det vet hela stan.
 
 – Utom Sture, sa Majken.
 
-[BILD: Väggen bakom disken. En bild i guldram: Sture Stämpel i hatt, rak som en linjal, med Stora Stämpeln i famnen som ett spädbarn. Stämpeln är stor som en limpa och har handtag av guld. Nedanför står Majken med sin lilla stämpel i handen och tittar upp på den stora. Ur hennes förklädesficka tittar Nuda upp åt samma håll – fast på mannen.]
+[BILD: Väggen bakom disken. En bild i guldram: Sture Stämpel i hatt, rak som en linjal, med Stora Stämpeln i famnen som ett spädbarn. Stämpeln är stor som en limpa och har handtag av guld. Nedanför står Majken med sin lilla stämpel i handen och tittar upp på den stora. Ur hennes förklädesficka tittar Snart upp åt samma håll – fast på mannen.]
 
 – Först ska det vägas, sa hon. Enligt reglerna.
 
@@ -102,7 +98,7 @@ Boing. Huberts mustasch. Där blev det sittande. Det ville inte ner.
 
 Ingen frågade vad han menade. Hubert sa så mycket.
 
-[BILD: Humöret sitter i Huberts mustasch, som sjunker ner i en liten grop. Hubert skelar ner mot det. Vågen står tom. Majken med pennan lyft. Nuda hänger över kanten på förklädesfickan och tittar på.]
+[BILD: Humöret sitter i Huberts mustasch, som sjunker ner i en liten grop. Hubert skelar ner mot det. Vågen står tom. Majken med pennan lyft. Snart sitter lugnt i förklädesfickan och tittar på.]
 
 – Jag håller i det, sa Ibbe.
 
@@ -114,7 +110,9 @@ Han plockade ner humöret och tryckte fast det på vågen. Vågen visade två ki
 
 Majken suckade och skrev: Vikt: studsig.
 
-– Nu? sa Nuda.
+– Kan vi gå nu? sa Ibbe.
+
+– Snart, sa fickan.
 
 Humöret fnissade så att det ramlade av disken.
 

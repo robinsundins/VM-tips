@@ -50,9 +50,9 @@ Majken stod rakare än hon någonsin hade stått.
 
 – Skylten, sa Fiffi.
 
-– En skylt får inte bestämma. Nå?
+– En skylt får inte bestämma. Nå? Nu då?
 
-– Nu? sa det nerifrån.
+– Snart, sa det nerifrån. Alldeles lugnt.
 
 Något litet och grått hade klättrat ur Majkens förklädesficka. Nu satt det på Stures byxben och såg ut att trivas.
 
@@ -64,11 +64,11 @@ Något litet och grått hade klättrat ur Majkens förklädesficka. Nu satt det 
 
 Det var inte första gången Majken försökte. Han hade aldrig tid att höra klart.
 
-– Nu? sa luddet.
+– Snart, sa luddet.
 
 Majken såg på Ibbe. Ibbe såg på Fiffi. Fiffi såg på ett moln.
 
-Sture såg ingenting. Majken stoppade tillbaka Nuda i fickan.
+Sture såg ingenting. Majken stoppade tillbaka Snart i fickan.
 
 Då hoppade humöret. Från tantens axel, över hela kön och ner på Stures hatt.
 
