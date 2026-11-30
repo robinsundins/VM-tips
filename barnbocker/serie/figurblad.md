@@ -33,7 +33,7 @@ Bladen är avstämda mot `bocker/bok-01-vem-har-tappat-humoret/manus/kapitel-01.
 - **Rekvisitablock:** Stora Stämpeln, Stures väska, nätkassen, Fiffis burk, Huberts burk, Knuts hink.
 - **Kortblock** för figurer som bara skymtar.
 
-**Stämde redan:** Nuda (grått, i förklädesfickan), Hubert (stor mustasch), Olgas vita hår, Bullans mössa och hårknut, Ibbes randiga vante, Fiffi som flicka med kiosk.
+**Stämde redan:** Snart (grått, i förklädesfickan), Hubert (stor mustasch), Olgas vita hår, Bullans mössa och hårknut, Ibbes randiga vante, Fiffi som flicka med kiosk.
 
 `bildstil.md` har uppdaterats på tre ställen där provprompterna citerar de ändrade blocken. **`seriebibel-vaktare` behöver få veta** om ändringarna godkänns.
 
@@ -42,11 +42,22 @@ Bladen är avstämda mot `bocker/bok-01-vem-har-tappat-humoret/manus/kapitel-01.
 Kort. Allt är märkt **ÄNDRAT** eller **NYTT (v4)** på sin plats. Inget block var godkänt.
 
 - **Fiffi Fynd, ÄNDRAT:** en penna bakom varje öra ("En för priser och en för högre priser", kap 6). Åldern är ändrad från 9 till 8, eftersom manuset nu säger att hon är "lika gammal som Majken".
-- **Nuda, NYTT läge:** *hänger över fickkanten* (kap 2, vägningen).
+- **Snart, NYTT läge:** *hänger över fickkanten* (kap 2, vägningen). (Struket igen i version 5.)
 - **Sture:** blocket är orört. Manuset bekräftar nu hatten ("mannen i hatten", kap 2), och bilden på kontorets vägg visar honom med Stora Stämpeln i famnen.
 - **Statister:** pojken och lillasystern i kön (kap 6) har inga egna block. De syns en gång, på håll.
 
 `bildstil.md` berörs inte: provprompterna där innehåller varken Fiffi eller bilden på väggen. **`seriebibel-vaktare` behöver få veta** om Fiffis ändringar godkänns.
+
+## Ändringslogg: avstämning mot manus version 5 (bok 1)
+
+Användaren har beslutat att tålamodet byter namn från **Nuda** till **Snart** och är **tålmodigt** (seriebibeln, regel 1: det som tappas är det goda). Namnet är utbytt i hela filen, även i de två äldre ändringsloggarna ovan, som skrevs när tålamodet hette Nuda.
+
+- **Snart, ÄNDRAT block:** nytt namn. Stränga ögonbryn och otåligt trampande fot är strukna. Nytt: lugna ögonbryn, fötter som vilar, sitter stilla och nöjt.
+- **Snart, lägen:** "hänger över fickkanten" är struket (manuset: "sitter lugnt i förklädesfickan"). Nya lägen: *på disken* (kap 3), *på Stures byxben* (kap 6, 9), *mellan barnen på mjölsäckarna* (kap 8).
+- **Sture:** blocket är orört. Hans ögonbryn är fortfarande "stern" och hans läge "vanlig" har fortfarande en trampande fot. Det är nu *bara* han som har dem.
+- **Färgkartan:** orörd i sak. Stålgrått ludd tillhör Sture och Snart.
+
+`bildstil.md` är uppdaterad (provprompten för omslaget och raden under "Undvik"). Bokens `bildprompter.md` är uppdaterad. **`seriebibel-vaktare` behöver få veta** att blocket är ändrat.
 
 ## Så används bladen
 
@@ -64,7 +75,7 @@ Regel 2 i bibeln säger att en tappad sak liknar sin ägare lite. Då måste var
 |---|---|---|
 | Mjölvitt | Bullans mössa och humöret. Olgas hår (Ibbes felgissning i kap 3 bygger på det). | Därför är Huberts mustasch inte vit. |
 | Kanelbrunt | Bullans hårknut och snurran på humörets mage. | Därför har ingen annan brunt hår eller brun mustasch. |
-| Stålgrått ludd | Stures ögonbryn och polisonger, och Nuda. | Därför är ingen annan gråhårig, och hunden är svart. |
+| Stålgrått ludd | Stures ögonbryn och polisonger, och Snart. | Därför är ingen annan gråhårig, och hunden är svart. |
 
 **ÄNDRAT – undantag (från manus v3):** Olgas handväska är brun. Det är Ibbes andra felgissning i kap 3 ("Olga har en brun handväska"). Väskan är slät, matt och har ett spänne, ingen snurra, så att den inte liknar humöret på riktigt.
 
@@ -84,7 +95,7 @@ Majken, an 8-year-old girl, small and upright with very straight posture. Straw-
 - *Lilla stämpeln i handen:* `She holds a small round wooden rubber stamp in one hand.`
 - *På språng (kap 3–9):* `She carries a string net bag in one hand and a thick bundle of paper forms under her other arm.`
 
-- **Från manus v3:** förkläde (kap 1), förklädesficka där Nuda åker (kap 2, 3), lilla stämpeln i fickan (kap 3, 8, 9), nätkasse och en bunt blanketter under armen (kap 3).
+- **Från manus v3:** förkläde (kap 1), förklädesficka där Snart åker (kap 2, 3), lilla stämpeln i fickan (kap 3, 8, 9), nätkasse och en bunt blanketter under armen (kap 3).
 - **(förslag):** flätorna, luggen, hårfärgen, fräknarna, tröjan, knästrumporna på exakt samma höjd, pennan bakom örat.
 - **Pennan:** när hon skriver håller hon en penna i handen *och* har en bakom örat. Hon har alltid en i reserv.
 - **Uttryck:** nästan aldrig förvånad. Komiken ligger i att hon ser lugn ut när allt runt henne är omöjligt.
@@ -105,22 +116,30 @@ Ibbe, a 7-year-old boy, short and wiry, always leaning forward as if he is about
 - **(förslag):** allt annat – hår, hudfärg, tandglugg, gul jacka, strumporna, skosnörena. Vantens färger (rött och vitt) är också förslag; manus säger bara "randig".
 - **ÄNDRAT – löpande bildskämt (förslag):** förut stod att Ibbe *saknar* något litet i varje bild. Det krockar med det fasta blocket (verktyget ritar det blocket säger). Nu **tappar han något ur jackfickan** i varje kapitel där han syns i helfigur, och saken ligger kvar bakom honom i bilden. Sakerna dyker sedan upp till salu hos Fiffi. Listan finns i bokens `bildprompter.md`.
 
-## Nuda – ett väldigt kort tålamod
+## Snart – ett tålamod
 
-**Silhuetten:** en låg, platt luddtuss, bredare än hög, med två buskiga ögonbryn och en liten fot som trampar.
+**ÄNDRAT (v5, användarens beslut):** tålamodet heter **Snart** (förut Nuda; se ändringsloggen för version 5) och är **tålmodigt**, inte otåligt. Det som tappas är det goda; det är Sture som är otålig. Ur blocket är struket: "stern" om ögonbrynen och "one of them always tapping impatiently" om foten. Nytt i blocket: lugna ögonbryn, fötter som vilar, och att Snart sitter stilla och nöjt. Läget "hänger över fickkanten" är struket. Tre nya lägen. Blocket är fortfarande ett **förslag**.
+
+**Silhuetten:** en låg, platt luddtuss, bredare än hög, med två buskiga ögonbryn. Den sitter som en liten kudde och rör sig inte.
 
 ```
-Nuda, a tiny creature the size of a walnut: a squat, low tuft of steel-grey fluff, wider than it is tall, like a ball of lint. Two small black dot eyes under two bushy, stern little grey eyebrows, no visible mouth, no arms, and two tiny dark feet, one of them always tapping impatiently.
+Snart, a tiny creature the size of a walnut: a squat, low tuft of steel-grey fluff, wider than it is tall, like a ball of lint. Two small black dot eyes under two bushy little steel-grey eyebrows that are relaxed and gently curved, calm and never frowning, no visible mouth, no arms, and two tiny dark feet resting side by side. It sits perfectly still, settled and content like a small cushion, with the look of someone who has all the time in the world.
 ```
 
-**Lägen:**
-- *I fickan:* `Only Nuda's eyes and eyebrows show above the edge of the apron pocket.`
-- *Hänger över fickkanten (NYTT, v4, kap 2):* `Nuda hangs over the edge of the apron pocket, wide awake, with its whole face and both tiny feet outside the pocket, watching.`
+**Lägen** (läggs till efter blocket; **ett läge ska alltid vara med**, eftersom Snart alltid måste ha en plats):
+- *I fickan:* `Only Snart's eyes and eyebrows show above the edge of the apron pocket.`
+- *På disken (NYTT, v5, kap 3):* `Snart sits on the counter top, with its back to the room.`
+- *På Stures byxben (NYTT, v5, kap 6 och 9):* `Snart sits on the man's trouser leg, just above the shoe, settled there as comfortably as a bit of lint, looking up at him.`
+- *Mellan barnen på mjölsäckarna (NYTT, v5, kap 8):* `Snart sits between the two children, in the gap where their two flour sacks meet, facing the same way as they do.`
 
-- **Från manus v3:** litet, grått och luddigt; åker i Majkens förklädesficka; klättrar själv ur fickan och sätter sig på Stures byxben (kap 6, 9).
-- **Likheten med Sture (regel 2, förslag):** samma stålgrå ludd som Stures ögonbryn och polisonger, **samma stränga buskiga ögonbryn**, och samma otåliga fot. Det syns även i svartvitt.
-- **"Väldigt kort"** visas som *låg*: Nuda är bredare än hög.
-- **Passar manuset:** Sture borstar bort "ludd" från byxbenet (kap 6, 9). Nuda ska kunna förväxlas med ludd på håll.
+- **Från bibeln:** litet, grått, luddigt. Tålmodigt: sitter alldeles lugnt, har aldrig bråttom och kan vänta hur länge som helst. Bor i Majkens förklädesficka. Är Sture Stämpels tålamod.
+- **Från manus v5:** tittar upp ur fickan på mannen i hatten (kap 2), klättrar upp på disken och ser på bilden av honom (kap 3), sitter på Stures byxben och ser ut att trivas (kap 6, 9), sätter sig mellan barnen och bara sitter (kap 8), gungar med när Sture vickar på foten (kap 9).
+- **Likheten med Sture (regel 2, förslag):** samma stålgrå ludd som Stures ögonbryn och polisonger, och **samma buskiga ögonbryn**. Det syns även i svartvitt.
+- **Kontrasten är skämtet:** ögonbrynen är desamma, minen är motsatt. Hos Sture är de neddragna och stränga. Hos Snart vilar de lugnt. Sture trampar med foten; Snart har fötterna stilla. Det är Stures lugn som sitter där, och han ser ludd.
+- **Uttryck:** nöjt och stilla, aldrig sömnigt och aldrig uttråkat. Snart tittar på det som händer. Det har bara inte bråttom.
+- **Formen** är låg och bred, så att Snart ser ut att ha slagit sig ner för gott.
+- **Passar manuset:** Sture borstar bort "ludd" från byxbenet (kap 6). Snart ska kunna förväxlas med ludd på håll.
+- **Rörelse:** Snart rör sig aldrig av sig självt i bild. Det enda undantaget är kap 9, där det gungar med i *Stures* fot.
 - **(förslag):** storlek (valnöt), fötterna, att munnen inte syns.
 
 ## Hubert Hittepå
@@ -132,7 +151,7 @@ Hubert Hittepå, a kind, proud man of about 65, tall and thin, stooping forward 
 ```
 
 - **Från manus v3:** mustaschen ("Mustaschen kom först och Hubert en stund senare", kap 2). Den är så stor att humöret kan sitta i den.
-- **(förslag):** allt annat. Mustaschen är **svart** med flit, se färgkartan: vit skulle peka mot humöret, brun mot Bullan, grå mot Nuda.
+- **(förslag):** allt annat. Mustaschen är **svart** med flit, se färgkartan: vit skulle peka mot humöret, brun mot Bullan, grå mot Snart.
 - **Bildskämt (förslag):** glasögonen sitter alltid i pannan. Han letar efter dem i bakgrunden på minst en bild per bok.
 
 ## Sture Stämpel
@@ -151,7 +170,7 @@ Sture Stämpel, a strict town inspector of about 55, short and square: a wide, b
 - *Glad med humöret (kap 6–7) (ÄNDRAT, "arms flung wide" struket):* `He beams with a huge, silly, delighted smile that does not suit his face at all, and his hat is tilted.`
 
 - **Från manus v3:** kontrollant, otålig, hatt och väska ("Runt hörnet kom en hatt, en väska och en man", kap 6), kavaj med krage (kap 7), byxben med "ludd". Ur kavajen faller en linjal och sju pennor (kap 7).
-- **Från manus v4:** på kontorets vägg hänger en bild i guldram av Sture "med Stora Stämpeln i famnen"; Nuda tittar på "mannen i hatten" (kap 2). I den bilden används hela blocket ovan plus rekvisitablocket för Stora Stämpeln, så att mannen i ramen och mannen i kap 6 är samma man.
+- **Från manus v4 och v5:** på kontorets vägg hänger en bild i guldram av Sture "med Stora Stämpeln i famnen"; Snart tittar på "mannen i hatten" (kap 2, 3). I den bilden används hela blocket ovan plus rekvisitablocket för Stora Stämpeln, så att mannen i ramen och mannen i kap 6 är samma man.
 - **(förslag):** stämpelformen, plommonstopet, ögonbryn och polisonger, fickuret, den mörkröda slipsen, väskans utseende.
 - **Viktigt:** Sture har **ingen mustasch**, så att han inte blandas ihop med Hubert.
 - **Storlek:** kort – inte mycket längre än Majken. Då går det att tro på att Knut skakar honom som en dörrmatta.
@@ -334,6 +353,6 @@ När en figur bara skymtar används kortblocket i stället för det fasta blocke
 
 ## Frågor till användaren
 
-Se rapporten från `bildprompt-regissor`. Kort: Ibbes och Majkens utseende, Fiffis utseende (åldern kommer nu ur manus v4), Huberts svarta mustasch, Sture som stämpelform utan mustasch, Nudas ögonbryn, hur Olgas tappade haka ser ut, Bullans knut vid örat och mössa som sjunker ihop, hundens utseende.
+Se rapporten från `bildprompt-regissor`. Kort: Ibbes och Majkens utseende, Fiffis utseende (åldern kommer nu ur manus v4), Huberts svarta mustasch, Sture som stämpelform utan mustasch, Snarts lugna ögonbryn mot Stures stränga, hur Olgas tappade haka ser ut, Bullans knut vid örat och mössa som sjunker ihop, hundens utseende.
 
 Om något block ändras ska `seriebibel-vaktare` få veta det.

@@ -3,22 +3,45 @@
 > # PRELIMINÄR – bygger på stilförslag A och ej godkända figurblad
 >
 > - **Stilen är inte vald.** Prompterna använder stilförslag A (tusch och en dekorfärg, kanelorange) ur `serie/bildstil.md`. Det är bildregissörens rekommendation, inte användarens beslut.
-> - **Figurbladen är inte godkända.** Blocken är kopierade ur `serie/figurblad.md` så som de ser ut efter avstämningen mot manus version 4.
+> - **Figurbladen är inte godkända.** Blocken är kopierade ur `serie/figurblad.md` så som de ser ut efter avstämningen mot manus version 5.
 > - **Ingen bild är genererad.** Prompterna är otestade.
 > - **Bildvalen är förslag.** Vilka bilder som ska finnas, och var, bestämmer användaren. Varje bild som inte har en `[BILD: …]`-markering i manuset är märkt **NY**.
 > - Manus och seriebibel är inte rörda.
+
+## Ändringslogg: avstämning mot manus version 5
+
+Användaren har beslutat att tålamodet byter namn från **Nuda** till **Snart** och är **tålmodigt**, inte otåligt. Det är Sture som är otålig. Allt nedan är fortfarande förslag.
+
+**Block som ändrats (överallt, med sök-och-ersätt):**
+- **Snart:** nytt block ur `serie/figurblad.md`, 10 förekomster (O, K2-2, K2-3, K3-2, K3-3, K6-2, K8-1, K9-2, K9-3, K9-5). Förekomsten i K3-2 är ny. Läget "hänger över fickkanten" är struket; K2-3 har nu läget "i fickan". Nya lägen: "på disken", "på Stures byxben", "mellan barnen på mjölsäckarna".
+- **Namnet** är utbytt i hela filen, även i ändringsloggen för version 4 nedan, som skrevs när tålamodet hette Nuda.
+
+| Bild | Vad som hänt | Varför |
+|---|---|---|
+| K2-2 | **Ändrad:** Snart ser lugnt upp på mannen i ramen. Samma buskiga ögonbryn, motsatt min: stränga i ramen, lugna i fickan | Kap 2, och det nya blocket |
+| K2-3 | **Ändrad:** Snart sitter lugnt i fickan och tittar på. Markeringen stämmer nu med texten, så "ändrat motiv" är struket | Kap 2, ny markering |
+| K3-2 | **Ändrad:** Snart sitter på disken med ryggen mot lappregnet och ser på bilden av Sture. En lapp har landat på det som en liten hatt | Kap 3: "Snart hade klättrat upp på disken och satt och såg på mannen i hatten." |
+| K6-2 | **Ändrad:** Snart sitter alldeles lugnt på det ena byxbenet medan Sture trampar med den andra foten | Kap 6 |
+| Kapitel 8 | Rubriken är "Snart" (förut "Nu?") | Kap 8 |
+| K8-1 | **Ändrad och flyttad:** nu efter "Ibbe försökte sitta likadant." Snart sitter mellan barnen och visar hur man väntar. Ibbe härmar. Ny bildvinkel, så att de tre syns på rad | Kap 8 |
+| K8-3 | Bara bildtexten: markeringen säger nu själv "i förgrunden, oskarp, Bullans axel". Förslaget och markeringen är samma sak | Kap 8, markeringen |
+| K8-4 | Bara textstället: nu efter "Det ordet hade ingen hört förut." Se "Att besluta" om Snarts "Nu." | Kap 8, markeringen |
+| K9-3 | **Ny prompt och nytt namn:** "Snart gungar med" (förut "Tre sekunder av fyra"). Sture har börjat vicka på foten. Snart sitter på den foten och gungar med, alldeles lugnt | Kap 9 |
+| O, K3-3, K9-2, K9-5 | Bara Snarts block | – |
+
+**Löpande bildskämt 7** är omskrivet: samma ögonbryn, motsatt min.
 
 ## Ändringslogg: avstämning mot manus version 4
 
 Kapitel 1, 3 och 5 är oförändrade i manuset. Allt nedan är fortfarande förslag.
 
-**Obs, ny numrering i kapitel 2.** K2-2 är nu en ny bild (Sture i guldram). Vägningsbilden, som förut hette K2-2, heter nu **K2-3**. Den gamla K2-3 (vinjetten "Nuda i fickan") är struken.
+**Obs, ny numrering i kapitel 2.** K2-2 är nu en ny bild (Sture i guldram). Vägningsbilden, som förut hette K2-2, heter nu **K2-3**. Den gamla K2-3 (vinjetten "Snart i fickan") är struken.
 
 | Bild | Vad som hänt | Varför |
 |---|---|---|
-| K2-2 | **Ny prompt:** Sture i guldram, Majken med lilla stämpeln, Nuda i fickan | Ny markering i kap 2 |
-| K2-3 (förut K2-2) | **Ändrad:** Nuda är vaken och hänger över fickkanten. Majken står vid diskens kortände så att fickan syns. Humöret sitter kvar i mustaschen, som texten säger | Markeringen har fått Nuda |
-| Gamla K2-3 | **Struken:** vinjetten "Nuda i fickan" | Den nya K2-2 visar samma sak på samma ställe, och gör dessutom jämförelsen med Sture |
+| K2-2 | **Ny prompt:** Sture i guldram, Majken med lilla stämpeln, Snart i fickan | Ny markering i kap 2 |
+| K2-3 (förut K2-2) | **Ändrad:** Snart är vaken och hänger över fickkanten. Majken står vid diskens kortände så att fickan syns. Humöret sitter kvar i mustaschen, som texten säger | Markeringen har fått Snart |
+| Gamla K2-3 | **Struken:** vinjetten "Snart i fickan" | Den nya K2-2 visar samma sak på samma ställe, och gör dessutom jämförelsen med Sture |
 | K6-1 | **Ändrad:** Fiffis pennor. Pojken och lillasystern går därifrån i bakgrunden. Kiosken har fått sin gamla skylt | Kap 6 och kap 4 |
 | K6-2 | Bara bildtexten: Sture syns nu första gången *på bild* i K2-2, och i egen person här | Kap 2 |
 | K6-3, K6-4 | Bara Fiffis block (K6-3) och kioskens miljöblock | Kap 6 och kap 4 |
@@ -26,13 +49,13 @@ Kapitel 1, 3 och 5 är oförändrade i manuset. Allt nedan är fortfarande förs
 | K9-2 | Bara Fiffis block | Kap 6 |
 | K9-3 | **Ändrad:** Sture har skrivit under Blankett 12 och står och väntar på sitt skratt. Förut läste han | Kap 9 |
 | K9-4 | **Ändrad:** i bakgrunden ligger den runda bullen på Knuts skyffel, med Fiffis prislapp | Kap 9 |
-| O, K1-1, K1-2, K3-1, K3-2 | Bara kontorets miljöblock: bilden på väggen visar Sture med stämpeln i famnen, och Nudas blankett är borta | Kap 2 |
+| O, K1-1, K1-2, K3-1, K3-2 | Bara kontorets miljöblock: bilden på väggen visar Sture med stämpeln i famnen, och Snarts blankett är borta | Kap 2 |
 
 **Block som ändrats (överallt, med sök-och-ersätt):**
 - **Fiffi Fynd:** en penna bakom varje öra, och 8 år i stället för 9 (manuset: "lika gammal som Majken"). Se `serie/figurblad.md`.
 - **Hittegodskontoret:** meningen om väggen.
 - **Fiffis kiosk:** en gammal stor skylt på taket (UPPHITTAT ÄR MITT läggs på i efterhand), utöver den nymålade över luckan.
-- **Nytt läge för Nuda:** "hänger över fickkanten" (K2-3).
+- **Nytt läge för Snart:** "hänger över fickkanten" (K2-3).
 
 **Rörde inte:** K2-1, kapitel 4, K6-5, K7-2, K7-3, kapitel 8, K9-1, K9-5 och BV. Deras markeringar och textställen stämmer med version 4.
 
@@ -101,7 +124,7 @@ Poängen kommer hos Fiffi: i K6-1 ligger de fem första sakerna till salu på ki
 
 **6. Brevinkastet och brevlådan.** Bageridörrens brevinkast är en bred, liggande rektangel (K7-3). Ibbes mun med bullen på tvären har exakt samma form (K8-3). Humöret tog sig in genom det ena och kom hem tack vare den andra.
 
-**7. Nuda och Sture har samma ögonbryn och samma otåliga fot.** Syns första gången i K2-2, där Nuda tittar upp ur fickan på mannen i guldramen: samma ögonbryn i ramen och i fickan. Sedan sida vid sida i K6-2. I K9-3 står bådas fötter stilla, och Nudas ögonbryn är hoppfulla i stället för stränga. Det är enda gången i boken.
+**7. Snart och Sture har samma ögonbryn, men motsatt min (ÄNDRAT efter version 5).** Samma buskiga, stålgrå ögonbryn: stränga och neddragna hos Sture, lugna hos Snart. Syns första gången i K2-2, där Snart tittar upp ur fickan på mannen i guldramen. I K3-2 sitter Snart på disken och ser på samma bild, mitt i lappregnet. Sedan sida vid sida i K6-2: Sture trampar med ena foten, Snart sitter blickstilla på det andra byxbenet. I K9-3 har Snart hamnat på den fot som vickar, och gungar med utan att ändra en min. Snart rör sig aldrig av sig självt i någon bild. Det är alltid Sture som rör sig.
 
 **8. Knuts skägg och kvast har samma form** när de syns i samma bild (K1-2, K7-2, K9-1).
 
@@ -131,7 +154,7 @@ Efter miljöblocket står ibland en rad som börjar `In this picture:` med det s
 
 ## Bildlista
 
-34 prompter: omslag, 32 bilder i inlagan och en valfri baksidesvinjett. Av de 32 följer 19 manusets markeringar, en per markering och i manusets ordning (tre av dem med ett föreslaget ändrat motiv). 13 är nya.
+34 prompter: omslag, 32 bilder i inlagan och en valfri baksidesvinjett. Av de 32 följer 19 manusets markeringar, en per markering och i manusets ordning (en av dem, K4-3, med ett föreslaget ändrat motiv; K2-3 och K8-3 stämmer med markeringarna sedan version 5). 13 är nya.
 
 Per kapitel: kap 1–5 har tre bilder var, kap 6 har fem, kap 7 har tre, kap 8 har fyra (varav en är tre små marginalvinjetter) och kap 9 har fem.
 
@@ -143,7 +166,7 @@ Per kapitel: kap 1–5 har tre bilder var, kap 6 har fem, kap 7 har tre, kap 8 h
 | K1-3 | 1 | Humöret tittar upp och fnissar | NY | Vinjett |
 | K2-1 | 2 | Blankett 7B | manus | Halvsida |
 | K2-2 | 2 | Sture i guldram | manus | Halvsida |
-| K2-3 | 2 | Humöret i Huberts mustasch | manus, ändrat motiv | Halvsida |
+| K2-3 | 2 | Humöret i Huberts mustasch | manus | Halvsida |
 | K3-1 | 3 | Hubert luktar med hela mustaschen | NY | Halvsida |
 | K3-2 | 3 | Hubert och tröskeln | manus | Helsida |
 | K3-3 | 3 | Ibbe åt vänster, kassen åt höger | manus | Halvsida |
@@ -161,18 +184,18 @@ Per kapitel: kap 1–5 har tre bilder var, kap 6 har fem, kap 7 har tre, kap 8 h
 | K7-1 | 7 | En halv sekund utan leende | NY | Halvsida |
 | K7-2 | 7 | Knut skakar Sture | manus | Helsida |
 | K7-3 | 7 | Brevinkastet | manus | Halvsida |
-| K8-1 | 8 | Väntan | NY | Halvsida |
+| K8-1 | 8 | Väntan: tre på rad | NY | Halvsida |
 | K8-2 | 8 | Hylla för hylla (tre små) | NY | Vinjetter |
-| K8-3 | 8 | Brevlådan | manus, ändrat motiv | Helsida |
+| K8-3 | 8 | Brevlådan | manus | Helsida |
 | K8-4 | 8 | Händerna och den runda bullen | manus | Halvsida |
 | K9-1 | 9 | Bullen som rullar | manus | Helsida |
 | K9-2 | 9 | Olga klappar händerna | manus | Halvsida |
-| K9-3 | 9 | Tre sekunder av fyra | NY | Halvsida |
+| K9-3 | 9 | Snart gungar med | NY | Halvsida |
 | K9-4 | 9 | Oftast glad | NY | Halvsida |
 | K9-5 | 9 | Hela högen | manus | Helsida |
 | BV | Baksida | Vantberget, nummer 213 | NY, valfri | Vinjett |
 
-**Bilder som valdes bort** (finns som idé om något kapitel känns tomt): lappen på Ibbes vante med tre rader (kap 1), mustaschen som kommer in före Hubert (kap 2), vinjetten med bara Nuda i fickan och en trampande fot (kap 2, struken efter version 4), hunden som går sist i dansen (kap 6, sista raden), bullen som går "dunk, dunk, dunk" och stannar (kap 4), handen som stängs om humöret (kap 5), baksidan av blanketten med 39 streck (kap 7), Majkens fyrkanter i mjölet (kap 8). Blanketten med 39 streck bör i så fall ritas för hand: bildverktyg kan inte räkna.
+**Bilder som valdes bort** (finns som idé om något kapitel känns tomt): lappen på Ibbes vante med tre rader (kap 1), mustaschen som kommer in före Hubert (kap 2), vinjetten med bara tålamodet i fickan (kap 2, struken efter version 4), hunden som går sist i dansen (kap 6, sista raden), bullen som går "dunk, dunk, dunk" och stannar (kap 4), handen som stängs om humöret (kap 5), baksidan av blanketten med 39 streck (kap 7), Majkens fyrkanter i mjölet (kap 8). Blanketten med 39 streck bör i så fall ritas för hand: bildverktyg kan inte räkna.
 
 ## Konsekvens när bilderna görs
 
@@ -205,8 +228,8 @@ He wears one red-and-white striped knitted mitten on his right hand; his left ha
 The Good Mood, a small bouncy creature no bigger than a child's fist: a soft round blob, flour-white like a ball of risen dough, with one cinnamon-brown spiral swirl on its belly like the swirl of a cinnamon bun. Two small black dot eyes and a small simple mouth, no arms, no legs, no hair. It squashes and stretches like dough and leaves little puffs of flour behind it when it moves.
 It is in mid-air, stretched tall from the bounce, with a wide, happy, open-mouthed smile.
 
-Nuda, a tiny creature the size of a walnut: a squat, low tuft of steel-grey fluff, wider than it is tall, like a ball of lint. Two small black dot eyes under two bushy, stern little grey eyebrows, no visible mouth, no arms, and two tiny dark feet, one of them always tapping impatiently.
-Only Nuda's eyes and eyebrows show above the edge of the apron pocket.
+Snart, a tiny creature the size of a walnut: a squat, low tuft of steel-grey fluff, wider than it is tall, like a ball of lint. Two small black dot eyes under two bushy little steel-grey eyebrows that are relaxed and gently curved, calm and never frowning, no visible mouth, no arms, and two tiny dark feet resting side by side. It sits perfectly still, settled and content like a small cushion, with the look of someone who has all the time in the world.
+Only Snart's eyes and eyebrows show above the edge of the apron pocket.
 
 Setting: a cosy, crowded small-town lost property office. A long wooden counter with an ink pad, an old weighing scale and a pile of forms on it. Behind the counter, tall wooden shelves filled with found objects, each with a blank paper tag on a string. The lowest shelf holds a tall heap of mittens of every pattern. On a higher shelf stands a single glass jar full of small folded paper notes. On the wall hangs a gold-framed picture of a short, square man in a bowler hat, holding a huge rubber stamp with a gold handle in his arms. One lamp hangs from the ceiling above the counter.
 In this picture: on the counter lies one single bun that is perfectly square, with four sharp corners and no swirl. A dotted trail of small round white flour marks leads from the door across the floor and up onto the counter.
@@ -222,11 +245,11 @@ Children's chapter book cover illustration with a hand-drawn look. Loose, lively
 - Text på blanketten, lapparna eller burken.
 - Bullan, eller någon annan vuxen, i bilden. Omslaget ska inte avslöja ägaren.
 - Fler än en fyrkantig bulle (en är en gåta, tio är en förklaring).
-- Humöret med armar eller ben. Nuda större än en valnöt.
+- Humöret med armar eller ben. Snart större än en valnöt.
 - Ibbe med två vantar (på omslaget har han en: det är så man känner igen honom). Flätor på Ibbe eller lockar på Majken.
 - Barn som ser ut som tonåringar.
 
-**Att besluta:** ska Nuda vara med på omslaget? Fyra figurblock i en prompt ökar risken för fel. Alternativet är att lägga in Nuda i efterhand.
+**Att besluta:** ska Snart vara med på omslaget? Fyra figurblock i en prompt ökar risken för fel. Alternativet är att lägga in Snart i efterhand.
 
 ---
 
@@ -267,7 +290,7 @@ Children's chapter book illustration with a hand-drawn look. Loose, lively black
 - Närbild på Olgas ansikte. Hon ska ses i helfigur.
 - Två hakor (en i ansiktet och en på golvet).
 - Majken förvånad eller rädd.
-- Text på lådan eller blanketten. Nuda i fickan: Nuda presenteras först i kap 2.
+- Text på lådan eller blanketten. Snart i fickan: Snart presenteras först i kap 2.
 
 **Att besluta:** det här är bokens första bild, och den avgör om hakan blir rolig eller obehaglig. Titta på den först av alla. Om verktyget inte klarar ansiktet utan haka: visa Olga snett bakifrån, med hakan på golvet framför henne.
 
@@ -376,22 +399,22 @@ Children's chapter book illustration with a hand-drawn look. Loose, lively black
 ## K2-2 · Sture i guldram
 
 - **Var:** kapitel 2, efter "– Utom Sture, sa Majken."
-- **Markering:** manusets andra i kapitlet. **NY PROMPT efter version 4.**
+- **Markering:** manusets andra i kapitlet. **NY PROMPT efter version 4, ÄNDRAD efter version 5.**
 - **Format:** halvsida, stående.
-- **Vad bilden gör:** visar det texten bara antyder. Två tittar upp på samma bild och ser olika saker: Majken ser stämpeln, Nuda ser mannen. Och läsaren ser något ingen säger: mannen i ramen och det lilla grå i fickan har exakt samma buskiga, stränga ögonbryn. Ibbe säger "Det är hans". Bilden visar hur man vet det. Det är också första gången läsaren ser Sture, fyra kapitel innan han kommer runt hörnet.
+- **Vad bilden gör:** visar det texten bara antyder. Två tittar upp på samma bild och ser olika saker: Majken ser stämpeln, Snart ser mannen. Och läsaren ser något ingen säger: mannen i ramen och det lilla grå i fickan har samma buskiga, stålgrå ögonbryn. Men hos mannen är de stränga, och hos Snart är de lugna. Ibbe säger "Det är hans". Bilden visar hur man vet det, och vad det är mannen saknar. Det är också första gången läsaren ser Sture, fyra kapitel innan han kommer runt hörnet.
 - **Dekorfärg:** ingen. Guldramen är grå, så att orange fortsätter att betyda kanel.
 - **Text som läggs på:** ingen.
 
 **Prompt**
 ```
-Inside a small-town lost property office, by the wall behind the counter. High on the wall hangs a picture in a wide, ornate gold frame. The picture shows a short, square, very strict man in a bowler hat, standing as straight as a ruler and cradling a huge rubber stamp in both arms, the way one holds a newborn baby. Below the picture stands a girl, small beside the big frame, holding a small rubber stamp in one hand and looking up at the big stamp in the picture. A tiny grey fluff creature peeks up out of her apron pocket and looks up at the picture too, but at the man's face, not at the stamp. The tiny creature and the man in the picture have exactly the same bushy, stern eyebrows. On the wallpaper just beside the frame there is one small round white flour mark. Exactly one person in the room and one tiny creature; the man exists only inside the framed picture.
+Inside a small-town lost property office, by the wall behind the counter. High on the wall hangs a picture in a wide, ornate gold frame. The picture shows a short, square, very strict man in a bowler hat, standing as straight as a ruler and cradling a huge rubber stamp in both arms, the way one holds a newborn baby. Below the picture stands a girl, small beside the big frame, holding a small rubber stamp in one hand and looking up at the big stamp in the picture. A tiny grey fluff creature sits calmly in her apron pocket and looks up at the picture too, but at the man's face, not at the stamp. The tiny creature and the man in the picture have exactly the same bushy steel-grey eyebrows, the same shape and the same fluff, but with opposite moods: the man's are pulled down, stern and impatient, and the tiny creature's are relaxed and calm. On the wallpaper just beside the frame there is one small round white flour mark. Exactly one person in the room and one tiny creature; the man exists only inside the framed picture.
 
 Majken, an 8-year-old girl, small and upright with very straight posture. Straw-blond hair in two short, stiff braids that stick straight out sideways from her head, level like a ruler, and a fringe cut perfectly straight. Round serious face, small snub nose, light skin with a few freckles, calm steady eyes. She wears a dark green knitted sweater with a neat white collar, a grey-blue office apron that is much too big for her and reaches her ankles, with one large front pocket, knee socks pulled up to exactly the same height, and sturdy brown shoes. A sharpened pencil is tucked behind her right ear.
 She holds a small round wooden rubber stamp in one hand.
 
-Nuda, a tiny creature the size of a walnut: a squat, low tuft of steel-grey fluff, wider than it is tall, like a ball of lint. Two small black dot eyes under two bushy, stern little grey eyebrows, no visible mouth, no arms, and two tiny dark feet, one of them always tapping impatiently.
-Only Nuda's eyes and eyebrows show above the edge of the apron pocket.
-Nuda is looking up at the face of the man in the framed picture.
+Snart, a tiny creature the size of a walnut: a squat, low tuft of steel-grey fluff, wider than it is tall, like a ball of lint. Two small black dot eyes under two bushy little steel-grey eyebrows that are relaxed and gently curved, calm and never frowning, no visible mouth, no arms, and two tiny dark feet resting side by side. It sits perfectly still, settled and content like a small cushion, with the look of someone who has all the time in the world.
+Only Snart's eyes and eyebrows show above the edge of the apron pocket.
+Snart is looking up at the face of the man in the framed picture.
 
 The man in the framed picture is Sture Stämpel, a strict town inspector of about 55, short and square: a wide, box-shaped body, almost no neck, and a round black bowler hat, so that his whole outline looks like a rubber stamp with a round handle. Bushy, stern steel-grey eyebrows and fluffy steel-grey sideburns, no moustache, no beard, a small tight mouth. He wears a charcoal three-piece suit buttoned all the way up, a narrow dark red tie, a pocket watch on a chain, and polished black shoes.
 
@@ -402,7 +425,7 @@ In this picture: the gold-framed picture is the one described above, and it is t
 
 Composition: portrait format, seen from the side and a little from below, at the girl's height. The gold frame fills the upper half of the picture. The girl stands in the lower half, in three-quarter view, so that her lifted face, the small stamp in her hand and her apron pocket can all be seen. The small stamp in her hand and the huge stamp in the picture sit on the same vertical line, one far above the other. For this picture, keep the rest of the room calm: only the edge of the counter and a little of the shelves.
 
-Expressions: the man in the picture is stiff, solemn and proud, without the smallest smile. The girl looks up with quiet longing and her mouth a little open; it is the only time she is not businesslike. The tiny creature's eyebrows are as stern as the man's, but it leans towards him.
+Expressions: the man in the picture is stiff, solemn and proud, without the smallest smile. The girl looks up with quiet longing and her mouth a little open; it is the only time she is not businesslike. The tiny creature is completely calm and content, in no hurry at all: it looks at the man the way one looks at somebody one is happy to wait for, however long it takes.
 
 Spot colour: no cinnamon orange anywhere in this picture; black line, white paper and grey wash only. The gold frame and the gold handle are shown in light grey.
 
@@ -414,7 +437,8 @@ Children's chapter book illustration with a hand-drawn look. Loose, lively black
 - En leende Sture. Mustasch eller skägg på honom.
 - Två stora stämplar, eller en stor stämpel i Majkens hand. Hennes är liten och får plats i en ficka.
 - En namnskylt eller text på ramen.
-- Nuda större än en valnöt, eller gullig. Nuda som tittar på stämpeln.
+- Snart större än en valnöt, eller gullig. Snart som tittar på stämpeln.
+- Snart med stränga eller rynkade ögonbryn (verktyget smittar gärna Stures min), eller Sture med lugna. Snart som sträcker sig, hänger ut ur fickan eller ser ivrig ut: det sitter lugnt.
 - Humöret, Ibbe eller Hubert i bilden. Bilden ska vara en stilla paus mitt i studsandet.
 - Ett stort fotografiskt porträtt i en annan stil än resten. Bilden i ramen är ritad med samma linje som allt annat.
 
@@ -425,16 +449,16 @@ Children's chapter book illustration with a hand-drawn look. Loose, lively black
 ## K2-3 · Humöret i Huberts mustasch
 
 - **Var:** kapitel 2, efter "Ingen frågade vad han menade. Hubert sa så mycket."
-- **Markering:** manusets tredje i kapitlet, **med föreslaget ändrat motiv**. (Hette K2-2 före version 4.)
+- **Markering:** manusets tredje i kapitlet. (Hette K2-2 före version 4.) **ÄNDRAD efter version 5.**
 - **Format:** halvsida, liggande.
-- **Om markeringen:** den säger "Humöret mitt i luften ovanför vågen. Majken med pennan lyft. Hubert skelar ner mot sin egen mustasch, som har en liten grop i sig. Nuda hänger över kanten på förklädesfickan och tittar på." Men texten har just sagt "Boing. Huberts mustasch. Där blev det sittande. Det ville inte ner." Markeringen säger alltså fortfarande emot texten. Förslag, som förut: visa humöret sittande i mustaschen, som i en hängmatta. Då stämmer bilden med texten, och gropen blir större och roligare.
-- **Vad bilden gör:** visar det texten håller tyst om. Hubert säger "Åh, jäst!" och ingen frågar vad han menar. Bilden visar varför: han har fått en bagares glada min och luktar lyckligt i luften. Det är första gången regel 6 syns, och barnet kan minnas det när Olga börjar klappa bullar. Majken ser bara den tomma vågen. Nuda, som inte kan vänta, är den enda som tittar på rätt ställe.
+- **Om markeringen:** i version 5 säger den "Humöret sitter i Huberts mustasch, som sjunker ner i en liten grop. Hubert skelar ner mot det. Vågen står tom. Majken med pennan lyft. Snart sitter lugnt i förklädesfickan och tittar på." Det är samma motiv som prompten redan hade, och det stämmer med texten ("Där blev det sittande. Det ville inte ner."). Markeringen säger alltså inte längre emot texten.
+- **Vad bilden gör:** visar det texten håller tyst om. Hubert säger "Åh, jäst!" och ingen frågar vad han menar. Bilden visar varför: han har fått en bagares glada min och luktar lyckligt i luften. Det är första gången regel 6 syns, och barnet kan minnas det när Olga börjar klappa bullar. Majken ser bara den tomma vågen. Snart, som har all tid i världen, är den enda som lugnt tittar på rätt ställe.
 - **Dekorfärg:** snurran på humörets mage.
 - **Text som läggs på:** ingen.
 
 **Prompt**
 ```
-Inside a small-town lost property office. A small white creature has just landed in the middle of a tall man's enormous moustache and sits there as if in a hammock; the moustache sags in a soft, deep dent under its weight. The man goes cross-eyed looking down at it and sniffs the air blissfully with wide nostrils, as if he smells fresh bread. On the counter beside him stands an old weighing scale whose empty pan is still swinging. At the end of the counter stands a girl, seen in full figure, who holds a pencil lifted over a paper form and stares at the empty scale. A tiny grey fluff creature hangs over the edge of her apron pocket, wide awake, and looks up at the white creature in the moustache. From the lower corner of the picture, one small hand in a striped knitted mitten is reaching up towards the moustache. Exactly two people, one reaching hand and two small creatures; no other people.
+Inside a small-town lost property office. A small white creature has just landed in the middle of a tall man's enormous moustache and sits there as if in a hammock; the moustache sags in a soft, deep dent under its weight. The man goes cross-eyed looking down at it and sniffs the air blissfully with wide nostrils, as if he smells fresh bread. On the counter beside him stands an old weighing scale whose empty pan is still swinging. At the end of the counter stands a girl, seen in full figure, who holds a pencil lifted over a paper form and stares at the empty scale. A tiny grey fluff creature sits calmly in her apron pocket and looks up at the white creature in the moustache. From the lower corner of the picture, one small hand in a striped knitted mitten is reaching up towards the moustache. Exactly two people, one reaching hand and two small creatures; no other people.
 
 Hubert Hittepå, a kind, proud man of about 65, tall and thin, stooping forward so that his body curves like a question mark. Bald, egg-shaped head. A huge, glossy black handlebar moustache, wider than his face, with the tips curled upward. Small friendly eyes, and round reading glasses pushed up on his forehead and forgotten there. He wears a long moss-green cardigan with elbow patches and sagging pockets, a crooked bow tie, baggy trousers, and checked felt slippers.
 
@@ -443,15 +467,15 @@ It sits snugly, with a wide, happy smile.
 
 Majken, an 8-year-old girl, small and upright with very straight posture. Straw-blond hair in two short, stiff braids that stick straight out sideways from her head, level like a ruler, and a fringe cut perfectly straight. Round serious face, small snub nose, light skin with a few freckles, calm steady eyes. She wears a dark green knitted sweater with a neat white collar, a grey-blue office apron that is much too big for her and reaches her ankles, with one large front pocket, knee socks pulled up to exactly the same height, and sturdy brown shoes. A sharpened pencil is tucked behind her right ear.
 
-Nuda, a tiny creature the size of a walnut: a squat, low tuft of steel-grey fluff, wider than it is tall, like a ball of lint. Two small black dot eyes under two bushy, stern little grey eyebrows, no visible mouth, no arms, and two tiny dark feet, one of them always tapping impatiently.
-Nuda hangs over the edge of the apron pocket, wide awake, with its whole face and both tiny feet outside the pocket, watching.
+Snart, a tiny creature the size of a walnut: a squat, low tuft of steel-grey fluff, wider than it is tall, like a ball of lint. Two small black dot eyes under two bushy little steel-grey eyebrows that are relaxed and gently curved, calm and never frowning, no visible mouth, no arms, and two tiny dark feet resting side by side. It sits perfectly still, settled and content like a small cushion, with the look of someone who has all the time in the world.
+Only Snart's eyes and eyebrows show above the edge of the apron pocket.
 
 Setting: a cosy, crowded small-town lost property office. A long wooden counter with an ink pad, an old weighing scale and a pile of forms on it. Behind the counter, tall wooden shelves filled with found objects, each with a blank paper tag on a string. The lowest shelf holds a tall heap of mittens of every pattern. On a higher shelf stands a single glass jar full of small folded paper notes. On the wall hangs a gold-framed picture of a short, square man in a bowler hat, holding a huge rubber stamp with a gold handle in his arms. One lamp hangs from the ceiling above the counter.
 In this picture: the ceiling lamp is still swinging, with a small round white flour mark on its shade.
 
 Composition: landscape format, at the girl's eye level. The man's head and moustache fill the upper left; the scale stands in the middle of the counter; the girl stands on the right, at the short end of the counter and not behind it, so that her apron pocket is in full view. The creature in the moustache is the centre of the picture, and the tiny creature in the pocket looks diagonally up at it.
 
-Expressions: the man is blissful and a little silly, cross-eyed, smiling under the moustache. The girl is patient and slightly put out: the scale is empty and there is no box for that. The tiny creature in the pocket is stern and impatient, and the only one looking at the right place.
+Expressions: the man is blissful and a little silly, cross-eyed, smiling under the moustache. The girl is patient and slightly put out: the scale is empty and there is no box for that. The tiny creature in the pocket is perfectly calm and unhurried, and the only one looking at the right place.
 
 Spot colour: cinnamon orange only on the spiral swirl on the creature's belly.
 
@@ -464,11 +488,10 @@ Children's chapter book illustration with a hand-drawn look. Loose, lively black
 - Humöret större än en knuten näve.
 - En hel Ibbe i bilden: bara handen i vanten.
 - Humöret i luften, eller på vågen. Det sitter i mustaschen.
-- Majken bakom disken (då syns inte fickan). Nuda gömd, sovande eller större än en valnöt.
+- Majken bakom disken (då syns inte fickan). Snart gömt, sovande eller större än en valnöt.
+- Snart som hänger ut ur fickan, sträcker på sig eller ser otåligt ut. Det sitter lugnt och tittar.
 
-**Svår bild:** fyra figurblock. Gör Hubert, humöret och Majken först. Nuda i fickan kan läggas in efteråt.
-
-**Att besluta:** (1) mitt förslag, humöret sittande i mustaschen, eller (2) som markeringen, humöret i luften ovanför vågen och en liten grop kvar i mustaschen. Jag rekommenderar 1. Väljs 2 bör manusförfattaren flytta markeringen till efter "Boing. Lampan.", annars visar bilden något som texten redan har lämnat.
+**Svår bild:** fyra figurblock. Gör Hubert, humöret och Majken först. Snart i fickan kan läggas in efteråt.
 
 ---
 
@@ -516,27 +539,31 @@ Children's chapter book illustration with a hand-drawn look. Loose, lively black
 ## K3-2 · Hubert och tröskeln
 
 - **Var:** kapitel 3, efter det ensamma "Plopp." (efter "Men den hade han inte hunnit till.")
-- **Markering:** manusets första i kapitlet.
+- **Markering:** manusets första i kapitlet. **ÄNDRAD efter version 5** (Snart på disken).
 - **Format:** helsida, stående.
-- **Vad bilden gör:** visar ögonblicket precis före. Hubert är i luften men har inte märkt det: han har fortfarande pekfingret höjt, mitt i meningen "Det är ...". Humöret tycker att lappregnet är en lek. En toffel står kvar på tröskeln.
+- **Vad bilden gör:** visar ögonblicket precis före. Hubert är i luften men har inte märkt det: han har fortfarande pekfingret höjt, mitt i meningen "Det är ...". Humöret tycker att lappregnet är en lek. En toffel står kvar på tröskeln. **Nytt:** längst in, på disken, sitter Snart med ryggen mot alltihop och ser på bilden av Sture. Allt i rummet flyger utom Snart. Texten berättar det först en halv sida senare ("Snart hade klättrat upp på disken och satt och såg på mannen i hatten"), så barnet som tittar noga har redan sett det.
 - **Dekorfärg:** snurran på humörets mage.
 - **Text som läggs på:** eventuellt "Köp mjölk" i gammaldags handstil på en enda lapp i förgrunden. Alla andra lappar är tomma.
 
 **Prompt**
 ```
-The doorway of a small-town lost property office, seen from inside. A tall thin man has tripped on the threshold while rushing out and hangs in the air, leaning steeply forward, both feet off the ground. One of his checked felt slippers has stayed behind, standing alone on the threshold. A large glass jar with a screw lid, full of small folded paper notes with no readable writing, has just left his arms and floats in front of him with its lid off, and dozens of small paper notes are whirling out of it and drifting like snow over the whole room. He has not noticed that he is falling: one finger is still raised and his mouth is open in the middle of a triumphant sentence. Below the falling notes, a small white creature leaps up from the floor to catch one in its mouth. Exactly one person and one small creature; no other people.
+The doorway of a small-town lost property office, seen from inside. A tall thin man has tripped on the threshold while rushing out and hangs in the air, leaning steeply forward, both feet off the ground. One of his checked felt slippers has stayed behind, standing alone on the threshold. A large glass jar with a screw lid, full of small folded paper notes with no readable writing, has just left his arms and floats in front of him with its lid off, and dozens of small paper notes are whirling out of it and drifting like snow over the whole room. He has not noticed that he is falling: one finger is still raised and his mouth is open in the middle of a triumphant sentence. Below the falling notes, a small white creature leaps up from the floor to catch one in its mouth. In the background, on the counter top, sits a tiny grey fluff creature with its back to the whole commotion, perfectly still, looking up at the gold-framed picture on the wall. One paper note has landed on top of it like a little hat; it has not moved. Exactly one person and two small creatures; no other people.
 
 Hubert Hittepå, a kind, proud man of about 65, tall and thin, stooping forward so that his body curves like a question mark. Bald, egg-shaped head. A huge, glossy black handlebar moustache, wider than his face, with the tips curled upward. Small friendly eyes, and round reading glasses pushed up on his forehead and forgotten there. He wears a long moss-green cardigan with elbow patches and sagging pockets, a crooked bow tie, baggy trousers, and checked felt slippers.
 
 The Good Mood, a small bouncy creature no bigger than a child's fist: a soft round blob, flour-white like a ball of risen dough, with one cinnamon-brown spiral swirl on its belly like the swirl of a cinnamon bun. Two small black dot eyes and a small simple mouth, no arms, no legs, no hair. It squashes and stretches like dough and leaves little puffs of flour behind it when it moves.
 It is in mid-air, stretched tall from the bounce, with a wide, happy, open-mouthed smile.
 
+Snart, a tiny creature the size of a walnut: a squat, low tuft of steel-grey fluff, wider than it is tall, like a ball of lint. Two small black dot eyes under two bushy little steel-grey eyebrows that are relaxed and gently curved, calm and never frowning, no visible mouth, no arms, and two tiny dark feet resting side by side. It sits perfectly still, settled and content like a small cushion, with the look of someone who has all the time in the world.
+Snart sits on the counter top, with its back to the room.
+Snart is looking up at the gold-framed picture on the wall.
+
 Setting: a cosy, crowded small-town lost property office. A long wooden counter with an ink pad, an old weighing scale and a pile of forms on it. Behind the counter, tall wooden shelves filled with found objects, each with a blank paper tag on a string. The lowest shelf holds a tall heap of mittens of every pattern. On a higher shelf stands a single glass jar full of small folded paper notes. On the wall hangs a gold-framed picture of a short, square man in a bowler hat, holding a huge rubber stamp with a gold handle in his arms. One lamp hangs from the ceiling above the counter.
 In this picture: the place on the higher shelf where the jar usually stands is empty, with a small ladder leaning against the shelves. The entrance door is wide open to the street. Just outside it, a small scruffy charcoal-black stray dog with a long low body, short legs, one ear up and one ear down watches one paper note float past its nose.
 
-Composition: portrait format, full page. The man's long body makes a steep diagonal from the slipper on the threshold at the lower right up to the floating jar at the upper left. The paper notes are scattered over the whole page, some large and close, some tiny and far away. The leaping creature is in the lower left.
+Composition: portrait format, full page. The man's long body makes a steep diagonal from the slipper on the threshold at the lower right up to the floating jar at the upper left. The paper notes are scattered over the whole page, some large and close, some tiny and far away. The leaping creature is in the lower left. The counter with the tiny grey creature, and the gold-framed picture above it, are small and far back at the left edge, the one calm spot in the picture.
 
-Expressions: the man is radiant and triumphant; his moustache stands straight up with pride. He is one heartbeat away from finding out. The creature is having the time of its life.
+Expressions: the man is radiant and triumphant; his moustache stands straight up with pride. He is one heartbeat away from finding out. The white creature is having the time of its life. The tiny grey creature is completely undisturbed.
 
 Spot colour: cinnamon orange only on the spiral swirl on the creature's belly.
 
@@ -547,7 +574,13 @@ Children's chapter book illustration with a hand-drawn look. Loose, lively black
 - Hubert som redan ligger på golvet, eller som ser rädd ut. Han ska vara som gladast.
 - Text på lapparna. Krossat glas: burken går inte sönder.
 - Två burkar i bilden (hyllplatsen ska vara tom).
-- Barnen i bilden. Två figurer räcker för en helsida med så många lappar.
+- Barnen i bilden. Hubert och humöret räcker som huvudfigurer för en helsida med så många lappar.
+- Snart stort, i förgrunden, eller vänt mot lappregnet. Snart som hoppar, duckar eller reagerar. Det sitter stilla med en lapp på huvudet.
+
+**Att besluta (nytt efter version 5):** kap 3 säger att Snart sitter på disken och ser på mannen i hatten, men det finns ingen markering för det.
+1. **Snart i bakgrunden här, i K3-2** (rekommenderas): ingen extra bild, och kontrasten mellan lappregnet och det som sitter stilla är rolig. Snart kan läggas in i efterhand om tre figurblock blir för mycket.
+2. **En egen liten vinjett** efter "Snart hade klättrat upp på disken och satt och såg på mannen i hatten.": Snart bakifrån på disken, guldramen ovanför. Tydligare, men det blir en bild till i ett kapitel som redan har tre, och den liknar K2-2.
+3. **Ingen bild.** Texten räcker. Då stryks Snart ur K3-2.
 
 ## K3-3 · Ibbe åt vänster, kassen åt höger
 
@@ -571,8 +604,8 @@ She carries a string net bag in one hand and a thick bundle of paper forms under
 The Good Mood, a small bouncy creature no bigger than a child's fist: a soft round blob, flour-white like a ball of risen dough, with one cinnamon-brown spiral swirl on its belly like the swirl of a cinnamon bun. Two small black dot eyes and a small simple mouth, no arms, no legs, no hair. It squashes and stretches like dough and leaves little puffs of flour behind it when it moves.
 It is inside the net bag, pressed against the mesh on the right-hand side, pulling eagerly, with a wide, happy smile.
 
-Nuda, a tiny creature the size of a walnut: a squat, low tuft of steel-grey fluff, wider than it is tall, like a ball of lint. Two small black dot eyes under two bushy, stern little grey eyebrows, no visible mouth, no arms, and two tiny dark feet, one of them always tapping impatiently.
-Only Nuda's eyes and eyebrows show above the edge of the apron pocket.
+Snart, a tiny creature the size of a walnut: a squat, low tuft of steel-grey fluff, wider than it is tall, like a ball of lint. Two small black dot eyes under two bushy little steel-grey eyebrows that are relaxed and gently curved, calm and never frowning, no visible mouth, no arms, and two tiny dark feet resting side by side. It sits perfectly still, settled and content like a small cushion, with the look of someone who has all the time in the world.
+Only Snart's eyes and eyebrows show above the edge of the apron pocket.
 
 The Dog, a small scruffy stray mongrel with a long low body, short legs, a wiry charcoal-black coat, one ear standing up and one ear folded down, a square whiskery muzzle and a thin tail. No collar.
 Nobody has noticed it: it slinks along with its head low and its tail down.
@@ -595,7 +628,7 @@ Children's chapter book illustration with a hand-drawn look. Loose, lively black
 - Ibbe som pekar åt höger (verktyg vänder gärna på vänster och höger: kontrollera att han pekar *bort* från kassen).
 - Text på kontorets skylt.
 
-**Svår bild:** fem figurblock. Gör barnen och kassen först. Hunden, Nuda och duvan kan läggas in efteråt.
+**Svår bild:** fem figurblock. Gör barnen och kassen först. Hunden, Snart och duvan kan läggas in efteråt.
 
 ---
 
@@ -894,26 +927,27 @@ Children's chapter book illustration with a hand-drawn look. Loose, lively black
 ## K6-2 · "Ludd"
 
 - **Var:** kapitel 6, efter "– Ludd, sa Sture och borstade."
-- **Markering:** NY.
+- **Markering:** NY. **ÄNDRAD efter version 5.**
 - **Format:** halvsida, stående.
-- **Vad bilden gör:** visar det ingen i boken säger till Sture. Det sitter något litet och grått på hans byxben, och det har precis samma ögonbryn som han. Båda trampar otåligt med samma fot. Han tittar ner på det och ser ludd. Läsaren har sett Sture på bild i guldramen (K2-2), men det är här han syns i egen person första gången, så silhuetten ska sitta: en stämpel med handtag. Jämför med K2-2: där tittade Nuda upp på honom från en ficka, nu sitter det på hans byxben.
+- **Vad bilden gör:** visar det ingen i boken hinner säga till Sture. Det sitter något litet och grått på hans byxben, och det har precis samma ögonbryn som han. Men hans är stränga och dess är lugna. Han trampar otåligt med ena foten. På det andra byxbenet sitter Snart blickstilla och ser ut att trivas. Han tittar ner på sitt eget tålamod och ser ludd. Läsaren har sett Sture på bild i guldramen (K2-2), men det är här han syns i egen person första gången, så silhuetten ska sitta: en stämpel med handtag. Jämför med K2-2: där tittade Snart upp på honom från en ficka, nu sitter det på hans byxben.
 - **Dekorfärg:** ingen.
 - **Text som läggs på:** ingen.
 
 **Prompt**
 ```
-A small-town street. A short, square, very strict man stands stiffly and looks down at his own left trouser leg with disapproval. On the trouser leg, just above the shoe, sits a tiny grey fluff creature, looking straight up at him and seeming perfectly at home. The man's free hand is on its way down to brush it off, as one brushes off a piece of lint. The man and the tiny creature have exactly the same bushy, stern eyebrows, and each of them is tapping one foot impatiently, the same foot, with the same small movement lines. Exactly one person and one tiny creature; no other people.
+A small-town street. A short, square, very strict man stands stiffly and looks down at his own left trouser leg with disapproval. On the trouser leg, just above the shoe, sits a tiny grey fluff creature, looking straight up at him, completely calm and perfectly at home. The man's free hand is on its way down to brush it off, as one brushes off a piece of lint. The man's other foot, the right one, is tapping the cobblestones impatiently, with small movement lines around the shoe; the left leg, where the creature sits, stands still. The man and the tiny creature have exactly the same bushy steel-grey eyebrows, the same shape and the same fluff, but with opposite moods: the man's are pulled down, stern and impatient, and the tiny creature's are relaxed and calm. Exactly one person and one tiny creature; no other people.
 
 Sture Stämpel, a strict town inspector of about 55, short and square: a wide, box-shaped body, almost no neck, and a round black bowler hat, so that his whole outline looks like a rubber stamp with a round handle. Bushy, stern steel-grey eyebrows and fluffy steel-grey sideburns, no moustache, no beard, a small tight mouth. He wears a charcoal three-piece suit buttoned all the way up, a narrow dark red tie, a pocket watch on a chain, and polished black shoes.
 In one hand he carries a stiff, boxy black leather case with a brass clasp, just big enough to hold a loaf of bread.
 
-Nuda, a tiny creature the size of a walnut: a squat, low tuft of steel-grey fluff, wider than it is tall, like a ball of lint. Two small black dot eyes under two bushy, stern little grey eyebrows, no visible mouth, no arms, and two tiny dark feet, one of them always tapping impatiently.
+Snart, a tiny creature the size of a walnut: a squat, low tuft of steel-grey fluff, wider than it is tall, like a ball of lint. Two small black dot eyes under two bushy little steel-grey eyebrows that are relaxed and gently curved, calm and never frowning, no visible mouth, no arms, and two tiny dark feet resting side by side. It sits perfectly still, settled and content like a small cushion, with the look of someone who has all the time in the world.
+Snart sits on the man's trouser leg, just above the shoe, settled there as comfortably as a bit of lint, looking up at him.
 
 Setting: a small-town street with cobblestones. At one edge of the picture, the corner of a tiny, crooked, home-built street kiosk with a striped awning. Otherwise nothing.
 
-Composition: portrait format, seen from low down, at about knee height, so that the tiny creature is close and clear in the lower part of the picture and the man towers above it, his whole stamp-shaped outline standing against empty paper. The man's eyebrows at the top and the creature's eyebrows at the bottom mirror each other. For this picture, keep the background calm and almost empty.
+Composition: portrait format, seen from low down, at about knee height, so that the tiny creature is close and clear in the lower part of the picture and the man towers above it, his whole stamp-shaped outline standing against empty paper. The man's eyebrows at the top and the creature's eyebrows at the bottom are the same pair in two moods. The tapping shoe and the sitting creature are side by side at the bottom of the picture: one moving, one still. For this picture, keep the background calm and almost empty.
 
-Expressions: the man is stern, impatient and slightly offended by lint. The tiny creature is stern and impatient too, but content. Neither of them sees the likeness.
+Expressions: the man is stern, impatient and slightly offended by lint. The tiny creature is his opposite: calm, content and in no hurry at all, as if it could sit there all day. The man does not see the likeness.
 
 Spot colour: no cinnamon orange anywhere in this picture; black line, white paper and grey wash only.
 
@@ -923,7 +957,9 @@ Children's chapter book illustration with a hand-drawn look. Loose, lively black
 **Undvik**
 - Mustasch eller skägg på Sture. Han har polisonger och ögonbryn, inget annat.
 - Stora Stämpeln synlig. Den ligger i väskan och visas först i K6-4.
-- Nuda större än en valnöt, eller gullig.
+- Snart större än en valnöt, eller gullig.
+- Snart med stränga ögonbryn, trampande fot eller rörelsestreck. Bara Stures högra sko har rörelsestreck.
+- Snart på den fot som trampar. Det sparas till K9-3.
 - En lång Sture. Han är kort och bred.
 
 ## K6-3 · Bullen som pokal
@@ -1197,24 +1233,24 @@ Children's chapter book illustration with a hand-drawn look. Loose, lively black
 
 ---
 
-# Kapitel 8: Nu?
+# Kapitel 8: Snart
 
 **Hela kapitlet ska vara stilla och varmt.** Det är kväll, det lyser en lampa över bänken och ingen rör sig i onödan. Stilblock A säger "the background is full of small funny details". Det passar inte här, så varje prompt i kapitlet har en rad i `Composition:` som ber om en lugn bakgrund. Inga löpande bildskämt i kapitel 8, utom håret och bullen med papperet. Ibbe tappar ingenting. Hunden är inte med.
 
 **Att besluta:** om stilen väljs bör den få ett tredje stilblock, "stilla", för sådana här kapitel och för vinjetter. Då slipper prompterna säga emot sitt eget stilblock.
 
-## K8-1 · Väntan
+## K8-1 · Väntan: tre på rad
 
-- **Var:** kapitel 8, efter "Det fanns ingen punkt tre. Det var det som var svårt."
-- **Markering:** NY.
+- **Var:** kapitel 8, efter "Ibbe försökte sitta likadant." (**Flyttad efter version 5**; stod förut efter "Det var det som var svårt.")
+- **Markering:** NY. **ÄNDRAD efter version 5.**
 - **Format:** halvsida, liggande, gärna över hela uppslagets bredd.
-- **Vad bilden gör:** visar det texten bara kan säga med korta rader: hur det ser ut att vänta. En bred rygg, två barn på var sin mjölsäck och mycket tom luft mellan dem. Högst upp, på översta hyllan, sitter humöret och tittar. Det är utgångsläget för de tre små hyllbilderna som följer.
+- **Vad bilden gör:** visar tre sätt att vänta, och det är karaktärskomik utan ett ord. Majken väntar enligt reglerna: rak rygg, stämpeln redo. Snart bara sitter, mitt emellan dem, och det är den enda av de tre som kan det. Ibbe försöker göra likadant: han har sjunkit ihop så lågt och brett han kan, sitter på händerna (Snart har ju inga) och sneglar ner för att se om han gör rätt. Det gör han inte. En bred rygg, tre som sitter på rad och tom luft emellan. Högst upp, på översta hyllan, sitter humöret och tittar. Det är utgångsläget för de tre små hyllbilderna som följer.
 - **Dekorfärg:** Bullans raka hår och snurran på humöret, långt ifrån varandra.
 - **Text som läggs på:** ingen.
 
 **Prompt**
 ```
-Inside a small bakery in the evening. A big baker woman stands at the baking bench with her back to the room, working a lump of dough with her fist, not turning round. Behind her, a little way off, two children sit side by side, each on a sack of flour, waiting. The girl sits with a very straight back, a single paper form on her knee and a small rubber stamp held ready just above it. The boy sits on his own two hands to keep himself still, his legs dangling, his mouth firmly shut. High up on the top shelf above the oven sits a small white creature, completely still, looking down at the woman's back. Outside the window it is dark. Exactly one adult and two children; no other people.
+Inside a small bakery in the evening. A big baker woman stands at the baking bench, turned away from the room, working a lump of dough with her fist, not turning round. A little way off, two children sit side by side, each on a sack of flour, waiting, facing her back. Between the two children, in the gap where their two sacks meet, sits a tiny grey fluff creature, perfectly still and perfectly comfortable, showing how waiting is done. The girl sits with a very straight back, a single paper form on her knee and a small rubber stamp held ready just above it. The boy is trying to sit exactly like the tiny creature: he has sunk down as low and wide as he can, shoulders dropped, sitting on both his mittened hands so that he seems to have no arms, and he glances sideways and down at the creature to check that he is doing it right. He is not: one of his legs is jiggling, with small movement lines, and his mouth is pressed shut with effort. High up on the top shelf above the oven sits a small white creature, completely still, looking down at the woman's back. Outside the window it is dark. Exactly one adult, two children and two small creatures; no other people.
 
 Bullan Bång, a baker woman of about 50, big, round and strong, with thick powerful forearms dusted with flour and round cheeks. Cinnamon-brown hair. She wears a flour-white baker's cap, a white apron over a blue-and-white striped dress with the sleeves rolled up above the elbows, and sturdy clogs.
 Sour version: her bun has come undone, and her cinnamon-brown hair hangs straight down on the right side of her head in one limp, perfectly straight strand to her shoulder, with no curl at all. The baker's cap has sagged flat. Eyebrows in one straight line, mouth in one straight line, shoulders pulled up square, fists clenched.
@@ -1228,15 +1264,15 @@ He wears a red-and-white striped knitted mitten on each hand.
 The Good Mood, a small bouncy creature no bigger than a child's fist: a soft round blob, flour-white like a ball of risen dough, with one cinnamon-brown spiral swirl on its belly like the swirl of a cinnamon bun. Two small black dot eyes and a small simple mouth, no arms, no legs, no hair. It squashes and stretches like dough and leaves little puffs of flour behind it when it moves.
 It sits completely still, round and quiet, its mouth closed in a small soft line, watching.
 
-Nuda, a tiny creature the size of a walnut: a squat, low tuft of steel-grey fluff, wider than it is tall, like a ball of lint. Two small black dot eyes under two bushy, stern little grey eyebrows, no visible mouth, no arms, and two tiny dark feet, one of them always tapping impatiently.
-Only Nuda's eyes and eyebrows show above the edge of the apron pocket.
+Snart, a tiny creature the size of a walnut: a squat, low tuft of steel-grey fluff, wider than it is tall, like a ball of lint. Two small black dot eyes under two bushy little steel-grey eyebrows that are relaxed and gently curved, calm and never frowning, no visible mouth, no arms, and two tiny dark feet resting side by side. It sits perfectly still, settled and content like a small cushion, with the look of someone who has all the time in the world.
+Snart sits between the two children, in the gap where their two flour sacks meet, facing the same way as they do.
 
 Setting: the inside of a small old bakery. A long wooden baking bench, white with flour, with a big soft heap of flour at one end. A large brick oven with an iron door, and on the wall above the oven three plain wooden shelves, one above the other. Baking trays full of buns, a long wooden bread peel, sacks of flour on the floor, and in one corner a large tray with a checked tea towel draped over something big and flat. A shop window and a door with a wide letter slot face the street.
 In this picture: it is evening. One lamp hangs over the baking bench and gives a soft, warm pool of light, shown with gentle grey wash around it. The window is dark. Every bun on the trays is square and has no swirl.
 
-Composition: wide landscape format, seen from the side and a little from behind the children. The woman is on the left at the bench, under the lamp, with her back to us. The children are on the right, small, on their sacks. Between them is a wide stretch of empty floor. The creature is a small pale dot high up on the top shelf, above and between them. For this picture, keep the background calm and almost empty: no funny details, no clutter, lots of quiet paper.
+Composition: wide landscape format, seen from the side and a little from the front of the children, so that the three sitters can be seen in a row: the girl, the tiny grey creature, the boy. They are in the right half of the picture, near enough for the tiny creature between them to be clearly seen. The woman is on the left at the bench, under the lamp, smaller and farther away, turned towards the wall so that her face is not seen. Between her and the children is a wide stretch of empty floor. The white creature is a small pale dot high up on the top shelf, above and between them. For this picture, keep the background calm and almost empty: no funny details, no clutter, lots of quiet paper.
 
-Expressions: the woman's back is square and closed. The girl is patient and exact, waiting according to the rules. The boy is using every muscle he has to sit still. Nobody is afraid; everybody is simply waiting.
+Expressions: the woman's back is square and closed. The girl is patient and exact, waiting according to the rules. The tiny grey creature is completely at ease; it is the only one in the room for whom waiting is no effort at all. The boy is using every muscle he has to look just as relaxed. Nobody is afraid; everybody is simply waiting.
 
 Spot colour: cinnamon orange only on the woman's hanging strand of hair and on the spiral swirl on the creature's belly. Nothing else.
 
@@ -1249,8 +1285,15 @@ Children's chapter book illustration with a hand-drawn look. Loose, lively black
 - Humöret som studsar eller ler brett.
 - Barnen nära Bullan. Avståndet är poängen.
 - Roliga detaljer i bakgrunden.
+- Snart i fickan, i någons knä eller större än en valnöt. Det sitter för sig självt mellan barnen.
+- Snart som rör sig eller ser spänt ut. Det enda i bilden som rör sig är Bullans näve och Ibbes ena ben.
+- En Ibbe som lyckas sitta stilla. Han försöker, och det syns.
 
-**Svår bild:** fem figurblock. Gör Bullan och rummet först, barnen sedan. Humöret på hyllan och Nuda i fickan kan läggas in sist.
+**Svår bild:** fem figurblock. Gör Bullan och rummet först, barnen sedan. Humöret på hyllan och Snart mellan barnen kan läggas in sist. Snart är litet: kontrollera att det syns i tryckstorlek, annars flyttas barnen närmare.
+
+**Att tänka på:** Ibbes fasta block säger "always leaning forward as if he is about to run". Här sitter han hopsjunken. Det är med flit (det är så man ser att han anstränger sig), men verktyget kan välja fel.
+
+**Om textstället:** bilden kan också stå två rader tidigare, efter "Snart bara satt.", om sidbrytningen kräver det. Då bör Ibbe fortfarande sitta på händerna men ännu inte härma.
 
 ## K8-2 · Hylla för hylla (tre små bilder)
 
@@ -1311,10 +1354,10 @@ Variant: All three shelves are empty of creatures. On each shelf there is one sm
 ## K8-3 · Brevlådan
 
 - **Var:** kapitel 8, efter "Den hamnade på tvären. Ett hörn i varje kind."
-- **Markering:** manusets första i kapitlet, helsida, **med en föreslagen justering**.
+- **Markering:** manusets första i kapitlet, helsida. Sedan version 5 säger markeringen samma sak som förslaget (se "Om markeringen").
 - **Format:** helsida, stående. Bokens viktigaste bild.
 - **Vad bilden gör:** förstärker, och ligger två rader före texten. Barnet ser brevlådan innan Bullan säger ordet, och får skratta först. När repliken sedan kommer ("Du ser ut som en brevlåda") känner barnet igen sin egen tanke. I förgrunden, oskarpt, hänger en hårslinga vars spets precis har börjat kröka sig. Texten har ännu inte sagt att något håller på att hända med Bullan.
-- **Om markeringen:** den säger att hårknuten ska synas "bakom honom, liten och oskarp". Men Ibbe står vänd *mot* Bullan, och hon har ryggen mot honom. Ser vi Ibbe rakt framifrån står vi alltså där Bullan står, och då kan hon inte vara bakom honom. Förslag: lägg hennes axel och hårslinga stort och oskarpt i *förgrunden*, vid bildens kant, som om vi tittar över hennes axel i samma ögonblick som hon börjar vända sig om. Bilden blir ögonblicket precis före skrattet.
+- **Om markeringen:** i version 5 säger den "I förgrunden, oskarp, Bullans axel och en hårknut som just börjat kröka sig i spetsen." Det är samma lösning som prompten redan hade: vi tittar över Bullans axel i samma ögonblick som hon börjar vända sig om. (Förut stod "bakom honom, liten och oskarp", vilket inte gick ihop med hur de står i rummet.) Bilden är ögonblicket precis före skrattet. En liten sak: markeringen säger "hårknut", men håret hänger fortfarande som en slinga här; det är bara spetsen som kröker sig. Prompten följer läget "tinar".
 - **Så blir ansiktet en brevlåda:** munnen är en bred, platt, liggande rektangel, precis som brevinkastet i K7-3. Bullens platta sida fyller den som en lucka. Ett hörn putar ut i varje kind, så att hela ansiktet blir fyrkantigt. Ögonen är det enda runda. Använd den godkända K7-3 som referens för munnens form.
 - **Dekorfärg:** bara hårslingan i förgrunden. Bullen har ingen snurra, och det syns.
 - **Text som läggs på:** ingen. Ingen "Mmf" i bilden: det står i texten på nästa rad och är roligare där.
@@ -1349,18 +1392,17 @@ Children's chapter book illustration with a hand-drawn look. Loose, lively black
 **Så görs den:** generera minst tio–femton versioner av bara Ibbes ansikte (stryk meningarna om axeln och hårslingan) och välj den roligaste. Lägg sedan in förgrunden med slingan. Det är ansiktet som måste sitta, och det gör det sällan på första försöket.
 
 **Att besluta** (titta på den här först):
-1. **Över Bullans axel** (rekommenderas): slingan stor och oskarp i förgrunden. Stämmer med hur de står i rummet, och gör bilden till ögonblicket före skrattet.
-2. **Som markeringen:** Bullan liten och oskarp bakom Ibbe. Då måste Ibbe ha vänt sig från henne, mot läsaren, och det säger inte texten.
-3. **Bara ansiktet:** ingen Bullan alls. Renast och säkrast att få till, men hårets första rörelse går förlorad. Den kan i stället läggas som en liten vinjett på motstående sida.
+1. **Över Bullans axel, som markeringen** (rekommenderas): slingan stor och oskarp i förgrunden. Stämmer med hur de står i rummet, och gör bilden till ögonblicket före skrattet.
+2. **Bara ansiktet:** ingen Bullan alls. Renast och säkrast att få till, men hårets första rörelse går förlorad. Den kan i stället läggas som en liten vinjett på motstående sida.
 
 En sak till att tänka på: Ibbes jacka är gul, och svenska brevlådor är gula. I den tvåfärgade inlagan syns inte det. Det talar för att låta Ibbe och hans gula jacka synas tydligt på omslaget, så att barnet bär med sig färgen hit.
 
 ## K8-4 · Händerna och den runda bullen
 
-- **Var:** kapitel 8, efter "Ingen behövde svara."
+- **Var:** kapitel 8, efter "Det ordet hade ingen hört förut." (**Flyttad efter version 5**; raden "Ingen behövde svara." finns inte längre.)
 - **Markering:** manusets andra i kapitlet.
 - **Format:** halvsida, liggande.
-- **Vad bilden gör:** förstärker, i tysthet. Efter åtta kapitel med hörn kommer en enda rund bulle, i två stora händer som håller om den som om den kunde gå sönder. Den har det enda orangea i hela bilden. Bredvid ligger rad efter rad av fyrkantiga. En av dem har ett pappershörn som sticker ut.
+- **Vad bilden gör:** förstärker, i tysthet. Efter åtta kapitel med hörn kommer en enda rund bulle, i två stora händer som håller om den som om den kunde gå sönder. Den har det enda orangea i hela bilden. Bredvid ligger rad efter rad av fyrkantiga. En av dem har ett pappershörn som sticker ut. **Nytt efter version 5:** bilden står nu direkt efter Snarts "Nu.". Den visar alltså det Snart ser på när det säger sitt nya ord: bullen och snurran. Snart självt är inte med i bilden.
 - **Dekorfärg:** snurran på den runda bullen. Ingenting annat.
 - **Text som läggs på:** ingen.
 
@@ -1385,6 +1427,11 @@ Children's chapter book illustration with a hand-drawn look. Loose, lively black
 - Små eller smala händer. De är stora och starka, och det är därför det är fint att de är så försiktiga.
 - Bullans ansikte, eller humöret. Det har redan hoppat hem.
 - Text på papperet som sticker ut.
+
+**Att besluta (nytt efter version 5): ska Snarts "Nu." få en egen bild?** Det är enda gången i boken som Snart säger något annat än "Snart", och kapitlet heter efter det.
+1. **Ryms i den här bilden, utan Snart** (rekommenderas): texten säger "Snart såg på bullen. Snart såg på snurran. – Nu, sa Snart." och sedan kommer bilden av just bullen och snurran. Läsaren ser det Snart ser. Ordet går inte att rita, och raden "Det ordet hade ingen hört förut." är starkare om ingen bild förklarar den. Kapitlet har redan fyra bilder och ska vara stilla.
+2. **En liten vinjett** direkt efter "– Nu, sa Snart.": bara Snart, sittande där det satt, med ögonbrynen lyfta en aning. Det vore enda gången i boken som Snarts ögonbryn rör sig, och ett fint slut på bildskämt 7. Men den hamnar två rader från K8-4, så de två bilderna trängs, och kapitlet får fem bilder. Väljs den skriver jag prompten.
+3. **Snart inne i den här bilden**, på bänken bredvid händerna. Avråder: texten säger inte att Snart har lämnat mjölsäckarna, och bilden lever på att den bara har två händer och en bulle.
 
 ---
 
@@ -1451,8 +1498,8 @@ Chin off: her chin has dropped off and lies nearby as a small, smooth, round, sk
 
 Majken, an 8-year-old girl, small and upright with very straight posture. Straw-blond hair in two short, stiff braids that stick straight out sideways from her head, level like a ruler, and a fringe cut perfectly straight. Round serious face, small snub nose, light skin with a few freckles, calm steady eyes. She wears a dark green knitted sweater with a neat white collar, a grey-blue office apron that is much too big for her and reaches her ankles, with one large front pocket, knee socks pulled up to exactly the same height, and sturdy brown shoes. A sharpened pencil is tucked behind her right ear.
 
-Nuda, a tiny creature the size of a walnut: a squat, low tuft of steel-grey fluff, wider than it is tall, like a ball of lint. Two small black dot eyes under two bushy, stern little grey eyebrows, no visible mouth, no arms, and two tiny dark feet, one of them always tapping impatiently.
-Only Nuda's eyes and eyebrows show above the edge of the apron pocket.
+Snart, a tiny creature the size of a walnut: a squat, low tuft of steel-grey fluff, wider than it is tall, like a ball of lint. Two small black dot eyes under two bushy little steel-grey eyebrows that are relaxed and gently curved, calm and never frowning, no visible mouth, no arms, and two tiny dark feet resting side by side. It sits perfectly still, settled and content like a small cushion, with the look of someone who has all the time in the world.
+Only Snart's eyes and eyebrows show above the edge of the apron pocket.
 
 Fiffi Fynd, a clever 8-year-old girl who runs her own street kiosk. A straight black bob with a sharp fringe under an oversized flat cap worn sideways, and a pencil tucked behind each ear, one on each side, two pencils in all, their ends sticking out from under her hair. Light brown skin, one eyebrow always raised, a sly one-sided smile. She wears a teal coat that is far too long for her, reaching her shoes, with rolled-up sleeves and many bulging pockets, and a wooden seller's tray hanging from a strap around her neck.
 
@@ -1479,28 +1526,29 @@ Children's chapter book illustration with a hand-drawn look. Loose, lively black
 
 **Att besluta:** vill du hellre ha jättebullen som en egen bild, utan Olga i förgrunden? Då blir kapitlet sex bilder.
 
-## K9-3 · Tre sekunder av fyra
+## K9-3 · Snart gungar med
 
-- **Var:** kapitel 9, efter "Tre. Nuda spände sig på byxbenet, redo att hoppa."
-- **Markering:** NY.
+- **Var:** kapitel 9, efter "Tre. Sture började vicka på foten. Snart gungade med."
+- **Markering:** NY. **NY PROMPT efter version 5.** (Hette förut "Tre sekunder av fyra".)
 - **Format:** halvsida, stående.
-- **Vad bilden gör:** visar ögonblicket precis före, och det är seriens stora hemlighet i en bild. Sture väntar, för första gången. Hans fot står stilla. Nuda sitter hopkrupet som en fjäder på byxbenet, och för en enda gång är dess ögonbryn inte stränga utan hoppfulla. En sekund till, och det hade hoppat hem. Jämför med K6-2: samma två figurer, samma vinkel, men ingen fot trampar. **ÄNDRAT efter version 4:** Sture läser inte längre. Han har skrivit under Blankett 12, kryssat i "kort", och står nu rak och väntar på att skrattet ska levereras, som en man vid en busshållplats. Det är roligare: han har beställt ett skratt på papper och tror att det kommer av sig självt.
+- **Vad bilden gör:** visar ögonblicket precis före "Nå? Nu då?", och det är seriens stora hemlighet i en bild. Sture väntar på sitt skratt. Upptill är han fortfarande en man med papperen i ordning: rak, högtidlig, hakan upp. Nertill har foten redan börjat. Och på den foten sitter hans eget tålamod och gungar med, upp och ner, utan att ändra en min, som en passagerare som tycker om båtturen. Han tappar tålamodet medan det sitter på honom. Jämför med K6-2: samma två figurer, samma vinkel. Där satt Snart på benet som stod still. Här har det hamnat på foten som rör sig, och det gör ingen skillnad för Snart. Sture har skrivit under Blankett 12, kryssat i "kort" och väntar på att skrattet ska levereras, som en man vid en busshållplats.
 - **Dekorfärg:** ingen.
 - **Text som läggs på:** ingen krävs. Papperet i Stures hand (Blankett 12) har tre små rutor, ett kryss i den första och en krumelur till underskrift längst ner. Vill man läsa något läggs "kort", "lagom" och "tills du får ont i magen" på vid rutorna.
 
 **Prompt**
 ```
-A festival in a small-town square. A short, square man in a bowler hat stands perfectly still and perfectly straight, waiting. In one hand he holds a small sheet of paper, brown at the edges and creased from being folded twice; on it are three small tick boxes with a cross in the first one, and a wavy scribble of a signature at the bottom. In his other hand he still holds the pencil he has just signed with. He stares straight ahead with his chin up, like a man waiting for a bus that he knows will be on time. A ruler sticks out of his breast pocket. For once, neither of his feet is tapping. On his left trouser leg, just above the shoe, sits a tiny grey fluff creature, crouched low and tense like a spring, ready to jump, looking straight up at him. For once the creature's bushy eyebrows are not stern but lifted, wide and hopeful, and both its tiny feet are still. A boxy black leather case stands closed on the ground beside the man, and on top of the case he has put down a square bun with one bite taken out of it. Exactly one person and one tiny creature; no other people.
+A festival in a small-town square. A short, square man in a bowler hat stands very straight, waiting. In one hand he holds a small sheet of paper, brown at the edges and creased from being folded twice; on it are three small tick boxes with a cross in the first one, and a wavy scribble of a signature at the bottom. In his other hand he still holds the pencil he has just signed with. He stares straight ahead with his chin up, like a man waiting for a bus that should have been here by now. A ruler sticks out of his breast pocket. From the knees up he is perfectly still and solemn, but his left foot has just begun to wiggle: the toe of the shoe is lifted off the cobblestones, rocking up and down on the heel, with small movement lines around it. On that same left trouser leg, just above the rocking shoe, sits a tiny grey fluff creature, riding calmly up and down with the foot, tilted a little by the movement, like a contented passenger in a small boat. It looks up towards the man's hat and is not bothered in the least. A boxy black leather case stands closed on the ground beside the man, and on top of the case he has put down a square bun with one bite taken out of it. Exactly one person and one tiny creature; no other people.
 
 Sture Stämpel, a strict town inspector of about 55, short and square: a wide, box-shaped body, almost no neck, and a round black bowler hat, so that his whole outline looks like a rubber stamp with a round handle. Bushy, stern steel-grey eyebrows and fluffy steel-grey sideburns, no moustache, no beard, a small tight mouth. He wears a charcoal three-piece suit buttoned all the way up, a narrow dark red tie, a pocket watch on a chain, and polished black shoes.
 
-Nuda, a tiny creature the size of a walnut: a squat, low tuft of steel-grey fluff, wider than it is tall, like a ball of lint. Two small black dot eyes under two bushy, stern little grey eyebrows, no visible mouth, no arms, and two tiny dark feet, one of them always tapping impatiently.
+Snart, a tiny creature the size of a walnut: a squat, low tuft of steel-grey fluff, wider than it is tall, like a ball of lint. Two small black dot eyes under two bushy little steel-grey eyebrows that are relaxed and gently curved, calm and never frowning, no visible mouth, no arms, and two tiny dark feet resting side by side. It sits perfectly still, settled and content like a small cushion, with the look of someone who has all the time in the world.
+Snart sits on the man's trouser leg, just above the shoe, settled there as comfortably as a bit of lint, looking up at him.
 
 Setting: a small-town square on a bright morning, almost empty in this view. Behind the man, the lowest corner of a huge tower built of square buns, with sharp, straight edges.
 
-Composition: portrait format, seen from low down, at about knee height, exactly like the earlier picture of these two: the tiny creature close and clear in the lower part of the picture, the man towering above it against empty paper. The man looks straight ahead into the air; the creature looks at the man. For this picture, keep the background calm and almost empty.
+Composition: portrait format, seen from low down, at about knee height, exactly like the earlier picture of these two: the tiny creature close and clear in the lower part of the picture, the man towering above it against empty paper. The man looks straight ahead into the air; the creature looks up at the man. The only movement lines in the whole picture are around the rocking shoe. For this picture, keep the background calm and almost empty.
 
-Expressions: the man is solemn, satisfied and expectant: the paperwork is in order, so the laugh he has ordered must be on its way. He is not smiling yet. The tiny creature is holding its breath and hoping with all its might. Everything is perfectly still.
+Expressions: the man is solemn and expectant: the paperwork is in order, so the laugh he has ordered must be on its way. He is not smiling, and his bushy eyebrows have just begun to pull down, stern and impatient; he is one second away from snapping. The tiny creature has the same bushy eyebrows, relaxed and calm; it is waiting with him, gladly, and could go on waiting all day. It does not move by itself; only the foot moves it.
 
 Spot colour: no cinnamon orange anywhere in this picture; black line, white paper and grey wash only.
 
@@ -1508,14 +1556,21 @@ Children's chapter book illustration with a hand-drawn look. Loose, lively black
 ```
 
 **Undvik**
-- En fot som trampar, hos någon av dem. Rörelsestreck.
-- Sture som ler eller skrattar. Skrattet har inte kommit, och det kommer inte: munnen är bara lite mindre stram än vanligt.
-- Sture som läser papperet, eller som tittar på fickuret. Han har läst klart och väntar tålmodigt. Det är hela poängen.
-- Sture som tittar ner på Nuda. Han märker ingenting.
+- Snart som själv trampar, hoppar, spänner sig eller ser ivrigt ut. Det åker bara med. Rörelsestreck finns bara runt Stures sko.
+- Snart med stränga ögonbryn. Sture med lugna.
+- En Sture som stampar med hela benet eller redan har tappat fattningen. Det är bara foten som har börjat. Smällen ("Nå? Nu då?") kommer på nästa rad.
+- Sture som ler eller skrattar. Skrattet har inte kommit, och det kommer inte.
+- Sture som läser papperet, eller som tittar på fickuret. Han stirrar rakt fram.
+- Sture som tittar ner på Snart. Han märker ingenting, och han borstar inte.
 - Text på papperet. Mustasch på Sture.
 - Stora Stämpeln framme. Väskan är stängd.
 
-**Att tänka på:** figurblocket för Nuda säger "one of them always tapping impatiently", och motivstycket säger att fötterna står stilla. Det är med flit, men verktyget kan välja fel. Kontrollera foten.
+**Att tänka på:** Snarts block säger "sits perfectly still", och här gungar det. Det är med flit: Snart sitter still *på* något som rör sig. Blir det otydligt, be om "tilted" i stället för rörelse hos Snart.
+
+**Att besluta:** vilket ögonblick?
+1. **Sekund tre: foten har börjat, Snart gungar med** (rekommenderas). Ögonblicket precis före "Nå? Nu då?", och det enda ställe där Stures otålighet och Snarts lugn syns i samma rörelse.
+2. **Sekund ett: Snart tittar upp mot hatten**, Sture alldeles stilla. Finare och stillsammare, men nästan samma bild som K6-2 utan trampet, och utan skämt.
+3. **Efteråt: Snart lägger sig till rätta i fickan** ("Det fanns en bullfest nästa år också."), som en liten vinjett. Varmast, och svarar på testläsarnas "snopet". Kan också läggas till *utöver* bilden här, om antalet bilder tillåter.
 
 ## K9-4 · Oftast glad
 
@@ -1557,7 +1612,7 @@ Children's chapter book illustration with a hand-drawn look. Loose, lively black
 - **Var:** bokens sista rad, efter "Hon hade ritat dit den på hela högen."
 - **Markering:** manusets tredje i kapitlet, och bokens sista bild.
 - **Format:** helsida, stående.
-- **Vad bilden gör:** bilden *är* slutskämtet, och ett löfte om nästa bok. I förgrunden: en hel hög med Blankett 7B, och på varenda blad samma sneda, handritade ruta. I bakgrunden, bland benen i vimlet: något litet som studsar. Det är inte vitt den här gången. Nuda och hunden har sett det. Ingen annan har det.
+- **Vad bilden gör:** bilden *är* slutskämtet, och ett löfte om nästa bok. I förgrunden: en hel hög med Blankett 7B, och på varenda blad samma sneda, handritade ruta. I bakgrunden, bland benen i vimlet: något litet som studsar. Det är inte vitt den här gången. Snart och hunden har sett det. Ingen annan har det.
 - **Dekorfärg:** ingen. Det som studsar är mörkt. Det är första gången i boken som något studsar utan orange, och det är så man ser att det är någon annans.
 - **Text som läggs på:** på det översta bladet samma text som i K2-1: rubriken "BLANKETT 7B: UPPHITTAT HUMÖR, GLATT", "STUDSAR", "RULLAR", "LÅTER" och "Ägare:". Vid den handritade rutan, på varje blad där den syns: "fnissar" i Majkens handstil.
 - **Viktigt:** blanketten ska se ut exakt som i K2-1. Använd den godkända K2-1 som referensbild.
@@ -1566,9 +1621,9 @@ Children's chapter book illustration with a hand-drawn look. Loose, lively black
 ```
 Close-up at a child's waist height, in the middle of a festival crowd. Two small hands in dark green knitted sleeves hold a thick stack of identical paper forms against a grey-blue apron, fanned out a little so that the lower part of many sheets can be seen, one behind the other, all the way down the stack. Every sheet looks the same: an empty title bar, three small, perfectly square printed tick boxes in a column, and below them one extra tick box drawn by hand in pencil, crooked, lopsided and a little too big. The crooked hand-drawn box is on every single sheet, in exactly the same place, as far down the stack as the eye can see. No box is ticked yet. One hand holds a sharpened pencil ready over the top sheet. Behind the stack, soft and out of focus, is a forest of legs, shoes and coat hems on cobblestones. Low down among the legs, half hidden behind a trouser leg, something small is in mid-bounce: a round blob about the size of a child's fist, solid dark charcoal grey, clearly not white, with two short movement arcs under it and a tiny puff of dust where it last touched the ground. It has no visible face and no markings. A scruffy black dog's muzzle pokes in between two legs, sniffing towards it. No human faces; two hands only.
 
-Nuda, a tiny creature the size of a walnut: a squat, low tuft of steel-grey fluff, wider than it is tall, like a ball of lint. Two small black dot eyes under two bushy, stern little grey eyebrows, no visible mouth, no arms, and two tiny dark feet, one of them always tapping impatiently.
-Only Nuda's eyes and eyebrows show above the edge of the apron pocket.
-Nuda is looking sideways, towards the small dark thing that is bouncing.
+Snart, a tiny creature the size of a walnut: a squat, low tuft of steel-grey fluff, wider than it is tall, like a ball of lint. Two small black dot eyes under two bushy little steel-grey eyebrows that are relaxed and gently curved, calm and never frowning, no visible mouth, no arms, and two tiny dark feet resting side by side. It sits perfectly still, settled and content like a small cushion, with the look of someone who has all the time in the world.
+Only Snart's eyes and eyebrows show above the edge of the apron pocket.
+Snart is looking sideways, towards the small dark thing that is bouncing.
 
 Setting: a small-town square on a festival morning, seen only as cobblestones and a crowd of legs.
 
@@ -1631,12 +1686,13 @@ Children's chapter book illustration with a hand-drawn look. Loose, lively black
 
 # Frågor till användaren, i den ordning de bör tas
 
-1. **K8-3, brevlådan:** över Bullans axel, som markeringen, eller bara ansiktet?
+1. **K8-3, brevlådan:** över Bullans axel (som markeringen nu säger), eller bara ansiktet?
 2. **K1-1, Olgas haka:** fungerar "en liten tvål" och ett ansikte som bara slutar mjukt? Den avgör också K4-2 och K9-2.
 3. **K9-5, sista bilden:** vad är det som studsar, och hur mycket får det avslöja?
 4. **K7-2, Knut och Sture:** skakningen, eller den mildare varianten precis efter?
 5. **Dekorfärgens regel:** "orange är kanel" (med stämpelmärkena), eller bara det tappade och dess ägare?
-6. **Tre markeringar med ändrat motiv:** K2-3 (humöret i mustaschen), K4-3 (ryggar i stället för spegling), K8-3 (se punkt 1).
+6. **En markering med ändrat motiv:** K4-3 (ryggar i stället för spegling). K2-3 och K8-3 stämmer med markeringarna sedan version 5.
 7. **Löpande bildskämt:** mjölprickarna, Ibbes tappade saker hos Fiffi, fotografiet av glada Bullan (K5-1), snurran på Fiffis gamla bulle (K6-3). Ja eller nej till var och en.
 8. **Antalet bilder:** 32 i inlagan är i överkant. Vinjetterna K1-3 och K8-2 går att stryka utan att något annat ändras.
 9. **K8-2:** tre marginalvinjetter, eller en enda bild?
+10. **Snart (nytt efter version 5):** (a) det nya blocket med lugna ögonbryn mot Stures stränga, (b) Snart på disken i bakgrunden av K3-2, eller egen vinjett, (c) ska "Nu." i kap 8 få en egen bild (se K8-4), (d) vilket ögonblick K9-3 ska visa.

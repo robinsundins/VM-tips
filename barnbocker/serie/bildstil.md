@@ -107,7 +107,8 @@ Children's chapter book cover illustration drawn in soft graphite pencil with ge
 - **Extra fingrar och händer**, särskilt där någon håller något (pennan, hinken, kvasten).
 - **Otäckt.** Olgas tappade haka får aldrig visa något trasigt. Använd alltid läges-raden i figurbladet och visa henne helst på lite håll.
 - **Humöret med armar, ben eller hår.** Och snurran ska sitta på magen, inte vara ett ansikte.
-- **Nuda för stor.** Nuda är en valnöt. Ange alltid var Nuda sitter (i fickan, på disken).
+- **Snart för stor.** Snart är en valnöt. Ange alltid var Snart sitter (i fickan, på disken).
+- **Snart otåligt eller strängt.** Snart sitter stilla och ser nöjt ut. Trampande fötter, rörelsestreck och rynkade ögonbryn hör till Sture, inte till Snart. Verktyg smittar gärna Stures min till Snart när de är i samma bild.
 - **Elaka miner.** Ingen i Snubbelstad är elak, inte ens sura Bullan eller Fiffi.
 - **Själva smällen.** Välj ögonblicket precis före eller precis efter.
 
@@ -152,7 +153,11 @@ Kör de två provprompterna nedan tre gånger var. Stilen duger om figurerna gå
 
 Figurblocken nedan är kopierade ordagrant ur `figurblad.md`. Ändras ett block där måste det ändras här också.
 
-> **Uppdaterat efter avstämningen mot manus version 3:** blocken för Majken (stämpeln i snöre struken), humöret (leendet flyttat till läget) och Knut (kvast och skyffel flyttade till läget) är ändrade här så att de stämmer med `figurblad.md`. Motiven är desamma. De färdiga versionerna av båda bilderna, med miljöblock och löpande bildskämt, finns i `bocker/bok-01-vem-har-tappat-humoret/bildprompter.md` (O och K1-2).
+> **Uppdaterat efter avstämningen mot manus version 3:** blocken för Majken (stämpeln i snöre struken), humöret (leendet flyttat till läget) och Knut (kvast och skyffel flyttade till läget) är ändrade här så att de stämmer med `figurblad.md`. Motiven är desamma.
+>
+> **Uppdaterat efter manus version 5:** tålamodet heter Snart (förut ett annat namn) och är tålmodigt. Blocket i prov 1 är utbytt mot det nya ur `figurblad.md`.
+>
+> De färdiga versionerna av båda bilderna, med miljöblock och löpande bildskämt, finns i `bocker/bok-01-vem-har-tappat-humoret/bildprompter.md` (O och K1-2).
 
 ### Prov 1: Omslag, bok 1 "Vem har tappat humöret?"
 
@@ -172,8 +177,8 @@ He wears one red-and-white striped knitted mitten on his right hand; his left ha
 The Good Mood, a small bouncy creature no bigger than a child's fist: a soft round blob, flour-white like a ball of risen dough, with one cinnamon-brown spiral swirl on its belly like the swirl of a cinnamon bun. Two small black dot eyes and a small simple mouth, no arms, no legs, no hair. It squashes and stretches like dough and leaves little puffs of flour behind it when it moves.
 It is in mid-air, stretched tall from the bounce, with a wide, happy, open-mouthed smile.
 
-Nuda, a tiny creature the size of a walnut: a squat, low tuft of steel-grey fluff, wider than it is tall, like a ball of lint. Two small black dot eyes under two bushy, stern little grey eyebrows, no visible mouth, no arms, and two tiny dark feet, one of them always tapping impatiently.
-Only Nuda's eyes and eyebrows show above the edge of the apron pocket.
+Snart, a tiny creature the size of a walnut: a squat, low tuft of steel-grey fluff, wider than it is tall, like a ball of lint. Two small black dot eyes under two bushy little steel-grey eyebrows that are relaxed and gently curved, calm and never frowning, no visible mouth, no arms, and two tiny dark feet resting side by side. It sits perfectly still, settled and content like a small cushion, with the look of someone who has all the time in the world.
+Only Snart's eyes and eyebrows show above the edge of the apron pocket.
 
 Setting: a cosy, crowded lost property office. Behind the counter, wooden shelves filled with found objects, each with a blank paper tag on a string. On one shelf, a tall heap of mittens of every pattern. On a higher shelf, a single glass jar full of small folded paper notes. On the counter: an ink pad, a small pile of forms, and one single cinnamon bun that is perfectly square, with four sharp corners and no swirl. A trail of small white flour puffs leads from the door across the floor and up onto the counter.
 
@@ -188,11 +193,11 @@ Children's chapter book cover illustration with a hand-drawn look. Loose, lively
 - Text på blanketten, lapparna eller burken. Titel och författarnamn läggs på efteråt.
 - Bullan, eller någon annan vuxen, i bilden. Omslaget ska inte avslöja ägaren.
 - Fler än en fyrkantig bulle (en är en gåta, tio är en förklaring).
-- Humöret med armar eller ben. Nuda större än en valnöt.
+- Humöret med armar eller ben. Snart större än en valnöt.
 - Ibbe med två vantar. Flätor på Ibbe eller lockar på Majken.
 - Barn som ser ut som tonåringar.
 
-**Att besluta:** ska Nuda vara med på omslaget? Det ger fyra figurblock i en prompt, vilket ökar risken för fel. Alternativet är att lägga in Nuda i efterhand.
+**Att besluta:** ska Snart vara med på omslaget? Det ger fyra figurblock i en prompt, vilket ökar risken för fel. Alternativet är att lägga in Snart i efterhand.
 
 ### Prov 2: Inlaga, kapitel 1 – Knut och hinken
 
