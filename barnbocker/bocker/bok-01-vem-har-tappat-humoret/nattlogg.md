@@ -128,4 +128,4 @@ Mindre saker som också återkommer: Fiffi Fynd är rolig för vuxna men inte f�
 
 ## Version 5 – ditt beslut på morgonen
 
-Du frågade om ett tappat tålamod är otåligt. Det ska det inte vara: regeln är att det som tappas är det goda. Du valde att byta namn från Nuda till **Snart** och göra tålamodet tålmodigt. Version 4 (med Nuda) finns i git som commit `e2b5…` – se `git log`. Snart säger bara "Snart.", och "Nu." en enda gång, i kap 8. Kap 8 heter nu "Snart".
+Du frågade om ett tappat tålamod är otåligt. Det ska det inte vara: regeln är att det som tappas är det goda. Du valde att byta namn från Nuda till **Snart** och göra tålamodet tålmodigt. Version 4 (med Nuda) finns i git som commit `76a684d`. Snart säger bara "Snart.", och "Nu." en enda gång, i kap 8. Kap 8 heter nu "Snart".
